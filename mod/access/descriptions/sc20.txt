@@ -1,0 +1,16 @@
+# sc20: Crow's private bar, the final showdown.
+1 A dark club. Stairs climb to a lit room above.
+6 Crow's private bar, walls of bottles lit by candles.
+7.5 Crow stands at the bar beside a woman in a long black dress. You walk in.
+11 One of Crow's men grabs you and presses a pistol to your head.
+17 Crow turns round, smiling.
+23.5 The gunman stares at Crow, gun still raised.
+27 He slams the pistol down on the bar and walks off.
+31 You pick up the gun.
+37 You aim it at Crow.
+46 You hold the gun steady on him, jaw clenched.
+53.5 You fire. The bullets smash the window behind his head.
+56 Crow ducks and stumbles.
+60.2 You turn your back on him and walk away.
+62 Crow snarls and draws a blade from his cane.
+64.5 He lunges at your back. You drop to the floor as the blade swings over you.

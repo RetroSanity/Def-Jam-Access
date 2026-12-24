@@ -1,0 +1,12 @@
+# Story scene sc00, the opening (about 90 seconds). The cast cards are read by the game's own text,
+# so the lines sit between them; each waits for the one before it to finish.
+# offset <seconds> moves every line later (or earlier, if negative).
+offset 0
+0 A fight club at night. A man lies cuffed in the ring.
+4.3 Two detectives haul him up.
+22 Police cars fill the street.
+34 D-Mob is pushed into a police car.
+43 The detectives drive him off, smirking.
+54.8 A truck smashes into the car. It rolls over.
+62 D-Mob and the detectives hang upside down in the wreck.
+77.5 Later, a police sketch artist sits with a detective.

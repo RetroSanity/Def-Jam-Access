@@ -1,0 +1,8 @@
+# gf1a: the bar, before Choose Girlfriend. Blaze talks throughout, so lines are short.
+# Times are seconds from the scene's start; each line waits for the one before it to finish.
+0.5 A bar. Blaze, in his blue cap and number 31 jersey, leans on the counter beside you.
+4 Shawnna picks a song on a glowing jukebox.
+6 Cindy J leans over the pool table.
+8 Lil' Kim, red hair, walks through the crowd.
+10 Kimora leans on the bar in red silk.
+11 Blaze turns to you with a grin.

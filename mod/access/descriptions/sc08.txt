@@ -1,0 +1,7 @@
+# sc08: D-Mob shot after the ambush; back at the hideout with Blaze.
+0 In a dark alley, you and Blaze run to D-Mob. He lies bleeding by a car.
+2.5 You kneel and lift him up.
+14 Blue police lights flash across the alley.
+19.2 Blaze grabs your shoulder and pulls you away into the dark.
+20.2 Later, back at the hideout, you pace while Blaze sits on the couch.
+46.3 A stranger in a Brick City jersey walks in.

@@ -1,0 +1,5 @@
+# sc13: a crowded bar; Crow corners you outside the restroom with your girl.
+0 A crowded roadhouse bar with a pool table and neon signs.
+7 Someone pounds on a closed restroom door.
+12 You and your girl step out. Crow is waiting, two of his men behind him.
+47.3 You stare Crow down, then walk away.

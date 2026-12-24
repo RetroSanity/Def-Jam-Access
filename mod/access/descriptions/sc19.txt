@@ -1,0 +1,13 @@
+# sc19: the burning factory; then the showdown with Crow's crew in an alley.
+0 The tire factory is ablaze, flames in every window.
+5 Blaze hauls himself out of the car toward the burning doorway.
+13 You stagger out of the flames carrying your girl and lay her on the ground.
+20 You stroke her face. She doesn't move. Blaze, bloodied, kneels beside you.
+27 Later, outside Crow's club. Crow's white car pulls up in an alley.
+36 Crow steps out with his whole crew, Crack among them.
+41 You walk up with Blaze to face them.
+57 The stranger in the Brick City jersey steps up beside you.
+70.2 Crack looks at you, shakes his head, and walks over to your side.
+77 Crow pulls out a cane sword.
+80.6 Your crew squares up, the stranger, Blaze and Crack with you.
+84 Crow slips away as his fighters close in.

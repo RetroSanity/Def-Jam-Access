@@ -1,0 +1,5 @@
+# At the bar between fights.
+0 At the bar, your girl leans close to you.
+5.5 She walks off into the back of the club.
+9 You turn. A blonde woman across the room catches your eye and smiles.
+14 Blaze leans in beside you.

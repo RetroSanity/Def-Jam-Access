@@ -1,0 +1,5 @@
+# sc03: the Foundation, Crow's first visit. Dialogue from 8 s, so lines sit in the gaps.
+0 The Foundation. D-Mob, in a black suit, sits at a table with Blaze and the crew, counting cash.
+4.5 Crow walks in: a wide black hat with a red band and a feather, a long black and red coat, a heavy at each side.
+36 D-Mob glares at Crow.
+53.4 Crow turns and walks out with his men. The bald man in the white vest scowls after them.

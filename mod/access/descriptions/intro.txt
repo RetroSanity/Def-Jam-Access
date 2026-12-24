@@ -1,0 +1,15 @@
+# The opening movie (movies/intro.mad), 81 seconds. Seconds from the start, then the words.
+# Short lines on shot changes; each waits for the one before it to finish.
+# offset <seconds> moves every line later (or earlier, if negative).
+offset 0
+0 A man in a long coat walks off.
+8.2 Men in an alley, armed with planks and bats.
+20.8 Crews gather on a subway platform and in the street.
+33.4 Two crews meet face to face, shouting.
+42 A man in a black suit stands calm at the front.
+46.1 The crowd surges forward.
+53.3 Fights flash by in clubs and alleys.
+60.8 A fighter is slammed onto a Hummer.
+69 Women brawl in a bar.
+72.8 Someone is smashed through a glass door.
+77.3 Def Jam, Fight for N Y.

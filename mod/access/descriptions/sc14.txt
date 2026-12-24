@@ -1,0 +1,7 @@
+# sc14: you come home to find Crow and his men waiting; your girl has been taken.
+0 You walk into your crib smiling. A man with a bat clubs you from behind; you crash to the floor.
+3 Crow sits waiting in your chair, his men around you.
+13 He holds up a lock of hair. Your eyes go wide.
+19 You lunge at him. His men grab you; one presses a bat across your chest.
+41 Crow nods. A bat swings into your gut and you fold on the rug.
+47.8 Crow's men laugh as you lie there.

@@ -1,0 +1,9 @@
+# sc21: the ending.
+1 Far below the window, Crow lies still on the street beside his white limo.
+3.5 You look down at him from the broken window.
+5 Blaze limps in, bloodied, in his number 31 jersey.
+10 He comes close to you.
+15.8 He presses something into your hand: a medallion on a chain.
+17 He heads for the door.
+21.9 You stay at the window, looking out over the city at night.
+27 The city lights fade into the dark sky.

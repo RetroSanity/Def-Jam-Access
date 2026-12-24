@@ -1,0 +1,86 @@
+F0	House's heavy punches are easy to avoid. Move around him and counter punch him. Get the advantage over House by rushing him right from the beginning of the match.
+F1	Bo is a natural born fighter. Don't get caught in a crossfire of his massive strikes. Play to your strengths against Bo and show him how it's done.
+F2	Avoid Nyne's strong punch strikes and hit him back with leg strikes. Keep moving around Nyne until you see an opportunity for a grapple or a quick strike.
+F3	Trick is a sucker against a good Blazin move, so build up your momentum to take him down. Take out Trick with weapons and interactions.
+F4	Weapons are handy tools to get your momentum up fast, but watch out for opponents taking your weapons away. Cruz is a bruiser. He packs a nasty punch and throws a mean grapple. Use speed to maintain your distance.
+F6	Keep moving around Skull until you see an opportunity for a grapple or a quick strike. Take advantage of Skull's slow speed and attack him with quick strikes.
+F7	Look out for Trejo’s big haymaker. Once you've learned to defend against this attack, Trejo will have little chance. Trejo is weak against grapple attacks, if you can strike with quick grapples you can wear him down to nothing.
+F8	Ice-T has been able to blend submissions into martials very well. Stay on your toes when he gets in close. Avoid Ice-T's upperbody submission moves and force him to use his weaker leg attacks.
+F9	Solo’s versatile fighting style is hard to analyze. Taking him down is a matter of careful timing and speedy action. Expose Solo's lack of leg strength to end him.
+F10	Meca has been known to be too reliant on kicks. Get in close and work on his upper body to beat him. The secret to beating Meca is to take it to his body.
+F11	Elephant Man brings wicked kick combos and body blows. Use counters to disrupt his attacks. Avoid running attacks and you should be able to take down Elephant easily.
+F12	Sean Paul fights with a highly unpredictable Capoeira style. Go after him with grapples to take him out early. If your health is low be wary of Sean Paul's flying attacks - they can knock you out.
+F13	Careful counter grappling against Chiang’s ruthless attacks will help you pry open his weak defense spots. Chiang’s specialties are high kicks and palm strikes. Analyze his style to gain the upper hand.
+F14	Be cautious against Masa’a grapple moves. Tap buttons rapidly to escape from his submission tactics. Keep Masa away with distance to avoid his aggressive takedown actions. Strike at him whenever you see an opening.
+F16	Versatility is the word for WC’s fighting style. Quickness and stamina are required to confront this fighter. Do not get too close to WC. Use the environment or the crowd to counter him.
+F17	Crack is a heavy-weight wrestler who can kick and punch. Use counter attacks to win against him. Crack gets tired as the match progresses. If you can outlast him, you can win.
+F18	This old schooler does not know when to quit. His mad street fighting skills will get the best of you if you're not careful. Baxter is a straight up hardcore fighter. He can hold his own and inflict serious damage.
+F19	Gain big momentum on Dan G with a combination of environmental and weapon attacks. A dizzy opponent is a weak opponent. That's the time to strike at Dan G with strong grapples.
+F20	Weaving break dancing and Capoeira together, Crazy Legs will shower you with quick strikes. Expose Crazy Legs' weak upperbody strength and out-punch him.
+F21	A master of the Drunken style, Flava Flav is deceptive and cunning. Outwit him with running attacks. Flava Flav uses his drunken technique to lure you in and strike fast. Keep your distance.
+F22	Magic's main attack is submissions. To beat him, use weapons or work his body with strikes. Stay away from any ground take downs as Magic is second to none in submission moves.
+F23	Watch out for Bubba's grapple attacks. Use your striking attacks to keep him at bay. Take it to Bubba early to win the match.
+F24	Stay alert against Lil Flip’s kick moves. Make sure to create some space when facing him. Lil Flip’s Capoeira style kick moves are fast and fierce.  Try blocking and countering with grapples.
+F25	David Banner is a hard puncher mixed with Greco-Roman style grappling. Avoiding his distance attacks will keep you in the game. The key to Banner is to weather his strike assault with blocks.
+F26	Karate moves are Bless’ favorite. Aim at his lower body to deal him major damage. Timing is crucial. Try to counter Bless in order to boost your momentum.
+F27	Most fighters have a weakness - exploiting this weakness is the key to victory. Use the objects around you for environmental attacks.
+F28	Havoc’s Tae Kwon Do style kicking combos are something to watch out for. Havoc has a nasty high kick. A strong defense is the key to victory.
+F30	Fam-Lay's grapple abillity is weak compared to other fighters, so work to expose this weakness. Execute as many kick moves as you can to deal Fam-Lay big damage.
+F31	Watch for Bonecrusher's extreme power. The safest way to winning is to avoid him and look for a timely attack. Bonecrusher is a mountain of a man. Keep moving until he tires out.
+F32	Slick Rick doesn’t pack the hardest punch, but you need to be wary of his grapple attacks. Keep your distance and wait for Slick Rick’s blind side to open up. Get the takedown before he does.
+F33	Make sure to employ counters to protect yourself from Baby Chris’s kick attacks. Engaging Baby Chris in a close range fight is a bad idea. Keep out of his range and work him from the outside.
+F34	If you can outlast Mack 10, you can frustrate him and take him out. Use open space to keep Mack 10 from getting too close to you.
+F35	Xzibit brings a perfect balance of Kickboxing and Submissions. Attack his upperbody to take him out. Watch out for Xzibit's vicious strong kicks. Get in tight and work his upperbody.
+F36	Look out for Warren G’s clinch. The power he packs in his kicks isn’t easy to recover from. Avoid clinching and throw strikes against Warren G.
+F37	Crow uses his incredible speed and agility to gain the upper hand in a fight. Grapple him to take away his mobility. Crow's defense is second to none. Be sure and vary your attack patterns to keep him guessing.
+F38	Kimora has a long reach. Keep your distance and rush her weak side. Kimora’s strong kicks are dangerous. Counter strike and boost your momentum fast.
+F40	Teck's bullet proof vest makes him hard to beat, but it also slows him down. Keep your distance and wait for an opening to attack. Teck, one of D-Mob's triggermen, is elusive and dangerous. Use the environment to your advantage when fighting him.
+F41	As an ex-Muay Thai kickboxing champ, Santos can really take a beating, so be patient and fight smart. Pepper Santos with big attacks to keep your momentum up and take him out with a Blazin KO.
+F43	Keep Memphis Bleek on his toes by moving around until you see an opening for a quick strike. Memphis Bleek has some serious knee and fist power. Stay out of his range to come through with the win.
+F44	Freeway's hybrid of Martial Arts and Muay Thai make him a powerful striker. Use grapples to defeat him. Matching strike for strike with Freeway is futile; use a grapple strategy to deal with Freeway.
+F45	Ghostface Killah is a power lifter with an attitude. Stay on your toes and wait for an opportunity. Use the environment to your advantage when launching attacks against Ghostface.
+F46	Comp has stamina. Take your time and try to outlast him. Beating Comp is no easy task. Move around a lot and wait until he makes a mistake.
+F47	Capone has a nasty streak. Use weapons and anything else you can get your hands on to even the fight. Use kicks to keep Capone from unleasing punching attacks.
+F48	If you can dance around his submission attempts, you can master NORE. NORE is a streetfighter who also knows submissions, so be wary of both his strong punch and his grapples.
+F50	Counter Joe Budden repeatedly and take the fight to him soon after to end him early. Joe Budden is quick. Countering his strikes is key.
+F51	Scarface is a hard puncher. Timely blocking and countering is the key to pulling off a victory. Scarface is a punisher, but if you can outlast him, you will have a chance at beating him.
+F52	This ex-boxing champ excels in punching. Use caution and constant blocks against O.E. Countering punches will increase your chances to get a strike in against O.E.
+F54	Ludacris is renowned for his lower body strength. Aim high to weaken his health. Look out for Ludacris’ elbow combos when he's clinching. Keep your distance to avoid his grapple strikes.
+F55	Doc’s new take on martial arts blends ball busting street fighter moves, with Jeet Kune Do and Karate. Use blocks to repel Doc's agile strike attacks, and then counter with strong strikes to take him down.
+F56	Blaze is one of the meanest grapplers out there. Look out for his strong grapples. Blaze's main attack is the grapple, and you can repel it well with strong, fast strikes.
+F57	Sticky throws strong punches. Keeping your distance and timely blocking is the key to victory. Apart from his stone-like knuckles, watch out for Sticky's running attack.
+F58	Crow uses his incredible speed and agility to gain the upper hand in a fight. Grapple him to take away his mobility. Crow's defense is second to none. Be sure and vary your attack patterns to keep him guessing.
+F59	Pace yourself against D-Mob. He does not tire easily. Using weak strike combos will build your momentum quickly.
+F61	Execute more moves to gain more bonus points to earn extra cash. You can discard a weapon by pressing the grapple button.
+F62	Repeating moves over and over again may result in penalties. Weapons are an easy way to get your momentum up fast, but watch out for opponents taking your weapons away.
+F64	Kim's martial arts style is based off her speed and agility. Beware of her flying attacks when your health is in danger. Take Lil' Kim out early to win the match.
+F65	Use caution against Shawnna to guard against her fast attacks. Watch out Shawnna’s knee kicks from a clinch. Build your momentum before it's too late.
+F67	Cindy is weak against submissions and other big grapple moves. Use these to take her out. Don't be deceived by Cindy's smooth moves. Boosting your momentum can decide the outcome of the fight.
+F68	Use combo strikes to build your momentum quickly. Using weak strike combos will build your momentum quickly.
+F70	Mix up your moves to maximize scoring and momentum gains. Use combo strikes to build your momentum quickly.
+F72	Press the Block button to block and roll away from your opponent's attacks while you are on the ground. Don't forget to use crowd double team moves to attack your opponent. The crowd is always willing to help you out.
+F73	Watch out for the crotch shot! Opponents getting up can hit you with a crouching attack if you don't block. Most fighters have a weakness - exploiting this weakness is the key to victory.
+F74	To knock out your opponent, perform a weapon attack, an environmental attack or a special move. Instead of going straight for a grapple, try throwing your opponent off balance with a quick jab in the face.
+F75	This five-time gauntlet champion has more moves than you can count. His only weakness is speed. Henry Rollins will do whatever it takes. You have to be prepared to do the same.
+F76	Pockets is sneaky. Be on the lookout for trick attacks. Destroy Pockets with strong strikes to expose his lack of Toughness.
+F77	Prodigy’s submission and kickboxer moves are something you need to think about before taking him on. Pay attention to Prodigy’s Ba Ji Quan style moves.
+F80	Sticky throws strong punches. Keeping your distance and timely blocking is the key to victory. Apart from his stone-like knuckles, watch out for Sticky's running attack.
+F81	Blaze is one of the meanest grapplers out there. Look out for his strong grapples. Blaze's main attack is the grapple, and you can repel it well with strong, fast strikes.
+F82	Blaze is one of the meanest grapplers out there. Look out for his strong grapples. Blaze's main attack is the grapple, and you can repel it well with strong, fast strikes.
+F83	Pace yourself against D-Mob. He does not tire easily. Using weak strike combos will build your momentum quickly.
+F84	Pace yourself against D-Mob. He does not tire easily. Using weak strike combos will build your momentum quickly.
+Vsubway	You can fight on the train tracks, but watch out for incoming trains! Smash your opponent into the pop machine to gain a new weapon.
+Vbabylon	Use the fluorescent lights to inflict damage on your opponent. Use the circuit breaker for an environmental attack.
+Vclub 357	Climb the turnbuckles in the corners to launch diving attacks. Look for weapons to help turn the tables on your opponent.
+Vdragon	Break the wooden fence and throw your opponent out the ring! Three wall interactions will break the wooden fence.
+Vfoundation	Knock your opponent into the crowd and grapple him to do a double-team move. Throw your opponent against a post or speaker for major damage.
+Vgun hill	Smash your opponent into a door four times to get an especially vicious surprise. Destroy three sections of your opponent's SUV to TOTAL it for the win.
+V7th heaven	Use the walls surrounding the fight area to set up interactions. Grabbing the bottles first will help lead you to victory.
+Vlimit	Look for objects in your environment that you can use for attacks. Try throwing your opponent against the jukebox or the pool table.
+Vmurder	Use various fence interactions to wreak maximum damage on your opponent. Throw your opponent against the cage door and grapple him to perform a door interaction.
+Vthe pit	Construction tools make powerful weapons. Perform diving attacks from the top of the sandbags.
+Vred hook	Watch out for falling debris and the ring of fire! The fire ring closes in on you as time passes by. Throw your opponent into the fire and make him burn.
+Vred room	The crowd will throw weapons in based on the intensity of the fight. Grab one as soon as you see it. Throw your opponent into the ropes to set up big attacks.
+Vterror dome	Use the concrete walls to your advantage. Climb the steel columns to launch diving attacks on your opponent.
+F69	Carmen's style is a mixture of martial arts and kickboxing. Watch out for her ability to clinch. Carmen is fast. React quickly to counter her speed.
+F78	Get the upper hand on Eric Sermon by building momentum early. Build up your speed to disarm Eric Sermon’s power and quickness.

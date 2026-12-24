@@ -1,0 +1,4 @@
+# sc04: the crew's back room, planning against Crow. Dialogue nearly all through.
+0 The crew's back room. Blaze sprawls on a couch; D-Mob, in a pinstripe suit, sits at a round table with the crew.
+7.1 You walk in late.
+69.3 Blaze cracks his knuckles, grinning.

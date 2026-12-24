@@ -1,0 +1,3068 @@
+0017C98F	YOU CAN'T HAVE MORE THAN ONE TATTOO STYLE ON A BODY PART.
+002CFE40	Haven't spoken
+003B30FC	JACKET COLOR
+005603DD	Standard
+005603FE	Standard, Long
+0056041F	Square Belt Buckle
+00560440	Square Belt Buckle, Long
+00560461	Round Belt Buckle
+00560482	Round Belt Buckle, Long
+005604A3	Low with Square Buckle
+005604C4	Low with Square Buckle, Long
+005604E5	Low with Round Buckle
+005607FD	Low with Round Buckle, Long
+0056081E	Standard
+0056083F	Standard, Long
+00560860	Square Belt Buckle
+00560881	Square Belt Buckle, Long
+005608A2	Round Belt Buckle
+005608C3	Round Belt Buckle, Long
+005608E4	Low with Square Buckle
+00560905	Low with Square Buckle, Long
+00560926	Low with Round Buckle
+00560C3E	Low with Round Buckle, Long
+00560C5F	Strings Out
+00560C80	Strings In
+00560CA1	FIT_123_0023
+00560CC2	FIT_123_0024
+00560CE3	FIT_123_0025
+005DD1DB	PLATINUM
+00660C51	OTHER
+00884561	Chinstrap ^ Light Mustache
+009F9E4C	Owned. Wear it?
+00AB2ECE	CHOOSE CLOTHING
+00DED074	Watch out for the crotch shot! Opponents getting up can hit you with a crouching attack if you don't block.
+00DED095	Most fighters have a weakness - exploiting this weakness is the key to victory.
+00E1CBDC	FIRE RETARDANT
+0125B38B	Yellow/White
+0135A0E6	HAIR
+019ABA5D	Smash your opponent into the dumpster to knock the pipe loose.
+019ABA7E	Car parts make handy weapons.
+02491F6E	Classic Aviators - Black Frame
+02491F8F	Classic Aviators - Silver Frame
+02491FB0	Classic Aviators - Gold Frame
+027639F5	INT'L BUSINESS DEVELOPMENT DIRECTOR - AKI
+02763A58	ADDITIONAL PRODUCTION - EAC
+02763DD3	ADDITIONAL PROGRAMMING - EAC
+02763DF4	ART DIRECTOR
+02763E15	ART PRODUCTION MANAGER - EAC
+02763E36	LEAD ANIMATOR - EAC
+02763E78	LEAD MODELER - EAC
+02763E99	MODELERS
+02763EBA	LEAD LIGHTER - EAC
+02763EDB	LIGHTERS - EAC
+02763EFC	TECHNICAL ARTISTS - EAC
+02764214	LEAD CONCEPT ARTIST
+02764235	CONCEPT ARTISTS
+02764256	LEAD INTERFACE DESIGNER
+02764277	INTERFACE DESIGNERS
+02764298	ADDITIONAL ART - EAC
+027642B9	AUDIO LEAD - EAC
+027642DA	AUDIO TEAM - EAC
+027642FB	ADDITIONAL AUDIO
+0276431C	SCREENWRITERS
+0276433D	AUDIO POST PRODUCTION - EAC
+02764655	DEVELOPMENT DIRECTORS - EAC
+02764676	PRODUCTION SUPPORT - EAC
+02764697	PRODUCTION SUPPORT - AKI
+027646B8	QA PROJECT MANAGER
+027646D9	QA TEAM LEADS
+027646FA	TESTERS
+0276471B	LOCALIZATION COORDINATOR 
+0276473C	LOCALIZATION PROJECT MANAGER 
+0276475D	TRANSLATION COORDINATOR 
+0276477E	LOCALIZATION TEAM LEAD 
+02764A96	SENIOR TESTER 
+02764AB7	INTERNATIONAL TESTER 
+02764AD8	LANGUAGE TESTERS 
+02764AF9	TRANSLATORS 
+02764B1A	MARKETING DIRECTOR 
+02764B3B	PRODUCT MANAGER
+02764B5C	MARKETING TEAM
+02764B7D	PUBLIC RELATIONS
+02764B9E	SPECIAL THANKS
+02764BBF	MUSIC LICENSING
+02764ED7	BUSINESS AFFAIRS
+02764EF8	DEF JAM EXECUTIVE BOARD
+02764F19	EA THANKS
+02764F3A	DEF JAM THANKS
+028226E1	The Iceberg
+0289D02F	ONE ON ONE
+02A4B67F	
+02B440D0	Carmen's style is a mixture of martial arts and kickboxing. Watch out for her ability to clinch.
+02B440F1	Carmen is fast. React quickly to counter her speed.
+02B83941	Red/Yellow/Black
+02FB02FF	Carolina Blue
+031EEBDE	Still think we ain’t getting to Crow?
+0376B031	Red/White/Blue
+0380A882	STORY CHAMPS
+03C24030	INK THIS TATTOO?
+03C7F42F	$ FROM POINTS
+03D65354	BARBER SHOP
+04243B5F	Congratulations! You have won a match with no health loss.
+043AFDC0	HAIRCUT
+045623BB	ITEM NAME:
+046F4D04	Tonight, tonight at The Chopshop!
+046F4D25	The winners, y’all roll out in the limited edition Phat Farm ride...
+046F4D46	And a bundle of cash!
+046F4D67	The lady’s got good taste.
+046F4D88	Don’t know what she’s doing with YOU though.
+046F4DA9	Hey you know I’m taking this home with me tonight, right?
+046F4DCA	Shit, I might take you home with me too, baby.
+046F4DEB	You’re not my type.
+046F4E0C	You sure about that homey?
+046F5124	Cause I’m the type that’ll punch a hole in your face right now.
+046F5145	Hey man, you fighting tonight?
+046F5166	I am now.
+046F5187	If you need a partner, I’m your man.
+046F51A8	Nah man, forget him.  Roll with me and we’ll clear this place out.
+046F51C9	Whoever fights with me better be happy with the cash...
+046F51EA	Cause I’m taking the truck.
+049E480F	Wire Aviators
+049E4830	Wire Aviators - Silver Frame
+049E4851	Wire Aviators - Gold Frame
+04A279C4	Baggy Denim
+04A279E5	Baggy Stonewash Jeans
+04A27A06	Baggy Distressed Jeans
+04A27A27	Baggy Acid Wash Jeans
+04A27A48	Baggy Yellow Acid Wash Jeans
+04A4AB48	Enyce 5 Pocket Jeans
+04A4AB69	Enyce Chenille Jeans
+04A4AB8A	Enyce Leather Quilted Jeans
+04A537A9	Phat Farm Corner Tuck ^ Stitch Denim
+04A537CA	Phat Farm Piece Maker
+04A6506B	Sean John Signature Jeans
+04A6508C	Sean John 2 Jeans
+04A650AD	Sean John Hammer Loop Jeans
+04A650CE	Sean John Hammer Loop Jeans
+04B4E195	
+04D6E5A1	PERFECT HEALTH
+04D74F82	Dragon House
+04EA905D	SCORE
+04F2E70D	Olive Camo
+04F45AF2	MATCH SUMMARY
+04FD7A57	TEAM
+05001FAF	NO, THAT'S WRONG. TRY AGAIN
+0504AF26	SHOP
+0508B0B2	MATCH TYPE
+05463A9D	Damaged game
+05740C7B	White/Varsity Red
+05B007C9	Never again
+05F308B7	Climb the turnbuckles in the corners to launch diving attacks.
+05F308D8	Look for weapons to help turn the tables on your opponent.
+0629E447	
+0694327F	Lt Graphite/Sport Royal
+06D987AB	
+06F370D1	Specs - Silver Frame
+06F370F2	Specs - Gold Frame
+06FA066D	
+072C7823	Good work
+073433D2	Gain development points and maximize health skill in the Gym.
+0743A864	Use various fence interactions to wreak maximum damage on your opponent.
+0743A885	Throw your opponent against the cage door and grapple him to perform a door interaction.
+077FDF46	What the hell do you think you’re doing?
+077FDF67	We were uh-
+077FDF88	We were just leaving.
+077FDFA9	Not so fast, bitch.
+07FB4A44	Comp has stamina. Take your time and try to outlast him.
+07FB4A65	Beating Comp is no easy task. Move around a lot and wait until he makes a mistake.
+08013922	Short Clean
+08096A60	NO, NOT AT ALL
+0832CA50	Crow uses his incredible speed and agility to gain the upper hand in a fight. Grapple him to take away his mobility.
+0832CA71	Crow's defense is second to none. Be sure and vary your attack patterns to keep him guessing.
+08362159	Weapons are handy tools to get your momentum up fast, but watch out for opponents taking your weapons away.
+0836217A	Cruz is a bruiser. He packs a nasty punch and throws a mean grapple. Use speed to maintain your distance.
+08E55F91	SHOES
+08E74483	SHIRTS
+094C0833	SANDALS
+094E151B	Reebok Wraparounds
+095381EF	Gain big momentum on Dan G with a combination of environmental and weapon attacks.
+09538210	A dizzy opponent is a weak opponent. That's the time to strike at Dan G with strong grapples.
+097759FD	Congratulations! You have performed 50 K.O's.
+0981A0C4	Crow
+09D2508C	Bucket Hat
+09D3F5AF	Def Jam U Terry Bucket Hat
+09DD2F0A	Capone has a nasty streak. Use weapons and anything else you can get your hands on to even the fight.
+09DD2F2B	Use kicks to keep Capone from unleasing punching attacks.
+09F24E2A	White/Red
+09F7C452	SWEATERS
+0A1AE780	Red/Gray
+0A2A043F	K.O.
+0A2D1F17	Pace yourself against D-Mob. He does not tire easily.
+0A2D1F38	Using weak strike combos will build your momentum quickly.
+0A7D26B1	Learn a new special move in the Gym.
+0A7F4F48	Smash your opponent into a door four times to get an especially vicious surprise.
+0A7F4F69	Destroy three sections of your opponent's SUV to TOTAL it for the win.
+0ACCBF73	Black
+0ACCBF94	White
+0ACCBFB5	Red
+0ACCBFD6	Orange
+0ACCBFF7	Yellow
+0ACCC018	Green
+0ACCC039	Light Blue
+0ACCC05A	Blue
+0ACCC07B	Purple
+0ACCC393	Pink
+0ADED7F4	Olive
+0ADED815	Brown
+0ADED836	Orange
+0AF0F075	White
+0AF0F096	Yellow
+0AF0F0B7	Red
+0AF68CA8	Pack it up
+0B0308F6	Red
+0B3BA987	Black/Orange
+0BD26C81	3 vs 1 HANDICAP
+0BD6C965	Snowman
+0C0BCA43	Messy
+0C1B57FE	Knuckle up
+0C27792D	Plaid Flat Top Bucket Hat
+0C27794E	Camo Flat Top Bucket Hat
+0C28058E	Jordan Carolina Bucket Hat
+0C2D8158	Rocawear Bucket Hat
+0C3398A7	Yo, it's Manny. I got a bunch of new flash that just came in. You should come down to check it out.
+0C3BE817	FRONTS
+0C4D250B	When you're facing an opponent who likes to grapple, use striking attacks to hold him off. If you time your strike just as he is about to grab you, you can throw his arms off and open him up to a counter attack.
+0D4BB549	Six feet deep
+0D5DCF0C	Blue
+0D5DCF2D	Red
+0D5DCF4E	Green
+0D5DCF6F	Purple
+0D843A99	Crack is a heavy-weight wrestler who can kick and punch. Use counter attacks to win against him.
+0D843ABA	Crack gets tired as the match progresses. If you can outlast him, you can win.
+0DABFA12	SQUARE DIAMOND
+0DE43EBE	Smoke Green
+0E01FA4F	Def Jam® and Fight For NY™ and all associated logos and marks are used under license from DJR Holdings, LLC and Simcoh, LLC.  Phat Farm™ is used under license from Phat Fashions, LLC.  Def Jam artists appear courtesy of The Island Def Jam Music Group.
+0E56FB1D	LEARN THIS STYLE?
+0E6AD3CC	HAIR WITH YOUR OUTFIT
+0E70809F	It ain't over
+0E7CA1CE	Beret
+0E7CA1EF	Plaid Beret
+0E7CA210	Patterned Beret
+0E7CA231	Striped Beret
+0EBDFF9E	A master of the Drunken style, Flava Flav is deceptive and cunning. Outwit him with running attacks.
+0EBDFFBF	Flava Flav uses his drunken technique to lure you in and strike fast. Keep your distance.
+0EC24920	Stay alert against Lil Flip’s kick moves. Make sure to create some space when facing him.
+0EC24941	Lil Flip’s Capoeira style kick moves are fast and fierce.  Try blocking and countering with grapples.
+0ED0D1D5	Red/Yellow/Green
+0F4003A7	Thin Bracelet Style 1
+0F4003C8	Thin Bracelet Style 2
+0F4003E9	Thin Bracelet Style 3
+0F40040A	Thin Bracelet Style 4
+0F40042B	Flat Style
+0F40044C	Bangle
+0F40046D	Studded
+0F40048E	Beaded
+0F4004AF	Chain
+0F4007C7	Ice Loop
+0F4007E8	Fat Bracelet Style 1
+0F400809	Fat Bracelet Style 2
+0F40082A	Fat Bracelet Style 3
+0F40084B	Fat Bracelet Style 4
+0F40086C	Fat Bracelet Style 5
+0F5BE446	Denim Shorts
+0F5BE467	Faded Denim Shorts
+0F5BE488	Distressed Denim Shorts
+0F5BE4A9	Acid Wash Denim Shorts
+0F5BE4CA	Yellow Acid Wash Denim Shorts
+0F5EA22B	Phat Farm Reverse Yoke Denim
+0F5F2E8C	State Property Denim
+0F5F2EAD	State Property 2-Way Loop Canvas
+0F8BEEDA	
+0FA0DDEA	Big mistake
+0FE36AB3	CREATE USER ID
+1004F6E5	Wager
+101422DF	DEF JAM TIP
+10165B64	Shaggy
+1020F340	POLYNESIAN
+106BFAF1	E Navy
+10ADFB88	CHEST
+10C5A940	I got your back
+111DD4D6	CHOOSE FIGHTER
+1136921E	Yo, it's Stingray. I learned some new styles I think you're gonna like. Come on in and let me show you.
+117B47C2	STRIKING BLOW
+11A043A9	When you're fighting in a place that has a crowd, make sure you get them involved in the action. Throw or knock your opponent into the crowd to set up big moves, and always be on the lookout for weapons.
+11C748AB	E Navy/Red
+11FC754B	K.O. KING
+122743FF	TOTAL COST TO INCREASE:
+124B2CD8	REMOVE THIS ITEM?
+125A1F86	Where you at?
+128F47E0	Congratulations! You have achieved 50 wins.
+12B0D964	Silver
+12B66DAB	PUNCHED A TICKET
+12C02A93	Watch out for Bubba's grapple attacks. Use your striking attacks to keep him at bay.
+12C02AB4	Take it to Bubba early to win the match.
+12D48358	Dark Brown/White
+12DF55B0	TRIBAL 1
+12DF55D1	TRIBAL 2
+12FB807F	PANES SMASHED
+1318B2C2	BUY THIS WATCH?
+131FEE16	
+1341F222	50 WINS
+135432C7	Club 357 plays host to a very special bout…
+1393E0BC	Use objects in the environment to your advantage.
+1393E0DD	Stay away from the crowd - unless they're holding a weapon for you to use.
+14142EFC	Buttoned Up
+14142F1D	Gang Buttoned with T-Shirt
+14142F3E	Half Buttoned with T-Shirt
+14142F5F	Half Buttoned Shirtless
+14142F80	Open with T-Shirt
+14142FA1	Open Shirtless
+14142FC2	Buttoned Up
+14142FE3	Gang Buttoned with T-Shirt
+14143004	Half Buttoned with T-Shirt
+1414331C	Half Buttoned Shirtless
+1414333D	Open with T-Shirt
+1414335E	Open Shirtless
+1414337F	FIT_113_0013
+141433A0	FIT_113_0014
+141433C1	FIT_113_0015
+141433E2	FIT_113_0016
+1420EC85	Full Tied Dreads
+143FEF29	Black/Sport Royal
+147C3281	ARTIST
+14807AC3	STYLES
+149B15AB	BUY THIS EYEWEAR?
+14AF4827	You win
+14C72D6A	TAP ANY BUTTON
+14D79793	SELECT THESE CHANGES?
+151CC5FA	Ice-T has been able to blend submissions into martials very well. Stay on your toes when he gets in close.
+151CC61B	Avoid Ice-T's upperbody submission moves and force him to use his weaker leg attacks.
+15E4B545	Mustard/Gray
+1604BABF	Carolina Blue/White
+161B0872	Up your arsenal
+161CAEAF	FACE + NECK
+16586E66	Black/Red
+16665F2F	Blue w/Black Belt
+16694928	Freeway's hybrid of Martial Arts and Muay Thai make him a powerful striker. Use grapples to defeat him.
+16694949	Matching strike for strike with Freeway is futile; use a grapple strategy to deal with Freeway.
+1684A964	Voicemail: %s of %s
+16C82D4E	Light Blue
+16C9298D	D-Mob mentioned that you might be interested in some jewelry. You should come down to my showroom and I will show you my creations. I know you will love what I have to offer.
+16DD16FD	That’s what I’m talking about: whooped that ass!
+16DD171E	Yo what’s up?
+16DD173F	Lighten up, man.  The plan’s working.
+16DD1760	Is it?
+16DD1781	I mean sure we’re winning some fights, but how do we know we’re getting to Crow?
+16DD17A2	So that’s your ride huh?
+16DD17C3	No wonder you wanted this one so bad.
+16DD17E4	Hey shut up and listen man.
+16DD1805	Crow wants you to stay up out of his clubs.  That’s it.
+16DD1B1D	Or what?
+16DD1B3E	Or we’re gonna give you a dirt nap.
+16DD1B5F	You tell Crow, if he’s tired of losing...
+16DD1B80	Maybe he should find himself a real fighter.
+16DD1BA1	Oh!  So you’re a real fighter, huh?
+16DD1BC2	Let’s see how well you do fighting on your own.
+170470C8	Crow's history
+17259F99	Light Gray
+1725AF32	Light Green
+1725B09D	Light Gray
+1762B98A	ALREADY INKED
+17A23380	LAST MAN STANDING
+17AEEFEB	Hey yo… you know what they say: clothes make the man. You gotta come down and check out the new stuff we just got in. I know you're gonna like it.
+17E2667E	Congratulations! You have learned all Blazin' moves in the Gym.
+182B7DA6	Eraserhead
+182D7823	Just get out of here.
+182D7844	No way.  You’re coming with us.
+182D7865	Leave me...
+182D7886	Forget it!
+182D78A7	Crow’s gonna die for this!
+182D78C8	No!  Remember what I said-
+182D78E9	That ain’t the way.
+182D790A	Police, freeze!
+182D792B	Now get the hell out of here.
+182D7C43	C’mon, let’s go!
+182D7C64	We got work to do.
+182D7C85	Yeah!  We gotta hit Crow back tonight!
+182D7CA6	No way.  That’s exactly what he expects us to do. He’ll be waiting.
+182D7CC7	What?  So we just run away scared?!
+182D7CE8	Do I look scared?
+182D7D09	No.
+182D7D2A	But I ain’t stupid either.
+182D7D4B	We gotta do things the right way.
+182D7D6C	D-Mob’s way.
+182D8084	We take Crow’s turf by beating his fighters.
+182D80A5	Yeah, you’re crippled and half the crew’s jumped town.
+182D80C6	Man, we’re gonna need some help.
+182D80E7	Hey!
+182D8108	What’s going on?
+18370CA2	Learn new styles and moves and upgrade your skills
+18632E60	BUY THESE GLOVES?
+18703113	Countering
+18730CB4	Semi-finals for the FFA tournament are going down this week at The Foundation. It's gonna be tough, but you can pull it out.
+187FED39	ANNOUNCER
+189510C0	LEARNING MOVES
+190ABB0D	PERFECT MATCH
+194B933D	Fight smart - use the ropes and corners to your advantage.
+194B935E	Throw your opponent into the corner and grapple him to perform a corner attack.
+19599969	We gonna finish this
+196C51DC	COST:         POINTS
+19BEF447	Hairstyle
+19CADB71	Blue/Red
+1A0EE92C	LOCKED
+1A11E0AC	Black/White
+1A3BE1A7	POINTS AVAILABLE:
+1A6DB0EF	The most exclusive gentlemen's club in Manhattan.
+1A8DC2FA	Song
+1A8E4EF8	SPEND
+1AC559B4	Environmental
+1AF25EF1	Complete Story Mode with 80% or higher winning average.
+1B3E0A65	You looked great out there.
+1B3E0A86	I’ll be right back.
+1B3E0AA7	Whoa, watch yourself partner.
+1B3E0AC8	Remember: hell hath no fury like a woman scorned.
+1B768118	PLAY MORE TO UNLOCK
+1B78396A	CHOOSE GIRLFRIEND
+1B79336D	ANNOUNCER
+1B813E93	(Press       to PREVIEW)
+1BFC6829	Indigo
+1D01BC1B	Green/Yellow
+1D1A8255	KO Techniques
+1D2BCD73	“ ‘Nuff Respect” Performed by Big Daddy Kane Written by Antonio Hardy, Gary Rinaldo, Hank Shocklee and Ali Theodore © 1992 Shocklee Music (BMI) administered by Reach Global Songs, a div. of Reach Global, Inc. and BDK Mamawaulde Publishing Recording courtesy of Geffen Records under license from Universal Music Enterprises
+1D2BCD94	“See About Ya” Performed by Beezel feat. David Banner & Bonecrusher Written by Lavell Crump, Wayne Hardnett and Vida Brinson Produced by David Banner © 2004 Crump Tight Publishing and BMG Music Songs, Inc. (ASCAP) o/b/o Bonecrusher Music and Copyright Control Bonecrusher appears courtesy of So So Def Records/Zomba Label Group under license from BMG Film & TV Music David Banner appears courtesy of Big Face Entertainment Recording courtesy of The Island Def Jam Music Group under license from Universal Music Enterprises
+1D2BCDB5	“Get It Now” Performed by Bless Written by Ben Rinehart © 2004 Copyright Control Recording courtesy of Platinumberg Entertainment
+1D2BCDD6	“Seize The Day” Performed by Bless feat. Dexter D. Written by Ben Rinehart © 2004 Copyright Control Recording courtesy of Platinumberg Entertainment
+1D2BCDF7	“Make It Hurt” Performed by Busta Rhymes Written by Trevor Smith and James Dreweitt Yancey © 2004 T’ziah’s Music (BMI) / Famous Music and Universal – Polygram Int. Publishing, Inc. on behalf of it's self and E. P. H. C. Y. Publishing (ASCAP) Recording courtesy of J Records Under license from BMG Film & Television Music
+1D2BCE18	"Yes Sir" Performed by C-N-N (Capone-N-N.O.R.E.) feat. Musaliny-N-Maze Written by Victor Santiago, Kiam Holley, Kevin Risto, Waynne Nugent, Musa ABDallah and Michael Allen Off Da Yelzabulb / Mama Luv Music / Jamal Hayes Music / Lil Kev Music (BMI) Waynne Writers (ASCAP) / Break North Music (SOCAN) Produced by Dirty Swift & Bruce Waynne for Midi Mafia Musaliny-N-Maze appear courtesy of Thugged Out Entertainment Recording courtesy of Def Jam Recordings
+1D2BCE39	“Anything Goes” Performed by C-N-N (Capone -N- N.O.R.E.) feat. Lexxus and Wayne Wonder Written by  Kiam Holley, Victor Santiago, Von Wayne Charles, Christopher Palmer and Anthony Kelly Produced by Tony “CD” Kelly for K. Licious Music © 2003 Mama Luv Music (BMI)/ Off Da Yelzabub (BMI) administered by Warner-Tamerlane Publishing Corp.((BMI)  Flip Da Script Music, Singso WW Music (BMI)  administered by Royalty Network, Musical Overtones (ASCAP), STB Music Inc. and Universal Songs of Polygram Int., Inc. on behalf of itself and Tony Kelly Music (BMI) Recording courtesy of Def Jam Recordings
+1D2BCE5A	“Comp” Performed by Comp Written by Jordan McElveen and Brandon Lamar Heath Produced by B. Lansky for Spit One Productions © 2004 Bang A Rang Gang Publishing (ASCAP) and Spit One Productions Comp appears courtesy of Chocolate City/Def Jam Recordings` Recording courtesy of Def Jam Recordings
+1D2BCE7B	“Get Into It” Performed by Comp Written by  Jordan McElveen and William Durham Produced by Tony Austin © 2004 Bang A Rang Gang Publishing (ASCAP), Copyright Control and Chocolate City, LLC Comp appears courtesy of Chocolate City/Def Jam Recordings Recording courtesy of Def Jam Recordings
+1D2BD193	“We Gon Hit ‘Em” Performed by Deuce, Dub & The Junkyard Gang Written by Joseph Kuleszynski, Andrew Defilippo and Timothy Lavigne Produced by Whiteboy (dub-B) © 2004 Whiteboyz Noize Publishing (ASCAP) Recording courtesy of  Whiteboyz Noize
+1D2BD1B4	“Take A Look At My Life” Performed by Fat Joe Written by Joe Cartagena and Anthony Best © 2002 Joseph Cartagena Music / Jelly’s Jams LLC (ASCAP) and Still Digging Music / BMG Songs (ASCAP) Produced Under License from Atlantic Records By Arrangement with Warner Strategic Marketing
+1D2BD1D5	“Flipside” Performed by Freeway Written by Lesley Pridgen, Justin Smith and P. Zayas Produced by Just Blaze for F.O.B. Entertainment/N.Q.C. Management © 2003 One Way Publishing, F.O.B. Music Publishing (ASCAP) and Peedi Crakk Recording courtesy of Roc-A-Fella Records, L.L.C. under license from Universal Music Enterprises
+1D2BD1F6	“O.G. Original Gangster” Performed by Ice-T Written by Tracy Morrow and Alphonso Henderson © 1991 Universal –Polygram Int. Pub. Inc.  (ASCAP) Recording courtesy of Sire Records Produced under license for Warner Bros. Records Inc. By Arrangement with Warner Strategic Marketing
+1D2BD217	“Pop Off” Performed by Joe Budden Written by Joe Budden, Justin Smith, Sonny Craver and Don Campbell Produced by Just Blaze for F.O.B. Entertainment/N.Q.C. Management and Roc The World © 2004 On Top Publishing administered by Songs of Universal (BMI), F.O.B. Music Publishing (ASCAP) and Elbert Music Co. (BMI) Contains a sample of “Campbell Lock” performed by Don Campbell and The Soul Train Gang. Recording courtesy of Swanson Records Recording courtesy of Def Jam Recordings
+1D2BD238	“Walk With Me” Performed by Joe Budden Written by Joe Budden and Joseph Kuleszynski Produced by Whiteboy (dub-B) © 2004 Songs of Universal (BMI) and Whiteboyz Noize Publishing (ASCAP) Recording courtesy of Def Jam Recordings
+1D2BD259	“Mama Said Knock You Out” Performed by LL Cool J Written by Todd Smith, Marlon Williams, Sylvester Stewart, Geregory Jacobs, William Collins, George Clinton, Jr., Walter Morrison, Leroy McCants and James McCants © 2003 Mijac Music (BMI) , Bridgeport Music, Inc. (BMI) GLG Music, Pubhowyalike Publishing (BMI), Rubberband Music (BMI), Harlem Music Inc., and Jimi Mac Music (BMI).  All rights on behalf of Mijac Music administered by Warner-Tamerlane Publishing Corp. (BMI) Contains a sample of Gansta Boogie  by James and Leroy McCants. Recording courtesy of Amherst Records Recording courtesy of Def Jam Recordings
+1D2BD27A	“What’s Happenin’” Performed by Method Man feat. Busta Rhymes Produced by DJ Scratchator for Tourian Written by C. Smith, T. Smith, H. Jordan. A. Bakshi, R.D. Burman Pinky Phat Music /BMG Music Publishing (BMI)/Wu Tang Publishing/Careers-BMG Music Publishing ,Inc. (BMI)/Starbus Publishing/Ensign Music (BMI)/Tourian Music (ASCAP)/Saregama India Ltd. Contains a sample of “Dum Maro Dum” written by Anand Bakshi and R. D. Burman, published by Saregama India Ltd.  Performed by Asha Bhosle from the LP Hare Rama Hare Krishna courtesy of Saregama India Ltd Busta Rhymes appears courtesy of Flipmode/J Records Recording courtesy of Def Jam Recordings
+1D2BD29B	“Bust” Performed by OutKast feat. Killer Mike Written by Antwon Patton, Michael Render and Myrna Crenshaw © 2003 Chrysalis Music/Gnat Booty Music (ASCAP), AN Aniyah’s Music/Street Top Music (ASCAP) administered by The Royalty Network and Wild Peach Music (BMI) Killer Mike appears courtesy of  Aquemini /Columbia Records Recording courtesy of Arista Records By Arrangement with BMG Film & TV Music
+1D2BD2BC	“Are We Cuttin’ ” Performed by Pastor Troy feat. Miss Jade Written by Timothy Mosley, Micah Troy and Chevon Young © 2002 Virginia Beach Music (ASCAP), Pastor Troy Publishing (BMI) and Whotheellelseitsgonb (ASCAP) Recording courtesy of Universal Records under license from Universal Music Enterprises
+1D2BD5D4	“Move!” Performed by Public Enemy Written by Carlton Ridenhour, Hank Shocklee and Gary Rinaldo Terrordome Music Publishing , LLC (BMI)  and Suburban Funk, Inc. (BMI)  administered by Reach Global Songs and Universal Music Publishing Recording courtesy of Def Jam Recordings
+1D2BD5F5	“America’s Most” Performed by Redman and Method Man Written by Reggie Noble, Clifford Smith, Richard Grant and Raymond Grant Produced by DJ Twinz © WB Music Corp. (ASCAP), Funky Noble Productions, Inc. (ASCAP), Careers-BMG Music Publishing, Inc. (BMI) o/b/o Wu Tang Publishing, Inc. (BMI) & DJ Twinz Productionz (ASCAP) All Rights On Behalf of Funky Noble Productions, Inc. (ASCAP) administered by WB Music Corp. (ASCAP) Recording courtesy of Def Jam Recordings
+1D2BD616	“Let’s Get Dirty (I Can’t Get In Da Club)” Performed by Redman feat. DJ Kool Written by Reggie Noble, Dana Stinson and John Bowman Funky Noble Productions,  Inc. & CLR Inc. (ASCAP) administered by WB Music Corp. (ASCAP) /Dayna’s Day Publishing (BMI) administered by Warner-Tamerlane Music Publishing Corp. (BMI) Produced by Rockwilder for F-5 Productions DJ Kool appears courtesy of Sony Music Recording courtesy of Def Jam Recordings
+1D2BD637	“Lil’ Bro” Performed by Ric-A-Che’ © 2004 Written by  Ricky Dennis, Jerome Foster and Alphonso Brown Produced by Nobody for 12 Nations Inc. & Tone Mason Recording courtesy of  SRC Records/Universal Records under license from Universal Music Enterprises
+1D2BD658	“Let’s Go” Performed by Shawnna Written by Rashawnna Guy and Justin Smith Produced by Just Blaze for F.O.B. Entertainment/N.Q.C. Management © 2004 Dudaman Music (ASCAP)  and F.O.B. Music Publishing (ASCAP) Recording courtesy of Def Jam Recordings
+1D2BD679	“Man Up” Performed by Sticky Fingaz Written by Kirk Jones Produced by Ess Man © 2003 The Fingaz Foundation (ASCAP) Recording courtesy of Sticky Fingaz
+1D2BD69A	“Poppa Large (East Coast Mix)” Performed by Ultra Magnetic MC’s Written by  Keith Thornton, Cedrick Miller, Trevor Randolph, Maurice Smith, Universal Music Publishing, Beats G Productions Superstar International Music and The Fort Music administered by The Game Entertainment Recording courtesy of The Island Def Jam Group under license from Universal Music Enterprises
+1D2BD6BB	“Pistol-Grip Pump” Performed by Volume 10 Written by Dina D. Hawkins, Roger Troutman, Eric Vidal, Nick Vidal © 1993  Careers BMG Music Publishing o/b/o Happ Dogg Music, Volume 10 Music, BMG Songs o/b/o Dos Hermanos Music, Saja Music Co.,  Songs of LaStrada and Sony/ATV Songs LLC, Universal Music Publishing obo Rubber Band Music Recording courtesy of RCA Records Under license from BMG Film & TV Music
+1D2BD6DC	“Mother Mother” Performed by Xzibit Written by Xzibit © 2004 Hennessey for Everyone (BMI) Recording courtesy of Columbia Records By Arrangement with Sony Music Licensing
+1D2BD6FD	“Hard Knock” Performed by Deacon Written by Deacon Courtesy of Notting Hill Music Publishing, Inc. (BMI) Under License from South Bay Music Group
+1D2D5BCD	Repeating moves over and over again may result in penalties.
+1D2D5BEE	Weapons are an easy way to get your momentum up fast, but watch out for opponents taking your weapons away.
+1D35851C	Congratulations! You have used all weapon types.
+1D6006B1	%d / %d UNLOCKED
+1D611BBB	Ludacris is renowned for his lower body strength. Aim high to weaken his health.
+1D611BDC	Look out for Ludacris’ elbow combos when he's clinching. Keep your distance to avoid his grapple strikes.
+1DB8BC02	BIG COMEBACK
+1DE82F5E	FIND ALL WEAPONS
+1E3B51D0	You can earn this trophy by learning all Blazin' moves in the Gym.
+1E478CF5	YOU HAVE SUCCESSFULLY UNLOCKED:
+1E4BF871	If you can outlast Mack 10, you can frustrate him and take him out.
+1E4BF892	Use open space to keep Mack 10 from getting too close to you.
+1E5493F7	Be cautious against Masa’a grapple moves. Tap buttons rapidly to escape from his submission tactics.
+1E549418	Keep Masa away with distance to avoid his aggressive takedown actions. Strike at him whenever you see an opening.
+1E942FEB	Meca has been known to be too reliant on kicks. Get in close and work on his upper body to beat him.
+1E94300C	The secret to beating Meca is to take it to his body.
+1EA364AC	HIGH SCORES
+1F085720	Fade
+1F486D3E	PURCHASE FOR %d DP.
+1F6FAAF6	Reversing Grapples
+1F71D45C	Mix up your moves to maximize scoring and momentum gains.
+1F71D47D	Use combo strikes to build your momentum quickly.
+1F748DE4	CONGRATULATIONS!
+1FC517E4	Hook Burns
+200B502A	
+203764A7	FACE ISN'T QUITE RIGHT
+20571AC5	
+207EBC1B	TRAILER
+2097C4F3	Brown/Black
+20A5CADD	SUBMISSIONS EXPERTS ARE WELL-BALANCED FIGHTERS, CAPABLE OF WEARING DOWN AN OPPONENT'S BODY AND FORCING THEM TO SUBMIT.  
+21018D8E	
+21A69849	If you can dance around his submission attempts, you can master NORE.
+21A6986A	NORE is a streetfighter who also knows submissions, so be wary of both his strong punch and his grapples.
+21C4D397	Fighting Styles
+2255CF23	PREVIEW
+22595BCF	Avoid Nyne's strong punch strikes and hit him back with leg strikes.
+22595BF0	Keep moving around Nyne until you see an opportunity for a grapple or a quick strike.
+228AE339	MAIN MENU
+22C84365	ARM HEALTH
+22CE137D	LEG HEALTH
+22FE2EC6	Short Light Chain
+22FE2EE7	Light Chain
+22FE2F08	Long Chain
+22FE2F29	Short Fat Chain
+22FE2F4A	Fat Chain
+22FE2F6B	Long Fat Chain
+22FE2F8C	Rope Chain
+22FE2FAD	Long Rope Chain
+22FE2FCE	Dog Chain
+22FE32E6	Spike Choker
+22FE3307	Dog Tags
+22FE3328	Bead Necklace
+22FE3349	Shell Necklace
+22FE336A	Fat Shell Necklace
+22FE338B	Shark's Tooth
+22FE33AC	Cross
+22FE33CD	Large Wide Cross
+22FE33EE	Celtic Cross
+22FE340F	Double Crosses
+22FE3727	Ankh
+22FE3748	Dollar
+22FE3769	NBA Street Crown
+22FE378A	Handcuffs
+22FE37AB	Lock
+22FE37CC	Star
+22FE37ED	Def Jam
+22FE380E	Freeway's Chain
+22FE382F	State Property
+22FE3850	Rocafella Records
+22FE3B68	Disturbing Tha Peace
+22FE3B89	Sun God Plate
+22FE3BAA	Double Chain
+22FE3BCB	Industrial Chain
+22FE3BEC	Blaze's Ice Pick
+22FE3C0D	Microphone
+22FE3C2E	Wrench
+22FE3C4F	Indented Cross
+22FE3C70	Wide Cross
+22FE3C91	Bleek's Marcy Chain
+22FE3FA9	Capone's Chain
+22FE3FCA	Crack's TS Piece
+22FE3FEB	Xzibit's Chain
+22FE400C	Fam-Lay's Chain
+22FE402D	Crazy Legs' Chain
+22FE404E	Luda's Skull Chain
+22FE406F	Sean Paul's Chain
+22FE4090	WC's Chain
+22FE40B1	Phat Farm
+22FE40D2	Vendetta "V"
+22FE43EA	D-Mob's Pendant
+22FF0E26	Jumpman Classic Knit Hoody
+23013FAA	Phat Farm Zipped Hoody
+2302586C	Sean John Timeless Fleece Hoody
+2312E841	Lifted Bangs
+233BF857	Black/Green/Yellow
+238EE9DD	ICE-T
+23CF0B7E	LUDACRIS
+23CFA905	Thin Goatee
+2419FC38	Fighting Skills
+244F0344	Congratualtions! Your fighter's charisma has reached 75%.
+24ABA4A0	Light Blue/Gray
+24BBF007	Green/Blue
+24C7DF9F	Green Camo
+2501AD86	CHARISMA
+2515E843	Get Geared Up- Shop for Clothes, Haircuts, Tattoos and Bling
+255E6EC8	Blocking is great, but if you really want to turn the tide of a fight you need to learn to counter. When your opponent punches or kicks you, press Block and Toward your opponent to try and counter his attack. Time it right, and he'll be picking himself up off the floor.
+25D3EA60	FIT_144_0001
+25D3EA81	FIT_144_0002
+25D3EAA2	FIT_144_0003
+25D3EAC3	FIT_144_0004
+25D3EAE4	FIT_144_0005
+25D3EB05	FIT_144_0006
+25D3EB26	FIT_144_0007
+25D3EB47	FIT_144_0008
+25D3EB68	FIT_144_0009
+262644EA	Sand Blast
+264E8A53	Blue Checkerboard
+266F24D9	Skill Bonuses
+268F52ED	White/Sport Royal
+26B4192A	Take a hint
+271D7962	Wolfman
+272E9EF1	HAIR COLOR
+2749DF18	ALREADY IN YOUR WARDROBE FO SHIZZLE
+2792FD92	Purple/Varsity Red
+27949D74	BUY THIS HEADWEAR?
+27A62733	FIRST TO BLAZE
+27B80F4B	BUY THIS JACKET?
+27C06BA7	BUY THIS JERSEY?
+27DA3A26	Triple Spike
+27E8AE09	FIRST TO FALL
+27F9B7E8	BUY THESE BOOTS?
+27FE016A	BUY THESE JEANS?
+282A7C6F	YOU CAN'T HAVE THIS
+282AD0A4	BUY THESE PANTS?
+285DB8CE	BUY THESE SHOES?
+285DC780	BUY THIS SHIRT?
+2862EC95	
+2866096F	BUY THIS SWEATER?
+28C44D7A	Momentum
+290941CB	Magic messed up
+292491B2	ARMS RACE
+292D8C76	Jacob ^ Co. JC-31 w/23ct. Diamond Bezel
+2986CA4C	White w/White Belt
+29E47DB4	PULL [l] AND PRESS [P] OR [K] TO THROW HARD ATTACKS
+29F85D82	Yellow/Purple
+29FDFBA8	Puffy Jacket
+29FDFBC9	Puffy Dark Camo Jacket
+29FDFBEA	Puffy Camo Jacket
+29FE8809	Jumpman Puffy Jacket
+2A47DBDB	What's up? It's Stingray. I just got some new style-books in. Come in and check 'em out…
+2A606EF6	COMPLETED: %s
+2A6E8D19	Look out for Trejo’s big haymaker. Once you've learned to defend against this attack, Trejo will have little chance.
+2A6E8D3A	Trejo is weak against grapple attacks, if you can strike with quick grapples you can wear him down to nothing.
+2A9B421C	Yo Magic, cheer up man!
+2A9B423D	You lost the ride, but-
+2A9B425E	You got yourself a pretty girl!
+2AB30772	Trick is a sucker against a good Blazin move, so build up your momentum to take him down.
+2AB30793	Take out Trick with weapons and interactions.
+2AB52E25	
+2AEA23AC	White/Black
+2AF198A0	Black/Silver
+2AF87CE8	Most fighters have a weakness - exploiting this weakness is the key to victory.
+2AF87D09	Use the objects around you for environmental attacks.
+2B19761B	Charisma
+2B280A83	Top Tied Dreads
+2B3CADB6	Bright Blue
+2B3F80E5	Def Jam® Fight For NY™ uses an Autosave feature.  An icon will be displayed when the hard disk is being accessed.  Please don’t turn off your Xbox console when this icon is shown.
+2B5E6A6C	Get back my clubs
+2B5EB977	White/Brown
+2B7C5A99	WWW.AKI.CO.JP
+2B7CACEC	Ecko Tag Watch
+2BA0919D	Congratulations! You have completed the Tutorial.
+2BBFABDE	REMOVE
+2BE4CB47	Classic beard
+2BE74FF9	Bald
+2BEBA342	Yeah!  That’s what I’m talking about!
+2BEBA363	Send me a postcard from Jersey!
+2BEBA384	Time to celebrate.
+2BEBA3A5	Where are we going?
+2BEBA3C6	Sorry sugar, business.
+2BEBA3E7	Don’t worry baby, I’ll see you later.
+2BEBA408	You did good.
+2BEBA429	Look, we’ve got a lot of work to do...
+2BEBA44A	But first, I want you to have something.
+2BEBA762	This is to show you how much I appreciate what you’ve done for us.
+2BEBA783	Now you’re family.
+2BEBA7A4	Wait!  Don’t do it man!
+2BEBA7C5	Say goodbye, bitch!
+2BEBA7E6	Goodbye, bitch.
+2C2D17AE	Elephant Man brings wicked kick combos and body blows. Use counters to disrupt his attacks.
+2C2D17CF	Avoid running attacks and you should be able to take down Elephant easily.
+2C3137D3	
+2C313B1D	Pink/Black
+2C328ADE	Gray w/Black Belt
+2C533BDF	TUTORIAL
+2C77ECF0	The student finally equals the master. Don't let it go to your head though punk. I'll still kick your teeth in for fun any day of the week.
+2CF99206	BODY'S ALL WRONG
+2D183B17	Green/Yellow/Black
+2D2EDE8B	CONTINUE?
+2D4D43B2	Solo’s versatile fighting style is hard to analyze. Taking him down is a matter of careful timing and speedy action.
+2D4D43D3	Expose Solo's lack of leg strength to end him.
+2D651A18	WEAPON
+2DD7DDB8	Jacob ^ Co. JC-33
+2DD7DDD9	Jacob ^ Co. JC-47
+2E22F05E	A User ID with this name already exists. Please enter a different name.
+2E2BDC0E	Rooftop party spot with ruthless battles taking place every night
+2E4C9556	JAILHOUSE 1
+2E4C9577	JAILHOUSE 2
+2EB08A10	Receive no penalties in a Story Mode match.
+2EC74ACC	Sticky throws strong punches. Keeping your distance and timely blocking is the key to victory.
+2EC74AED	Apart from his stone-like knuckles, watch out for Sticky's running attack.
+2EE876DC	Teck's bullet proof vest makes him hard to beat, but it also slows him down. Keep your distance and wait for an opening to attack.
+2EE876FD	Teck, one of D-Mob's triggermen, is elusive and dangerous. Use the environment to your advantage when fighting him.
+2F329BA4	Pharaoh Rows
+2F9FC1EB	FIGHTING STYLES
+2FB42F5D	JEWELRY SHOP
+2FEF5C68	Thin Pointed Combo
+3000EB36	Perform 25 grapple moves in a match to unlock this trophy.
+300EBA0B	Def Jam U. s/s Striped Rugby Polo
+301177F0	Fila Velour Polo
+3026FE2E	Ecko Bricktop Leather Iced
+30C039A8	Yo it's Snowman. Yo man, I just got a new shipment. You gotta come check it out. Peace.
+30F3B03B	Congratulations! You have maxed out your fighter's lower body strength in the Gym.
+30F7A72B	This is where it ends.
+31854282	Hard Disk Message
+31A0D2D4	I just got a new shipment of merchandise that I think you're going to like. Drop by the shop sometime and I'll be happy to show you.
+31A65A7D	LOWER STRENGTH
+31F97CEF	Total your opponent's vehicle in the Demolition match.
+32672CF2	Joker Boxer Polo
+326845B4	Rocawear Longsleeve Polo
+326DDCE7	DUPLICATE NAME
+327C26CF	Ecko Bricktop
+32930E3B	Maroon
+329B3B02	Maroon/Brown
+32FD4464	TRAIN SKILLS
+330D3491	Varsity Red/Mid Navy/White
+333E67E5	Judgement Day
+334AB5FB	
+33529E2C	Cargo Vest
+335D56D0	SORRY, YOU NEED
+337EFAAC	Nightly battles take place at this redistribution center for stolen vehicles
+339D6178	Sport Royal/Varsity Red
+341C2813	POST MATCH
+348823CD	CHEATS
+34B4A713	KICKBOXING
+34B7662A	Kung Fu Shirt
+34BDEA2A	Round Diamond - .10 ct
+34BDEA4B	Round Diamond - .25 ct
+34BDEA6C	Round Diamond - .33 ct
+34BDEA8D	Round Diamond - .5 ct
+34BDEAAE	Round Diamond - .75 ct
+34BDEACF	Round Diamond - 1 ct
+34BDEAF0	Round Diamond - 1.5 ct
+34BDEB11	Round Diamond - 2 ct
+34BDEB32	Round Diamond - 3 ct
+34BDEE4A	Round Diamond - 5 ct
+34BDEE6B	Round Diamond - 6 ct
+34D14F70	Ecko Rhinomation
+3501D2DF	CANCEL
+3508449D	OFF
+35088DF6	OWNED
+350DBDD3	YES
+359B52EF	Reebok Pro Brushback Metal Baseball Cleats
+360F751E	Dark Stubble
+361D51C9	David Banner is a hard puncher mixed with Greco-Roman style grappling. Avoiding his distance attacks will keep you in the game.
+361D51EA	The key to Banner is to weather his strike assault with blocks.
+363A730C	FIGHTERS
+363ACBA0	Ivory w/Black Belt
+368AFDE7	Studded Wristband
+36A1C7E4	Red/Red
+36A4AE2B	You earned my respect last night, kid. It ain't easy to beat the Iceberg.
+36B46F5E	CROW D-MOB BLAZE STICKY MAGIC CRACK DOC TREJO O. E.
+36B46F7F	SNOOP DOGG CHRIS JUDGE METHOD MAN STICKY FINGAZ BUSTA RHYMES FAT JOE REDMAN DANNY TREJO OMAR EPPS
+36B4739F	ICE-T WC LUDACRIS ROLLINS CARMEN ELECTRA KIMORA LEE LIL' KIM SHAWNNA
+36B473C0	Himself Himself Himself Henry Rollins Herself Herself Herself Herself
+36B477E0	HERO (CLEAN CUT) HERO (COCKY) HERO (GRUFF) HERO (ROUGH) HERO (SMOOTH) HERO (STREET)
+36B47801	MATT HILL SCOTT MCNEIL TY D. JONES DORON BELL TYRONE JACKSON FRANK NITTY
+36B47C21	BONECRUSHER BUBBA SPARXXX CAPONE BABY CHRIS COMP CRAZY LEGS DAVID BANNER ELEPHANT MAN ERIC SERMON
+36B47C42	Chris Lighty
+36B48062	FAM-LAY FLAVA FLAV FREEWAY GHOSTFACE KILLAH HAVOC JACOB THE JEWELER JOE BUDDEN LIL' FLIP MACK 10
+36B48083	Himself Himself Himself Himself Himself Himself Himself Himself Himself
+36B484A3	MEMPHIS BLEEK N.O.R.E PRODIGY SCARFACE SEAN PAUL LAUREN WIRTZER SLICK RICK WARREN G XZIBIT
+36B484C4	Himself Himself Himself Himself Himself Himself Himself Himself Himself
+36B488E4	BABY CHRIS BAXTER BLESS BO CHIANG CINDY J CINDY J (VOICE) CRUZ DAN G HOUSE
+36B48905	HIMSELF DENNIS DA MENACE HIMSELF ADRIAN HOLMES KEVIN LEONG CINDY JOHNSON JOYCE SEVILLA STERN DAVID COBURN DJANGO CRAIG KIETH DALLAS
+36B48D25	JERVIS LAUREN MANNY MASA MECA NYNE POCKETS ROME SANTOS
+36B48D46	PAUL CHRISTIE LAUREN WIRTZER BRIAN HAYES CRAZY BEN HAYAMA EAT EM UP BILLY SLY WILLIAMS SEAN AMSING RICKEY D'SHON COLLINS CLAY RAIDER
+36B49166	SERGEANT STARKS SHANIQUA SKULL SNOWMAN SOLO STINGRAY TECK TRICK
+36B49187	TODD CUMMINGS DEIDRE GRAHAM RAMON FRANCO SEAN STEVENSON DORON BELL TOM PICKETT TONY AUSTIN VIV LEACOCK
+36CC35E2	Spike Burns
+3702BC40	White/Green
+370C8ECB	Karate Gi
+37267811	Ecko The Coda
+372D7434	BUY THIS T-SHIRT?
+377330FA	Green/Red
+3775BF9B	PROMOTE
+37EB8C27	Jumpman Team Flow
+37F07B90	Reebok
+380D2E63	Congratulations! You have performed 50 Blazin' taunts.
+38597BBA	LIL' KIM
+387156C9	3/4 Sleeve V-Neck
+387156EA	2-Tone 3/4 Sleeve V-Neck
+38972F3A	Diamond
+38972F5B	Rose
+38972F7C	Black
+38972F9D	Gold
+389DD499	Just like we thought, Crow and his boys up in Harlem have been eyein' up our turf... Ain't nothing to be worried about though. So far all he done is send second rate chumps down to stir up a little shit in our clubs. Let's hope that's the end of it.
+38A947BB	Silver
+38A947DC	Platinum
+38BFD8A5	50TH BLAZIN'
+38C8539B	Green/Orange
+38D2194A	Sticky's combustible warehouse hideaway
+38E02688	Lightly Taped Fingers
+390382A6	Subject:
+391C99E7	So D-Mob wants me to put your ass to work and get you in shape for the circuit. I can teach you new moves, new styles, and help you improve your fighting skills. Come down to Stapleton when you're ready to sweat.
+3981A8DD	Jacob ^ Co. JC-6
+399215C1	Lightly Taped
+399215E2	Heavily Taped
+39DD90AC	White/Varsity Red/Classic Green
+3A12D74B	
+3A1A063F	Short Caesar
+3A40B4C8	Jordan 18.5's
+3A40B4E9	Jordan Team Deuce-Trey
+3A40B52B	Jordan 18's
+3AC27AAF	
+3AC67F6A	Classic Longsleeve
+3AC67F8B	2-Tone Longsleeve
+3AC7982C	Ecko Chopblock Longsleeve
+3AC7984D	Ecko Seniority Longsleeve
+3AC9C9B0	State Property Standard Longsleeve
+3ACA5611	Sean John Contemporary Felt Longsleeve
+3ACA5632	Sean John Classic Chain Longsleeve
+3AD6C703	Classic Mustache
+3B09688C	as D-MOB
+3B09C412	WC
+3B354F29	Medium Taped Fingers
+3BAA54CE	Syndicate Urban Streetwear.
+3BCFB091	Athletic Watch
+3BCFB0B2	Camo Athletic Watch
+3BCFB0D3	Zebra Athletic Watch
+3BCFB0F4	Athletic Watch
+3BFE9E41	Chocolate
+3C2715E5	CHOOSE STYLE
+3C95DD69	Air Jordan Retro 1
+3C980EED	Phat Farm Hi-Tops
+3D45E904	Build up your fighter by learning more moves and various fighting styles at Stapleton Athletics.
+3D45E925	The more fighting styles you master, the stronger your created fighter becomes.
+3D45ED45	Taunting your opponent will increase your momentum.
+3D45ED66	Be careful - taunting your opponent can put you in a vulnerable state.
+3D45F186	Keep moving until you see an opportunity for a grapple or a quick strike.
+3D45F1A7	If you do not want to submit, you gotta be fast on the buttons.
+3D45F5C7	Mix up your moves to maximize scoring and momentum gains.
+3D45F5E8	Instead of going straight for a grapple, try throwing your opponent off balance with a quick jab in the face.
+3D45FA08	Vary your attack strategy to build your Blazin’ meter faster.
+3D45FA29	A dizzy opponent is a weak opponent. That's the time to strike with strong grapples.
+3D45FE49	Watch out for the crotch shot! Opponents getting up can hit you with a crouching attack if you don't block.
+3D45FE6A	Most fighters have a weakness - exploiting this weakness is the key to victory.
+3D46028A	Fill up all of your skills to develop your create fighter into an established fighter.
+3D4602AB	The higher your points, the larger your rewards.
+3D4606CB	Gain big momentum with a combination of environmental and weapon attacks.
+3D4606EC	Higher charisma means bigger momentum bonuses.
+3D460B0C	Press the Block button to block and roll away from your opponent's attacks while you are on the ground.
+3D460B2D	To knock out your opponent, perform a weapon attack, an environmental attack or a special move.
+3D460F4D	Throw your opponent into the crowd to execute crowd double team attacks.
+3D460F6E	Don't forget to use crowd double team moves to attack your opponent. The crowd is always willing to help you out.
+3D467565	Weapons are handy tools to get your momentum up fast, but watch out for opponents taking your weapons away.
+3D467586	Analyze the differences between each fighting style to gain an advantage.
+3D4679A6	Weapons can be obtained by simply approaching the member of the crowd holding a weapon.
+3D4679C7	Try to find all weapons in each venue to earn extra bonus points.
+3D467DE7	Wrestlers can KO opponents that are in DANGER by using strong grapple attacks.
+3D467E08	Wrestler's strong grapple attacks will KO an opponent in DANGER.
+3D468228	Kickboxers can complete a clinch combo to KO an opponent in DANGER.
+3D468249	Kickboxers can chain clinch grapple attacks into environmental attacks to maximize damage to their opponents.
+3D468669	Streetfighters can use their strong punch haymaker attack to KO an opponent in DANGER.
+3D46868A	Streetfighters can unleash a haymaker attack from a strong grapple.
+3D468AAA	Martial Artists can launch flying attacks by running toward objects and pressing any attack button.
+3D468ACB	Martial Artists can KO opponents using flying attacks.
+3D468EEB	Submissions experts can wear down opponents and make them submit with strong grapple submissions.
+3D468F0C	When facing a Submissions expert, try to keep your distance and prevent him from grappling you.
+3D604D01	Congratulations! You have performed 5 Blazin' taunts in a match.
+3D8A77CA	Heavily Taped Fingers
+3DA9F0F4	YOU HAVE UNLOCKED
+3DFF7D6F	New Gear at SUS
+3E12F743	5 BLAZIN'
+3E249760	Spiked and Iced
+3E51903D	BODY TYPE:
+3E719F42	STYLES
+3E7E7410	UNASSIGNED
+3EE15824	W Goatee
+3EE5341D	Standard
+3EE5343E	Low Front
+3EE5345F	Backwards
+3EE53480	45º with Tilt
+3EE534A1	135º with Tilt
+3EE534C2	225º with Tilt
+3EE534E3	315º with Tilt
+3EE53504	FIT_141_0008
+3EE53525	Tight
+3EE5383D	Regular
+3EE5385E	Loose
+3EE5387F	FIT_141_0012
+3EE538A0	with Tail
+3EE538C1	Tied Back
+3EE538E2	Tied Flapped Front
+3EE53903	Tied Like Sweatband
+3EE53924	Knotted Up Front
+3EE53945	West Coast Style
+3EE53966	Standard
+3EE53C7E	Upside Down
+3EE53C9F	45º with Tilt
+3EE53CC0	135º with Tilt
+3EE53CE1	225º with Tilt
+3EE53D02	315º with Tilt
+3EE53D23	Round Top
+3EE53D44	Flat Top
+3EE53D65	Backwards
+3EE53D86	45º with Tilt
+3EE53DA7	135º with Tilt
+3EE540BF	225º with Tilt
+3EE540E0	315º with Tilt
+3EE54101	FIT_141_0032
+3EE54122	With Feather
+3EE54143	Tied Front Flapped
+3EE54164	Tied Like Sweatband
+3EE54185	Knotted Up Front
+3EE541A6	135º with Tilt
+3EE541C7	225º with Tilt
+3F2F3BED	NO, TAKE ME TO FIGHTER DECISION.
+3F468024	Look out for Warren G’s clinch. The power he packs in his kicks isn’t easy to recover from.
+3F468045	Avoid clinching and throw strikes against Warren G.
+3F549EFC	(Back to DECISIONS)
+3F65F5E9	
+3FA74D47	Orange/Black
+3FEADA74	Use the objects around you for environmental attacks.
+3FEADA95	Pull off special moves to score big points.
+3FEADEB5	Environmental attacks will boost your momentum faster than regular strikes.
+3FEADED6	When your opponent is in Danger, you can achieve a KO.
+3FEAE2F6	Higher Power means more damage.
+3FEAE317	Do you want to score higher points?  Perform a mix of grapple moves and environmental attacks.
+3FEAE737	Max out your momentum meter to enable Blazin’ mode.
+3FEAE758	Simply throwing strikes will not get you anywhere. Use environmental interactions to boost your momentum.
+3FEAEB78	Win matches in Battle Mode to earn rewards points.
+3FEAEB99	Unlock fighters and venues by winning reward points in Battle Mode.
+3FEAEFB9	Timing is the key to effective blocking against your opponent's attacks.
+3FEAEFDA	Press block and toward your opponent to try and counter his attacks.
+3FEAF3FA	Pick up weapons from the ground by pressing the grapple button.
+3FEAF41B	Look for members of the crowd ready to hand out weapons.
+3FEAF83B	Repeating moves gives you less momentum.
+3FEAF85C	Execute more moves to gain more bonus points to earn extra cash.
+3FEAFC7C	You can discard a weapon by pressing the grapple button.
+3FEAFC9D	Have you been to the gym lately? Don't forget to go and learn about other special moves.
+3FFFE846	TOGGLE
+400B792A	YOU HAVE
+401C8BAB	Yo it's Manny. Come check out my new designs at the studio. This stuff's hot.
+4036180F	If you wanna keep winning, you gotta control the momentum of the fight. Work on increasing your charisma and crowd appeal to boost the momentum you earn for each move.
+403F9FFB	SOFT TOUCH
+404F41A7	Hiking Boots
+4054A610	New stuff
+40C6E533	WILL BE LOST OR MATCH WILL BE FORFEIT.
+40F85327	DEMOLITION MAN
+411F02F3	What's up? It's Stingray. Let's update your look. I've got some new ideas… see you soon.
+41440552	Fila BB84 Mid
+41451E14	Reebok Classic Amaze Mid Jag
+415EF3E6	Red/Black
+41A29602	White/Lt Graphite
+41D389B1	Red/Brown
+41FF0598	LEARN MOVES
+422CAE6C	Try to slam your opponent against the chain link fence.
+422CAE8D	Look out for weapons in the crowd.
+422F2881	Twisties
+426EB52F	Perform 50 K.O.s in Story Mode.
+42A46A48	Tall Hiking Boots
+42A9CEB1	Get down to SUS
+42B12276	Inbox
+42BCC306	Press the Block button to block and roll away from your opponent's attacks while you are on the ground.
+42BCC327	Don't forget to use crowd double team moves to attack your opponent. The crowd is always willing to help you out.
+42C42D05	Keep Memphis Bleek on his toes by moving around until you see an opening for a quick strike.
+42C42D26	Memphis Bleek has some serious knee and fist power. Stay out of his range to come through with the win.
+42E1FF72	ROUGH
+42E1FF93	STREET
+42E1FFB4	CLEAN CUT
+42E1FFD5	COCKY
+42E1FFF6	SMOOTH
+42E20017	GRUFF
+42EBE945	Bushy Burns
+42EEE24C	Dark Orange
+43162BB0	CREDITS
+431C5C34	RELIGIOUS
+433B84CE	CHOOSE FIGHTING STYLE
+4371FF5B	PRESS [K] TO KICK
+4374E1DE	
+43992DF3	Fila BB84 Low
+439A46B5	Reebok Low-Tops
+439A46D6	Reebok NYC
+43BF1655	This trophy is given when you have executed 50 Blazin' taunts.
+43C677E2	
+441B21EE	Longsleeve V-Neck
+441B220F	2-Tone Longsleeve V-Neck
+44B1DB5A	Congratulations! You have sucessfully raided the Red Room.
+44D33A51	PRESS [P] OR [K] TO PERFORM SUBMISSION MOVES
+44FEF752	Hot new shit
+4564859C	RAIDED TERRITORY
+456F028D	SORRY, YOU DON'T HAVE ENOUGH POINTS!
+4586FBDE	THAT REWARD IS ALREADY UNLOCKED.
+4587067C	YOU NOW HAVE
+458936AD	You've been challenged to a fight out in Hunt's Point tonight. Looks like someone's got a score to settle with you.
+45B7A80E	This trophy will be awarded when you complete Story Mode.
+45E9F38C	Classic Hi-Tops
+45E9F3AD	Camo Hi-Tops
+45EF2557	CROWD VOTES
+4639B9A2	Classic Rows
+4662B0A1	Watch out for falling debris and the ring of fire!
+4662B0C2	The fire ring closes in on you as time passes by. Throw your opponent into the fire and make him burn.
+466F2657	Fighter
+4672C510	E. Navy
+46D4D170	Crow's Offer
+46F67A66	Tight Combo
+47080934	Earn $10,000 in a match to unlock this trophy.
+4708E11A	Nice job! You've qualified for the next round of the FFA tournament. The action doesn't pick up again for another couple of weeks, so sit tight.
+471EB337	White/Blue
+473D25CB	Crow's cage club plays host to some of the biggest events in the city
+474BE5F2	331_0006_C01_01
+474EBB8A	Rolled Top Hiking Boots
+47541FF3	New shipment at SUS
+47571E2D	TOUGHNESS
+476EAEBD	SONG TITLE
+477C3686	White/Gray
+47F1D7ED	White/Navy
+47F5FDA1	ENTER NEW
+47FB3CB1	White/Red/Blue
+481D18C1	Orange/Gray
+48296F87	Purple
+482BDBCC	Knock your opponent into the crowd and grapple him to do a double-team move.
+482BDBED	Throw your opponent against a post or speaker for major damage.
+483A4029	
+483F1C2D	Classic Low-Cuts
+483F1C4E	Camo Low-Cuts
+486207E5	MANNY'S TATS
+48C76E40	Gray/Red
+48DE8F48	MOVES
+49199680	
+4929FA11	You're a dead man
+492EAB5D	MATCHES
+493A316F	Press START button to continue
+49498C1F	MUSIC
+499B12FD	Chin check
+49A3E42B	Workboots
+49A94894	New look
+49C28FB5	CELTIC
+49D18365	Hey yo it's Snowman. Yo, you gotta come down to the shop. I got some new stuff you're gonna like. Hit me back.
+4A2DC9E9	Light Blue/Yellow
+4AB21C91	I just received a new shipment full of things I think you're going to love. Why not splurge?
+4B8BCF83	Purple/Black
+4BCB5982	Congratulations! You have performed 50 double team moves in total.
+4BF90CCC	Tall Workboots
+4BFE7135	Just came in
+4C5BFFB8	
+4C7E03C4	CROWD MOVE
+4C904469	Dark subway platform and one-time site of an infamous streetfight
+4D2A8843	Midnight
+4D4310DD	(Back to FACE)
+4D573C1A	FACIAL HAIR
+4D675D12	(Back to HAIR)
+4D9541B7	YOU CAN LEARN %d MORE.
+4D9719E7	MOVE STATUS
+4DD353E0	Short Burns
+4E223C66	FACIAL SHAPE:
+4E4E356D	Motorcycle Racing Boots
+4E5399D6	Gear up
+4E7EB3A7	White w/Rasta Laces
+4E812504	Watch out for window attacks. Three strikes, and you're out!
+4E812525	Throw your opponent out of the window to finish off the match with a window KO. 
+4EABC79E	%s / %s UNLOCKED
+4EEC6997	BOTTOMS
+4F24A203	Hey what up, it's Snowman. Hey yo, where you at, you there? Yo man, I just got a new shipment of some hot gear -- you gotta come check this shit out. Holla back man. Peace.
+4F435E68	YOU'VE UNLOCKED ALL THE VENUES!
+4F8907E7	MATCH TYPES
+4F9E4D38	331_0001_N01_01
+4FAEE995	THINK YOU'RE THE FAN FAVORITE? LET THE CROWD DECIDE AFTER 5 MINUTES!
+4FCD136A	Capone Hat
+4FCD138B	Zebra Capone Hat
+4FCD13AC	Patterned Capone Hat
+504BA624	Cobalt
+505DC5AA	Red
+505E6E46	Sky
+50B3E673	%s%% OF STORY COMPLETED
+511132D1	PRESS [P] OR [K] TO PERFORM AN ATTACK
+511E7820	Congratulations! You have won the Chopshop tournament!
+511EB48C	ALREADY IN YOUR WARDROBE
+5121243D	Spider
+513D7CB5	EXECUTIVE PRODUCERS - EAC
+513D7CD6	EXECUTIVE PRODUCER - AKI
+513D7CF7	EXECUTIVE PRODUCER - DEF JAM
+513D8537	PRODUCER - EAC
+513D8558	PRODUCER - AKI
+513D8579	PRODUCER - DEF JAM
+513D8978	PRODUCTION TEAM - EAC
+513D8999	PRODUCTION TEAM - AKI
+513D91FA	TECHNICAL DIRECTOR - EAC
+513D921B	TECHNICAL DIRECTOR - AKI
+513D963B	PROGRAMMING TEAM - EAC
+513D965C	PROGRAMMING TEAM - AKI
+513E04D5	ART DIRECTOR - EAC
+513E04F6	ART DIRECTOR - AKI
+513E1198	ANIMATORS - EAC
+513E11B9	ANIMATORS - AKI
+513E1A1A	MODELERS - EAC
+513E1A3B	MODELERS - EA JAPAN
+513E1A5C	MODELERS - AKI
+513E99B8	INTERFACE DESIGNER - EAC
+513E99D9	GRAPHIC DESIGNERS - AKI
+514289E5	GRAPHIC DESIGNER - EAC
+51428A06	GRAPHIC DESIGNERS - AKI
+514F476E	Pockets is sneaky. Be on the lookout for trick attacks.
+514F478F	Destroy Pockets with strong strikes to expose his lack of Toughness.
+515062B7	Brown/White
+51611DF3	Black/Light Green
+51AF1E56	D-Mob's set up a fight for you against The Iceberg himself, Ice-T. This is your first big shot. Head down to 357 whenever you're ready.
+51C0DC07	HEALTH
+51D12262	CHOPSHOP CHAMPION
+51DDE501	Handlebar
+51E36307	Seventh Heaven gets a makeover from Ludacris and his DTP crew
+5201BEE8	MARTIAL ARTISTS POSSESS AN ARSENAL OF QUICK STRIKE COMBOS AND SUPERIOR DEFENSE. THEY CAN KO OPPONENTS USING FLYING ATTACKS.
+5214D8F6	Blue Camo
+52223C0B	Capone Hat w/Feather
+52223C2C	Zebra Capone Hat w/Feather
+52223C4D	Patterned Capone Hat w/Feather
+52666CAD	Blue/Gray
+52A35F3C	FIT_131_0001
+52A35F5D	FIT_131_0002
+52A35F7E	FIT_131_0003
+52A35F9F	Standard
+52A35FC0	Tongue Out
+52A35FE1	FIT_131_0006
+52A36002	FIT_131_0007
+52A36023	FIT_131_0008
+52A36044	FIT_131_0009
+52A3635C	FIT_131_0010
+52B1646A	PURCHASE ANYWAYS?
+52E3A489	TARGET INDICATOR
+53242108	
+5367F980	Great match, baby.
+5367F9A1	You came through for us again.
+5367F9C2	Looks like my man just took another one of your clubs, Crow.
+5367F9E3	That’s what I want to talk to you about.
+5367FA04	Man this war is costing us both too much money. You know it, and I know it.
+5367FA25	What are you suggesting, a truce?
+5367FA46	Something much more interesting.
+5367FA67	A fight. Winner takes all.
+5367FA88	And the loser?
+5367FDA0	The loser? Hell I don’t know...
+5367FDC1	Loser goes to Jersey.
+5367FDE2	Who are the principles?
+5367FE03	My boy Crack versus your best man.
+5367FE24	Yeah and I’ll make him bleed. Just ask Blaze, he remembers me.
+5367FE45	Alright, you’re on.
+5367FE66	So who’s it gonna be?
+5367FE87	My partner right here.
+5367FEA8	What?!
+5367FEC9	Man this is bullshit!
+536801E1	You better watch yourself.
+53680202	Nah man, you better watch YOURSELF!
+53680223	I’m outta here.
+53680244	Looks like you got yourself a little morale issue there, brother.
+53680265	See you Friday.
+53680286	Don’t worry about Sticky. You just be ready.
+53687E05	THE SYNDICATE
+538D4D5A	WIN DURING DANGER
+53D3C46C	
+53F4432E	
+540F3B91	No controllers
+544053D7	WRESTLING
+547764AC	Wave Cap Bandana Combo w/Flaps
+547764CD	Wave Cap Camo Bandana Combo
+552BB55E	Big Rats Nest
+5549064D	WIN / LOSS
+5572EA18	CPU
+5574621D	FFA
+55785F2E	MOB RULE
+557BC2FA	JOINT POPPER
+557DE0C5	WEAPONS
+558402A8	Olive/Red
+558521A8	SUCKAZ BURNED
+55E1B62A	WWW.EACANADA.COM
+55E87622	Archers Point
+56052296	REMOVE TATTOO
+5627B8EF	USER SETUP
+562CE04E	Win a catfight to earn this trophy.
+564F76BB	STAPLETON ATHLETICS
+567196BE	Congratulations! You have won a match without receiving any penalties.
+5697B03A	Jewelry
+56CC8D4D	Wave Cap Bandana Combo
+56CC8D6E	Wave Cap Camo Bandana Combo w/Flaps
+56E40D4A	SPACE
+56EB899C	BONUS COUNTDOWN TIMER
+57244100	NO PENALTY
+574B65A5	Voicemail:
+577D4174	Win the Inferno Match without touching the ring of fire.
+57D13EBB	CONFIRM
+57F9F94D	You have assigned the maximum number of controllers for this match type.
+5808B3F1	White/Blue/Red
+58631A51	FAT JOE
+58773FA6	
+588EA191	Ghostface Killah is a power lifter with an attitude. Stay on your toes and wait for an opportunity.
+588EA1B2	Use the environment to your advantage when launching attacks against Ghostface.
+58C661DA	PICK A COLOR FOR YOUR NEW JACKET!
+58C85708	GRILLS
+58D548F6	ASSIGNED
+590E0328	Enyce 5 Pocket Jeans
+5921B5EE	Wave Cap Bandana Combo Tied in Front
+5921B60F	Wave Cap Camo Bandana Combo Tied in Front
+592DD568	Yo. I've been working on some new designs. Get down here and check 'em out.
+5936467F	Afro
+594761CC	Every fighting style has unique advantages, and special KO moves that will help you win your fights. By learning new styles, you evolve your moveset, adding depth and variety to your attacks. Come down to the Gym and I'll show you what's up.
+5965B875	TROPHIES
+5975D32D	Gain development points and maximize lower body strength skill in the Gym.
+599E505C	TUTORIALS
+59C5413F	Silver/Yellow
+59C58E32	LET'S SEE WHAT YOU GOT AGAINST HOUSE HERE.
+59F30743	Shovel
+5A57D3F7	Brilliant Blue
+5A730E51	CP ITEMS
+5AC63453	Win 3 Story Mode matches in a row and this plaque will be yours.
+5AE2A8C3	BLAZIN'
+5AF91AB7	Blue
+5B0C8D13	Coco
+5B173791	Dark
+5B17663B	Dark Gray/Light Gray
+5B2A6A1E	Ecru
+5B390010	BROWN EYES
+5B5513F5	Gold
+5B568D02	Gray
+5B569E06	Gray
+5B6186A6	Jordan Wings Shooting Shirt
+5B64D0EC	Sean John Shooting Shirt
+5B76DE8F	Baseball Cap with Wave Cap
+5B76DEB0	Checkered Cap with Wave Cap
+5B76DED1	Colored Cap with Wave Cap
+5BA2C170	White/White
+5BA46759	Development Points
+5BC7CB4E	SELECT NUMBER OF FIGHTERS
+5BCC3F6D	Navy
+5BF4AFA1	Pink
+5C1C3F68	Rose
+5C269535	Sand
+5C562107	Cargo Shorts
+5C562128	Textured Cargo Shorts
+5C562149	Camo Cargo Shorts
+5C56216A	Dark Cargo Shorts
+5C862B9B	
+5CD7C19F	
+5D151A4C	Watch for Bonecrusher's extreme power. The safest way to winning is to avoid him and look for a timely attack.
+5D151A6D	Bonecrusher is a mountain of a man. Keep moving until he tires out.
+5D23E721	VENUES
+5D40D7A0	Thin Full Dreads
+5D46C250	BACK
+5DB64F6D	The crowd will throw weapons in based on the intensity of the fight. Grab one as soon as you see it.
+5DB64F8E	Throw your opponent into the ropes to set up big attacks.
+5DCC0730	Baseball Cap with Wave Cap Alternate Tilt
+5DCC0751	Checkered Cap with Wave Cap Alternate Tilt
+5DCC0772	Colored Cap with Wave Cap Alternate Tilt
+5DFC4460	LEFT BICEP
+5DFD9864	Combo
+5E01C783	LEFT LEG
+5E075E3E	LEVEL 1
+5E075E5F	LEVEL 2
+5E075E80	LEVEL 3
+5E0762A0	LEVELS
+5E30CEDF	Son, it's time you came by and at least had a trim. Remember, when it comes to the ladies: nothin' makes 'em stare like fresh cut hair! See you at the shop.
+5E322678	Varsity Red/Sport Royal
+5E5303F0	White
+5E530411	Black
+5E68D766	RIGHT BICEP
+5E6E5A89	RIGHT LEG
+5E78217E	Please enter a name with at least one character.
+5E8B473C	AVAILABLE:
+5E9A806A	Even the worst kind of ass-kicking can be turned around with the right weapon. If your opponent gets a weapon, remember that your only options are to run, or try and counter his attacks to take the weapon away.
+5EF60E28	Sport Royal/Yellow
+5F23543C	BEATBOX
+5F8984A1	Congratulations! You won 3 matches in a row.
+5FCE2C97	Tinted
+5FE52C25	Light Blue/Dark Gray
+600BD7E8	Jordan Baseball Jersey
+600BD809	Jordan Pinstripe Baseball Jersey
+60103AF0	Joker Tikal Baseball Jersey
+601A2AD7	
+601B01FD	THAT CODE HAS ALREADY BEEN USED.  PLEASE ENTER ANOTHER.
+602D6EE5	HEAVY HITTER
+603C2EE3	3 WINS IN A ROW
+604E6F88	Roadhouse bar known for hot women and a very rough crowd
+60631AE6	Bo is a natural born fighter. Don't get caught in a crossfire of his massive strikes.
+60631B07	Play to your strengths against Bo and show him how it's done.
+606A1149	This ex-boxing champ excels in punching. Use caution and constant blocks against O.E.
+606A116A	Countering punches will increase your chances to get a strike in against O.E.
+606E6BCF	Versatility is the word for WC’s fighting style. Quickness and stamina are required to confront this fighter.
+606E6BF0	Do not get too close to WC. Use the environment or the crowd to counter him.
+6097D60D	Gray/Blue
+60A3C5A5	Gray Camo
+60F5595C	Gray/Gray
+610E6BBD	Tight
+610E6BDE	Loose
+610E6BFF	Tight, Tucked In
+610E6C20	Loose, Tucked In
+610E6C41	Hood Up
+610E6C83	Hood Down
+610E6CA4	Hood Down
+61DD1E78	Dark Blue
+623621E1	CLOSE ONE
+623A90C3	Dark Gray
+623AA1C7	Dark Gray
+627777CB	UNLOCK REWARDS
+62885B86	COPY USER ID
+62A9CC6B	DEATH FROM ABOVE
+63154533	Be less predictable
+63220B4B	White/Yellow
+63B081B7	White/Light Green
+63C3664E	You should really ice yourself out for your next fight. Remember, the crowd loves a man with money. I have some new creations that could be exactly what you're looking for.
+63C654E8	Ecko Unltd. Crucial Sweater
+63C76DAA	Enyce Chenille Applique Sweater
+63C76DCB	Enyce Leather Quilted Sweater
+63C924BA	LT BROWN EYES
+63E35C1D	Here's the deal…
+6442FDA8	BROIL KING
+6445F373	BUY THIS ARMBAND?
+64BC3155	Zoo York Bunker Baseball Jersey
+64DA71DE	Light Stubble
+64DCA33F	Congratulations! You have learned a new special move in the Gym.
+6518B651	Do you want to save the changes you've made?
+656A6DD4	Use the crowd
+656D4975	There you go -- just one match left and you're the champ. Stay tuned for the location of the Final.
+658F4D81	FIRST SPECIAL MOVE
+6596B5B8	ACCESSORIES
+65A18E26	Rough and dirty construction yard where fights go down after dark
+65B5A8D2	Match Purse
+65EE26A9	Sorry I ever doubted you. I should have known you would never turn your back on the family unless things were beyond your control. Things worked out though - Crow finally got what he deserved. Now I need you and Blaze to hold down the fort and keep the crew strong. It's going to be a while before my lawyer works things out here. We straight? Hit me back.
+662FF485	CURRENT CONFIG
+663884BE	Looking Good
+66618A5B	No Belt
+66618A7C	1 Calculated Ankle
+66618A9D	1 Ankle Up
+66618ABE	Both Ankles Up
+66618ADF	Square Belt Buckle
+66618B00	Square Buckle 1 Calculated Ankle
+66618B21	Square Buckle, 1 Ankle Up
+66618B42	Square Buckle, Both Ankles Up
+66618B63	Round Belt Buckle
+66618E7B	Round Buckle 1 Calculated Ankle
+66618E9C	Round Buckle, 1 Ankle Up
+66618EBD	Round Buckle, Both Ankles Up
+66618EDE	Square Buckle Underwear Showing
+66618EFF	Square Buckle, 1 Calculated Ankle, Underwear Showing
+66618F20	Square Buckle 1 Ankle Up, Underwear Showing
+66618F41	Square Buckle, Both Ankles Up Underwear Showing
+66618F62	Round Buckle Underwear Showing
+66618F83	Round Buckle 1 Calculated Ankle, Underwear Showing
+66618FA4	Round Buckle 1 Ankle Up, Underwear Showing
+666192BC	Round Buckle, Both Ankles Up Underwear Showing
+666192DD	Tight
+666192FE	Square Belt Buckle
+6661931F	Round Belt Buckle
+66619340	Low Rise
+66619361	Low Rise, Square Buckle
+66619382	Low Rise, RoundBuckle
+666193A3	Standard
+666193C4	1 Calculated Ankle
+666193E5	1 Ankle Up
+666196FD	Both Ankles Up
+6661971E	Square Buckle
+6661973F	Square Buckle 1 Calculated Ankle
+66619760	Square Buckle, 1 Ankle Up
+66619781	Square Buckle, Both Ankles Up
+666197A2	Round Buckle
+666197C3	Round Buckle 1 Calculated Ankle
+666197E4	Round Buckle, 1 Ankle Up
+66619805	Round Buckle, Both Ankles Up
+66619826	Square Buckle Underwear Showing
+66619B3E	Square Buckle, 1 Calculated Ankle, Underwear Showing
+66619B5F	Square Buckle 1 Ankle Up, Underwear Showing
+66619B80	Square Buckle, Both Ankles Up Underwear Showing
+66619BA1	Round Buckle Underwear Showing
+66619BC2	Round Buckle 1 Calculated Ankle, Underwear Showing
+66619BE3	Round Buckle 1 Ankle Up, Underwear Showing
+66619C04	Round Buckle, Both Ankles Up Underwear Showing
+667515C4	Black w/Black Belt
+66893486	Camo Baseball Cap
+6689C0E7	Jordan Starring Air Pinwheel
+6689C108	Jordan Chrome Pinwheel
+668A4D48	Ecko Crucial Pinwheel
+668AD9A9	Def Jam U Wool Baseball Cap
+668BF26B	Phat Farm Phat Stripe
+668BF28C	Phat Farm Flag Hat
+668BF2AD	Phat Farm P Shield
+668D978E	Fila Vintage Cap
+668F3CB1	Rocawear Core Crown Hat
+668FC912	Zoo York Crackerjack Revisited
+66F38440	Artist
+6700DB04	Unable to load %s.
+670BDE2C	Ecko Mean Joe Knit Jersey
+6726249F	Man, even with the clubs my man’s managed to take for us, we’re still losing out to Crow.
+672624C0	You’re late.
+672624E1	You’re in my seat.
+67262502	Sit your ass down.
+67262523	Don’t get too comfortable.
+67262544	Yo!  So what’s the plan?
+67262565	I say fuck Crow! We go in there strapped and lay his ass out once and for all!
+67262586	Wrong.
+672625A7	We do that, and they’re just gonna hit us back.
+672628BF	What does that solve?
+672628E0	We start shooting up the street and the cops will be all over us.
+67262901	How are we gonna make money with all that heat?
+67262922	So we’re supposed to just roll over and let Crow piss in our backyard.
+67262943	Listen.  Crow thinks fear is power.  But he’s wrong.
+67262964	A beaten dog may fear you, but the second you turn your back he’s gonna strike.
+67262985	Real power comes from respect.
+672629A6	That’s what our code is all about!
+672629C7	We win Crow’s clubs and he won’t have a leg to stand on.
+672629E8	So next step: Blaze, you’re gonna go up against Crack.
+67262D00	You got it, D.  I’ll fold that bitch up like an old wallet.
+674C0F62	You can fight on the train tracks, but watch out for incoming trains!
+674C0F83	Smash your opponent into the pop machine to gain a new weapon.
+67BF9675	Weapons
+67D606F8	White/Dark Blue
+67EC431B	SELECT USER ID
+68259508	ELECTRONIC ARTS presents
+683E2528	That’s what you get for messing with me.
+683E2549	Yo man, c’mon.
+683E256A	You’ve still got a fight to take care of.  You’re up.
+68422CC6	Havoc’s Tae Kwon Do style kicking combos are something to watch out for.
+68422CE7	Havoc has a nasty high kick. A strong defense is the key to victory.
+688DAD5F	Hit the clubs
+68B03CFD	
+68D65B85	Fila Red
+68E502FF	Short Man Chu
+695D4FEA	ASSIGN MOVES
+696106EE	Ecko Hockey Jersey
+69DC0937	Choose the answer that best represents your suspect:
+6A0057C5	STREETFIGHTERS ARE WILDLY UNDISCIPLINED FIGHTERS WITH DEVASTATING PUNCHING ATTACKS. THEY CAN KO AN OPPONENT USING A HAYMAKER PUNCH ATTACK.  
+6A14BF16	Rumble @ The Pit
+6A2F25A6	SHORT HAIR
+6A2FC1DD	Congratulations! You earned a second fighting style.
+6A7C77B4	SKIN TONE (select one)
+6A7CA7EA	SKIN TYPE
+6A7E4A11	Cement boots
+6A83ED15	REWARDS
+6AB099FC	187
+6AB09A1D	Stand Up
+6AB09A3E	The Prequel
+6AB09A5F	Man Up
+6AB09A80	Balls to the Wall
+6AB09AA1	Call The Ambulance
+6AB09AC2	Bombtrack
+6AB09AE3	Front To Back
+6AB09B04	Hang Hang
+6AB09E1C	Iceberg
+6AB09E3D	Animal Instincts
+6AB09E5E	The Crack Attack
+6AB09E7F	Never Scared
+6AB09EA0	Pushover
+6AB09EC1	Street Respect
+6AB09EE2	Swing Time
+6AB09F03	The Fix
+6AB09F24	Readjustment
+6AB09F45	Westside Special
+6AB0A25D	M.A.D.E
+6AB0A27E	Times Up
+6AB0A29F	North Philly
+6AB0A2C0	Southern Hang
+6AB0A2E1	The Show
+6AB0A302	West Threat
+6AB0A323	Pop Off
+6AB0A344	Hell on Earth
+6AB0A365	Hostility
+6AB0A386	Game Over
+6AB0A69E	Rocksteady
+6AB0A6BF	Claw Buster
+6AB0A6E0	Final Frontier
+6AB0A701	Good 2 Go
+6AB0A722	Platinumberg
+6AB0A743	Violator
+6AB0A764	Spine Splitter
+6AB0A785	Double or Nothing
+6AB0A7A6	The World Is Mine
+6AB0A7C7	Queen Bee
+6AB0AADF	Twister
+6AB0AB00	Phat Special
+6AB0AB21	Let's Go
+6AB0AB42	Underground
+6AB0AB63	Lap Dance
+6AB0AB84	No Foreplay
+6AB0ABA5	Repeat Offender
+6AB0ABC6	Skull Fracture
+6AB0ABE7	Speedbag
+6AB0AC08	Kidney Stones
+6AB0AF20	Pop Your Collar
+6AB0AF41	Break Beats
+6AB0AF62	Old School Beat
+6AB0AF83	Face Adjustment
+6AB0AFA4	Flatline
+6AB0AFC5	Don't Come Back
+6AB0AFE6	Rough Night
+6AB0B007	No Way Out
+6AB0B028	House Call
+6AB0B049	Air Pocket
+6AB0B361	Snowjob
+6AB0B382	Back Attack
+6AB0B3A3	Chiropractor
+6AB0B3C4	Perfect Crime
+6AB0B3E5	Air Patrol
+6AB0B406	Throw Dem Bows
+6AB0B427	Latin Twist
+6AB0B448	2.13.61
+6AB0B469	Filipino Pride
+6AB0B48A	Street Sweeper
+6AB0B7A2	Art of Pain
+6AB0B7C3	Snap N' Crackle
+6AB0B7E4	Springboard
+6AB0B805	Foot For Breakfast
+6AB0B826	Darkness Falls
+6AB0B847	Steel Trap
+6AB0B868	Russian Roulette
+6AB0B889	Origami
+6AB0B8AA	Chicken Wing
+6AB0B8CB	Oh My Goodness
+6AB0BBE3	Belly Buck Splash
+6AB0BC04	Pogo Stick
+6AB0BC25	Swan Dive
+6AB0BC46	Over Hard
+6AB0BC67	Upsy Daisy
+6AB0BC88	Let's Dance
+6AB0BCA9	Over And Out
+6AB0BCCA	Backdrop
+6AB0BCEB	Twist N' Slam
+6AC06813	
+6AC74EE3	Black w/Rasta Laces
+6AE26C1F	HYBRID STYLES
+6AE2D600	You and Doc
+6B3624C0	POSITIVE ID?
+6B3B6C93	Gain development points and maximize toughness skill in the Gym.
+6B533A5C	ID Confirmation
+6B871807	Don’t bother waiting up.
+6BBBAB38	Zoo York Not For Losers Jersey
+6C099609	Cocoa Bean
+6C09E670	GO WITH THIS LOOK?
+6C64A0BB	SORRY, YOU DON'T HAVE ENOUGH DEV POINTS!
+6C69E7B7	Subway Survival
+6C9F416F	STICKY FINGAZ
+6CD372B2	Tough fight
+6CEAFB8B	Doc’s new take on martial arts blends ball busting street fighter moves, with Jeet Kune Do and Karate.
+6CEAFBAC	Use blocks to repel Doc's agile strike attacks, and then counter with strong strikes to take him down.
+6CEF9420	Devils Point
+6D058CEB	
+6D095985	Light Gray
+6D19DEAA	Hoody
+6D1AF76C	Ecko Hoody
+6D1AF78D	Ecko Roadwork Hoody
+6D1ECE13	Joker Aztec Hoody
+6D1ECE34	Joker Southside Hoody
+6D33FE4C	Earn $250,000 to unlock this trophy.
+6D37FEA1	Hit me back
+6D4A658A	COST: %s POINTS
+6D515786	
+6D668756	Kim's martial arts style is based off her speed and agility. Beware of her flying attacks when your health is in danger.
+6D668777	Take Lil' Kim out early to win the match.
+6DC0823B	Careful when you talk to Blaze. Last night's loss to Crack has got him real upset. Just don't mention nothing about it.
+6DC11FA2	Construction tools make powerful weapons.
+6DC11FC3	Perform diving attacks from the top of the sandbags.
+6E34D21A	PUNCH
+6E845F72	Win 50 fights to earn this plaque.
+6EBF1058	Scrapyard Challenge
+6ECB3014	SONG TITLE
+6EE7CB7B	in
+6F04D1A2	Natural/Black
+6F289B53	Nice work
+6F3228AA	COLD COCK
+6F323A11	P1
+6F323A32	P2
+6F323A53	P3
+6F323A74	P4
+6F6B0916	CHOOSE OPPONENT
+6F7B9A2F	Use combo strikes to build your momentum quickly.
+6F7B9A50	Using weak strike combos will build your momentum quickly.
+6F8D2742	Ever home?
+7011F8D1	SELECT A USER ID
+701FFC9A	To KNOCKOUT an opponent in DANGER, use a weapon, special move, a crowd double team move or part of the environment.
+702304AC	Checkerboard
+7053A617	Weapons can be obtained by simply approaching the member of the crowd holding a weapon.
+7053A638	Environmental attacks will boost your momentum more quickly than regular strikes.
+705FEB0B	Orange/White
+706AEFBC	YOU HAVE:            POINTS
+70812815	WRESTLERS POSSESS SUPERIOR STRENGTH AND EXCELLENT GRAPPLING ABILITY. THEY CAN KO THEIR OPPONENT USING STRONG GRAPPLE ATTACKS.  
+70FA2541	Patch
+70FD6FD4	Navy Blue
+711438F9	Murderous Survival
+713E7ED6	An autosave feature is available that will automatically save your progress through the game.  Would you like to enable autosave?
+71429F08	Driving Gloves
+71429F29	Solid Driving Gloves
+71494005	Congratulations! All of your purchaseable skills are at 100%.
+7151AECE	CARMEN ELECTRA
+7168A293	TITLES
+717DC3F4	Keep it simple
+71C3B146	AVG
+71C910D5	KOs
+71C9B7EE	RIGHT FOREARM
+71CA261C	$$$
+71E24FE3	Can't let you do it
+71FBEA47	SKILL POINTS
+721791AA	Red/White
+7258AB89	Use the environment to your advantage. Set up your opponent for an environmental attack by throwing him against an object. Once he's stunned, grab him again to perform a crushing move.
+72FDCB24	DOWN
+7301E6A1	LEFT
+73053969	RIGHT
+73056FF0	RUN
+7351B337	Lt Graphite/Maize
+7369619A	The Gauntlet
+7387E67B	Gray Blast
+7397C7A9	Motorcycle Gloves
+73D2A096	Jacob ^ Co. JC-7
+73D2A0B7	Jacob ^ Co. JC-1
+73D2A0D8	Jacob ^ Co. JC-27 "The Monster"
+73D2A0F9	Jacob ^ Co. JC-3
+73D2EC95	Smacked that bitch up
+73EF24DC	Autosave Warning
+73F0EABD	MOST WINS
+73F4A94C	Use the walls surrounding the fight area to set up interactions.
+73F4A96D	Grabbing the bottles first will help lead you to victory.
+741A714F	Ecko Sports Turtleneck
+741B8A11	Enyce Turtleneck
+741F60B8	Rocawear Logo Turtleneck
+74224C88	Execute more moves to gain more bonus points to earn extra cash.
+74224CA9	You can discard a weapon by pressing the grapple button.
+74377884	FFA Tournament
+7504B662	W Chinstrap
+7529A766	Mid Navy
+755A21EE	Pink
+755A220F	Light Blue
+755A2230	Purple
+755A2251	Navy
+756012A4	Are you sure you want to overwrite %1?
+75BE8A3B	Well Done
+75ECF04A	Leather Gauntlets
+76281536	Nice fight last night
+764F0666	Natural
+766E5428	COMPLETED:
+768CA125	Next round
+76925505	Orange/Red
+76DD50ED	Tricolor Sweatband
+76DDDD4E	Jordan Chrome Sweatband
+76DDDD6F	Jumpman Classic Sweatband
+76E1B3F5	Fila Classic Sweatband
+76E1B416	Fila Logo Sweatband
+76E1B437	Fila Logo Sweatband - Solid
+76E2CCB7	Reebok ATR Flow Headband
+76F83869	Long Vest
+7742189C	What's happening? You gotta come down to the barbershop, son. I just learned some cool new styles.
+77AF6AE6	
+78107A2A	White/Red/White
+78703D3C	CHOOSE MATCH TYPE
+787D3DD7	Fight tonight
+789ACE5E	Congratulations! You have achieved a subway KO in the subway match.
+78D06AAA	UNLOCK REWARDS
+78EBBE05	C’mon man...
+78EBBE26	This has gotten way out of hand.
+78EBBE47	Crow!
+78EBBE68	We’re gonna finish this.
+78EBBE89	Right now.
+78EBBEAA	Shit, you didn’t actually think I’d let you go one on one with me, did you?
+78EBBECB	No.  Actually I didn’t.
+78EBBEEC	That’s it?  You gonna take on my crew with this busted up fool?
+78EBBF0D	What you bitches waiting for?  Get this trash up off my lawn!
+78EBC225	MOVE!
+78EBC246	I’m out man, he’s your problem.
+78EBC267	Me too.  I’ve had enough of this.
+78EBC288	Fine.  You die too motherfucker.
+78EBC2A9	C’mon!  Take all these bitches out!
+78EBC2CA	We got this one.
+792B7494	
+79339250	Ecko Reversible Scully
+793768F7	Joker Brand Beanie Classick
+79376918	Joker Brand Beanie Set
+7945698D	Varsity Red/Lt Graphite
+794D78A0	SUBWAY MATCH WIN
+79AE90D6	BLASTER
+7A1FB57A	Open with T-Shirt
+7A1FB59B	Half Buttoned with T-Shirt
+7A1FB5BC	Buttoned Up
+7A1FB5DD	Half Zipped with T-Shirt
+7A1FB5FE	Zipped Up
+7A1FB61F	Open with T-Shirt
+7A1FB640	Half Zipped with T-Shirt
+7A1FB661	Zipped Up
+7A1FB682	Half Zipped with T-Shirt Hood Down
+7A1FB99A	Zipped Up, Hood Down
+7A1FB9BB	Zipped Up, Hood Up
+7A1FB9DC	Half Zipped with T-Shirt Hood Down
+7A1FB9FD	Zipped Up, Hood Down
+7A1FBA1E	Zipped Up, Hood Up
+7A1FBA3F	Zipped Up
+7A1FBA60	Open with Shirt
+7A1FBA81	Zipped Up, Hood Down
+7A1FBAA2	Open with Shirt, Hood Down
+7A1FBAC3	Buttoned Up with Sweater
+7A1FBDDB	Buttoned Up with T-Shirt
+7A1FBDFC	Buttoned Up, Shirtless
+7A1FBE1D	Open with Sweater
+7A1FBE3E	Open with T-Shirt
+7A1FBE5F	Open, Shirtless
+7A1FBE80	Open with Long T-Shirt
+7A1FBEA1	Open with Tucked T-Shirt
+7A1FBEC2	Open, Shirtless
+7A1FBEE3	Open, Shirtless
+7A1FBF04	Open with Tucked T-Shirt
+7A1FC21C	Open with Long T-Shirt
+7A1FC23D	Half Zipped with T-Shirt
+7A1FC27F	Open with Long T-Shirt
+7A1FC2A0	Open with Turtleneck
+7A1FC2C1	Buttoned Up
+7A1FC2E2	Zipped Up
+7A1FC303	Zipped Up, Hood Down
+7A1FC324	Buttoned Up
+7A3A9971	YOU'VE UNLOCKED ALL THE FIGHTERS
+7A43F443	UNLOCK FIGHTERS
+7A4D75FD	CAST
+7AA9A5FB	1 Hit Combo
+7ABBBE7C	2 Hit Combo
+7ACDD6FD	3 Hit Combo
+7AD26678	Meeting tonight
+7ADFEF7E	4 Hit Combo
+7AE44FBE	Yo, look who’s here.
+7AE44FDF	Well if ain’t America’s Most Wanted.
+7AE45000	That police composite don’t do justice to your ugly face.
+7AE45021	Shut your mouth.
+7AE45042	Thought your boy might want some real competition.
+7AE45063	Crack could use the exercise.
+7AE45084	What are you doing here, Crow?
+7AE450A5	Oh you know... just thought I’d come by and see how my new club is doing.
+7AE450C6	Just a matter of time before we take this place over.
+7AE453DE	You better watch your step.
+7AE453FF	Uh oh, I think I offended him.
+7AE45420	Let’s bounce fellas.
+7AE45441	Oh, one more thing.
+7AE45462	Any fighters here that want to make some real money?
+7AE45483	You best join up with me before it’s too late.
+7AE454A4	Thanks for the hospitality.
+7AE454C5	See you soon.
+7AF207FF	5 Hit Combo
+7B042080	6 Hit Combo
+7B0BD141	Yellow/Gray
+7B163901	7 Hit Combo
+7B285182	8 Hit Combo
+7B2ED6C7	BLAZIN' MOVES
+7B3621DB	LINE OF DEFENSE
+7B3A6A03	9 Hit Combo
+7B91E9BA	Are you sure you don't want to create your own fighter?
+7BE58DF2	Listen… you think you can run up in here and take our turf for Crow? Think again. I'm the man above, and you gonna have to go through me.
+7BFC5047	That’s what you get for messing with my girl.
+7BFC5068	Yo man, c’mon.
+7BFC5089	You’ve still got a fight to take care of.  You’re up.
+7C446D47	Purple/White
+7C481057	HEAD HEALTH
+7C7C57F7	A rough and tumble gym where fighters train for the circuit
+7C7DAA23	Curly Fade
+7CA8601C	Combo Move
+7D278F19	Good luck
+7D3C3773	Blue w/White Belt
+7DBA7669	Yo, you need to switch up your wardrobe some. I think I might have exactly what you're looking for in our new shipment. Come down to the shop and check it out.
+7DEDECFC	Congratulations! You have completed Story Mode.
+7DF9E3D0	Enyce Motorcycle Jacket ABR
+7DF9E3F1	Enyce Motorcycle Jacket
+7E158AA1	QUIT? EITHER ALL CURRENT PROGRESS
+7E2EA9C1	SELECT A FIGHTING STYLE
+7E4AE9A1	COWARD
+7E7E9332	Next round of the FFA tournament is happening out in Hunt's Point. Get on out there and bust some heads.
+7E8C6FB0	Black
+7E8C6FD1	Red
+7E8C6FF2	Blue
+7E8C7013	Brown
+7E9B0F95	Hey, I just got some hot pieces into the store. Come down and check them out when you get a chance.
+7EA0973E	STORY MODE
+7EC798AE	UNLOCKED
+7EE8A2CB	White/Orange
+7EF997B2	Win the Chopshop tournament to unlock this trophy.
+7F05643F	Red
+7F056460	Blue
+7F056481	Yellow
+7F0564A2	Black
+7F0564C3	Silver
+7F0564E4	Brown
+7F0D8B46	Heather Gray
+7F1C6BC8	DIVING ATTACKS
+7F454326	You poor thing.
+7F454347	Let me take you home and clean you up.
+7F454368	Uh... okay?
+7F71373E	GYM
+7F730AEA	KICK
+7F761228	%d DEV PTS.
+7F77A458	SPEED
+7F83B845	REMOVE THIS TATTOO?
+7F950669	Do you wish to save %S?
+7F9FB540	BIG PAYDAY
+7FEC20FD	Olde English
+8040670F	Reebok Workhorse Football Cleats
+806FC868	Black/White/Black
+8079376D	Auto wrecker's is a disposal site for unwanted materials and fallen fighters
+80883B44	Fiery
+80CF1ECC	ROUND DIAMOND
+814C5925	2 vs 2
+81694E37	Black/White/Varsity Red
+81B826EB	Square Diamond - .10 ct
+81B8270C	Square Diamond - .25 ct
+81B8272D	Square Diamond - .33 ct
+81B8274E	Square Diamond - .5 ct
+81B8276F	Square Diamond - .75 ct
+81B82790	Square Diamond - 1 ct
+81B827B1	Square Diamond - 1.5 ct
+81B827D2	Square Diamond - 2 ct
+81B827F3	Square Diamond - 3 ct
+81B82B0B	Square Diamond - 5 ct
+81B82B2C	Square Diamond - 6 ct
+81DA400D	White
+81DA402E	Purple
+81DA404F	Light Blue
+81DA4070	Green
+81E6E92C	White/Black/White
+81F2F271	Manny's Tats
+820E243B	SONG
+823CF61D	ACCEPT
+82428A91	Want to impress your peeps? Spend $200,000 in jewelry.
+82A8DC6B	AUTOSAVE
+82AE46B3	Terror Squad
+82B5BB59	Fila Ecru
+82C6679D	Lt Graphite/Yellow
+82CEFC4F	Fam-Lay's grapple abillity is weak compared to other fighters, so work to expose this weakness.
+82CEFC70	Execute as many kick moves as you can to deal Fam-Lay big damage.
+83256638	BOOTS
+8325ED71	CASUAL
+83276912	FITTING
+8328B07E	HATS
+8329AFBA	JEANS
+832F3238	TAPE
+836D384A	Retry
+83F6B21E	Stubble Goatee
+84192605	BONE SNAPPER
+84481B12	New flash
+84520962	Orange/Dark Gray
+8492CC65	Curly
+84C3E6FA	HAIR COLOR
+85076B24	Congratulations! You have performed 25 grapple moves in one match.
+85144C2D	As an ex-Muay Thai kickboxing champ, Santos can really take a beating, so be patient and fight smart.
+85144C4E	Pepper Santos with big attacks to keep your momentum up and take him out with a Blazin KO.
+85441020	Red Camo
+854C1F82	Are you sure you want to continue without the autosave feature?  Caution!  If you choose to do so, your User ID and Options will not be saved automatically.
+85903D6E	Watch out for the barb wire!
+85903D8F	The crowd here loves to get in on the fight.
+8598115A	Yo, between me and you? That wannabe Snowman is straight-up wack. He used to be part of the crew before D ditched his soft ass. He stocks some nice gear, but other than that he's a joke. Holla at your boy.
+85BA1566	GRAPPLE MOVE
+85CC560B	Headquarters for Crow's criminal empire, overlooking the streets below
+85ECAC5C	Now Playing
+8616D6A8	Every time you win a match, you gain development points that we can use to train your ass. Keep coming by the gym every couple of days and I'll make sure you show results.
+864BD224	Damaged Save
+864F68EE	You there?
+866577D7	BUSTA RHYMES
+86817DEA	CHRIS JUDGE
+869C1091	BEGIN TOURNAMENT
+869D43B3	New designs
+86A30156	MOVE [L] AND PRESS [G] TO THROW OPPONENT
+870D140C	
+87450A26	GRAPPLES
+8801433F	Thin Spike
+88294098	Kimora has a long reach. Keep your distance and rush her weak side.
+882940B9	Kimora’s strong kicks are dangerous. Counter strike and boost your momentum fast.
+884537AA	ROTATE
+889D5D86	Hang Tied Dreads
+88DA8719	House's heavy punches are easy to avoid. Move around him and counter punch him.
+88DA873A	Get the advantage over House by rushing him right from the beginning of the match.
+88F26C54	Expanded designs
+89132EAB	What did he sound like?
+897493B8	MY MIX
+89FF2F05	Kung Fu Pants
+8A0CFA38	YOU DON'T HAVE ANY TATTOOS!
+8A5A89C2	Congratulations! Your opponent got knocked out in under 1 minute.
+8AF491DA	BY %s
+8B01E3CA	PULL [l] AND PRESS [G] TO HARD GRAPPLE OPPONENT
+8B047DF7	FIGHTERS
+8B0D3404	1 MINUTE KO
+8B23DB82	Lt Graphite/White
+8B29A44F	Mustard
+8B4794F5	New shit
+8B5987FE	Yo.
+8B59881F	Thanks for backing me up, man.
+8B598840	Man, that’s what it’s all about.
+8B598861	Hey yo.
+8B598882	I think you dropped something.
+8B5988A3	C’mon man, let’s go.
+8B5988C4	Yeah...
+8B5988E5	You go ahead.
+8B598906	I’ll just be a minute.
+8BBCD1B7	T-SHIRTS
+8BDF70DE	FIT_142_0001
+8BDF70FF	FIT_142_0002
+8BDF7120	FIT_142_0003
+8BDF71A4	FIT_142_0007
+8BDF71C5	FIT_142_0008
+8BDF71E6	FIT_142_0009
+8BDF74FE	FIT_142_0010
+8BDF751F	FIT_142_0011
+8BDF7540	FIT_142_0012
+8BDF7561	FIT_142_0013
+8C078E9E	CHAINS
+8C0BD460	Chinstrap ^ Mustache
+8C5457A6	Karate Pants
+8C5C2738	Jacob ^ Co.
+8CA7EEA7	Dayton Pigtails
+8CA9E924	Where’s my girl at?
+8CA9E945	Where is she?
+8CA9E966	It won’t do you any good anyway, man.
+8CA9E987	Where is she?
+8CA9E9A8	C’mon!
+8CA9E9C9	We ain’t never gonna let her live anyways, man.
+8CA9E9EA	Where is she man!
+8CA9EA0B	Tell me!
+8CA9EA2C	...she’s being held in the old tire factory in Brooklyn.
+8CA9ED44	Wait here.  Anyone shows up, you hit that horn.
+8CA9ED65	I’ll be back.
+8CA9ED86	Well if it ain’t the great fugitive fighter.
+8CA9EDA7	What’s up champ?  I see you lost your escorts.
+8CA9EDC8	I’m just here for the girl, Sticky.
+8CA9EDE9	And I’m here for you.
+8CA9EE0A	See Crow figured this place is gonna accidentally burn down tonight.
+8CA9EE2B	And you two won’t make it outta here.
+8CA9EE4C	So I’m making sure that I get the chance to finally beat your ass once and for all.
+8CA9EE6D	In the ring.
+8CA9F185	Now it’s just you and me!
+8CB7FBFD	Police Department
+8D16C86C	Yo! I just finished a bunch of new designs. You should come down and check 'em out.
+8D3054D0	Charisma is the key to getting the crowd on your side. To improve your charisma, you need to dress with style. The crowd also loves a warrior. The more matches you win, the more likely they are to get behind you.
+8D7FF3B8	OPTIONS
+8D9CBD96	Hot new designs
+8DCA8A41	(Back to VITALS)
+8E30338C	Browse inspired creations from the King of Bling, Jacob The Jeweler
+8E34F1BD	STINGRAY'S BARBER SHOP
+8E6E7313	
+8EA27ADD	Not bad.  Looks like you’ve seen a few scraps in your time.
+8EA27AFE	Whatever whatever, man.
+8EA27B1F	Sparring ain’t shit. 10 to 1 this bitch get knocked out in a real fight.
+8EA27B40	There’s only one way to find out.
+8EA27B61	Go buy yourself some new gear. If you’re gonna run with this crew, you better look the part.
+8EA27B82	Think you can handle that?
+8EA27BA3	Hey listen, the cops are looking for you so you can’t go back to your pad.
+8EA27BC4	It ain’t much, but it’s yours for as long as you need it.
+8EA27BE5	Hmm, it’s got potential.
+8EAA0CA8	Air Jordan Knit Pants
+8EADE34F	Fila Velour Pants
+8EB14FD9	You need more bling
+8EC8F3C4	SURVIVAL
+8EF0224A	FIGHTERS
+8F1F3DC0	UP
+8F35625A	Diablo
+8F620B61	ENTER A CHEAT CODE USING THE KEYBOARD
+8F92A5A5	You have reached the maximum number of User IDs for Def Jam® Fight For NY™. You must delete some User IDs before you can save more User IDs.
+8FBA7B66	What’s up, you ready man?
+8FBA7B87	Why you gotta dog my girl like that?
+8FC55E0E	LEARN STYLES
+8FF1E637	Check this out
+902D9961	GOLD
+90536259	What's up? It's Stingray. Let's update your look. I've got some new ideas… see you soon.
+905EA4B7	ACCEPT CHANGES
+90C0B4A3	
+90FEA8E8	Baggy Track Pants
+91027F8F	Sean John Velour Pants
+91027FB0	Sean John Leather Pants
+91030BF0	Fila New Interlock Pants
+9106787A	Things to show you
+91AC181B	Congratulations! You have maxed out your fighter's speed in the Gym.
+91D35290	LOW BLOWS
+921D768D	EARRINGS
+92470ED8	New tats
+925EC25D	SPEED
+9283736E	Club Murder's got a big Free For All event tonight. Four rounds, no breaks in between. You win this and you're a legend.
+9285FD02	Red w/Black Belt
+92B7C2D1	Win a match without losing any health to unlock this trophy.
+93028BFE	© 2004 Electronic Arts Inc. All Rights Reserved.  Developed by AKI Corporation.
+93036E45	Hey, she’s with me.
+93036E66	Why am I not convinced?
+93036E87	I said back off!
+9311B636	White/Bright Blue
+931B1EB3	Blue/Black
+9340203E	HENRY ROLLINS
+9353D189	Baggy Track Pants w/Side Snaps
+935BA11B	Never enough diamonds
+9379AF68	HANDICAP
+9384C821	Very Short Clean
+93970903	TO UNLOCK?
+93A56E9E	Jet Black
+93A56EBF	Darkest Brown
+93A56EE0	Deep Gray
+93A56F01	Chestnut Brown
+93A56F22	Dark Reddish Brown
+93A56F43	Medium Brown
+93A56F64	Golden Brown
+93A56F85	Bright Blonde
+93A56FA6	Sandy Blonde
+93A572BE	Pale Blonde
+93A572DF	Ash Blonde
+93A57300	Silver
+93A57321	Strawberry Blonde
+93A57342	Pumpkin
+93A57363	Pale Auburn
+93A57384	Deep Auburn
+93A573A5	Really Red
+93A573C6	Light Auburn
+93A573E7	Dark Blue
+93A576FF	Royal Blue
+93A57720	Combat Green
+93A57741	Plum
+93A57762	Scary Purple
+93A57783	Emerald Green
+93A577A4	Grass Green
+93A577C5	Frosted Green
+93A577E6	Green Ice
+93A57807	Teal
+93A57828	Light Blue
+93A57B40	Bright Blue
+93A57B61	Blue
+93A57B82	Neon Blue
+93A57BA3	Electric Blue
+93A57BC4	Purple
+93A57BE5	Electric Purple
+93A57C06	Neon Purple
+9437628C	Crow's illegal boxing club and casino offers high stakes fighting after dark.
+944188E5	Chops
+95347CEA	
+957DD5C3	MUSIC
+95A9868B	Jordan Air Tearaway Pants
+95A986AC	Jordan Replica Tearaways
+95B0C9BC	Bring your wallet
+95B5615B	MORE
+9600B5B0	Win the subway match with a subway KO.
+9613D341	You get my clubs back, and the girl's yours. Mess around and the bitch is dead. You got it?
+96C3082D	SOUND
+96CBC026	What up playboy? I just brought in a bunch of new gear you are going to love. Get down here quick, 'cause it won't last long.
+971089C7	(Continue)
+974053A3	CHOOSE PARTNER
+97814342	CHOOSE TEAMS
+978F5942	Boy Band
+97AC5952	I just got some amazing new pieces that I would love to show you. Come down to the shop soon.
+97E1E2DD	Gray/Dark Gray
+97E49ACD	DELETE USER ID
+97F93202	Purple/Yellow
+97FF3B8D	Ecko Sweat Pants
+9801F972	Sean John Timeless Fleece Pants
+9805F25D	New merchandise
+9837D104	HOOPS
+984C1A06	Thin Goatee w/Patch
+98990A0B	THEATRE
+98C59643	Congratulations! You have maxed out your fighter's upper body strength in the Gym.
+98E15E0B	Green and Orange
+98E15E2C	Orange and Yellow
+98E15E4D	Bright Green and Yellow
+98E15E6E	Purple and Blue
+991267A9	Are you sure you want to exit Story mode? You will be returned to the Main Menu.
+99176E28	%d TOTAL
+99563C79	
+99784085	UPPER STRENGTH
+998A812A	A Jamaican hotspot notorious for illicit enterprise and high action fights 
+99BB377D	KO
+99DA992F	Xzibit brings a perfect balance of Kickboxing and Submissions. Attack his upperbody to take him out.
+99DA9950	Watch out for Xzibit's vicious strong kicks. Get in tight and work his upperbody.
+99F37FDA	If you and Crow want our turf, you're gonna have to go through our best soldiers. They gonna put you down for good.
+9A4EE843	COME ON, DO SOMETHIN'.
+9A534B6C	Pressed Dress Pants
+9A534B8D	Pinstripe Dress Pants
+9A5B1AFE	Come and see me
+9AE44011	SCREEN BRIGHTNESS
+9AF969DA	FIGHTER 1
+9AF969FB	FIGHTER 2
+9AF96A1C	FIGHTER 3
+9AF96A3D	FIGHTER 4
+9B10C67E	PACIFIST
+9B99EA63	Mohawk
+9BD67313	BUY THIS EARRING?
+9BDE303A	JACOB & CO.
+9C366D8B	and
+9C56AB27	Soul Patches
+9C831F9F	PURSE
+9CB034A9	We were unstoppable last night, man. You ever need anything, just say the word. Iceberg's got your back.
+9CB0439F	New shipment
+9D07637C	UNLOCK FIGHTERS AND VENUES FROM THE MAIN MENU
+9D10A3E4	Ivory w/White Belt
+9D4AB559	LOWER STRENGTH
+9D4C77BB	VIDEO
+9D9F03FB	Varsity Red
+9DEA8CD8	Dark Brown
+9E18B4E1	Congratulations! You have maxed out your fighter's toughness in the Gym.
+9E96F346	Tight-Fit Jeans
+9E96F367	Leather Pants
+9E96F388	Tight-Fit Low Rise Distressed Jeans
+9E96F3A9	Tight Acid Wash Low Rise
+9E9AC9ED	Sean John Streaky Slalom Pieced Jeans
+9E9ACA0E	Sean John Streaky Slalom Jeans
+9EA95B17	Yo, we got the Triads to let you into one their clubs down in Chinatown. There's some serious competition at the Dragon House. Make sure you go check it out.
+9EB04FE0	METHOD MAN
+9ECB5F23	TOUGHNESS
+9EDD9FC8	High octane fight venue with chain link fences to block the bloodthirsty crowds
+9F056C40	Hot new pieces
+9F17B31D	We end this now, Crow.
+9F17B33E	Hey man, what you waiting on?  Shoot this fool!
+9F17B35F	NOW.
+9F17B380	You know what?
+9F17B3A1	Fuck this shit.
+9F17B3C2	He’s all yours.
+9F17B3E3	Looks like you got a morale issue there, brother.
+9F17B404	C’mon man, ain’t no need for this...
+9F17B425	Just join with me.  I earned this city fair and square!
+9F17B73D	You broke the code.
+9F17B75E	Fuck the code!
+9F17B77F	D-Mob was always talking that old-school loyalty bullshit.
+9F17B7A0	You’re from the streets. You know there’s only one code out here that matters:
+9F17B7C1	Ride or get rolled on.
+9F17B7E2	Hey hold up hold up hold up-
+9F17B803	You ain’t even worth it.
+9F2256D8	RETRY
+9F6A6309	Distressed
+9F9D9C1E	FIT_132_0002
+9F9D9C3F	FIT_132_0003
+9F9D9C60	Standard
+9F9D9C81	Tongue Out
+9F9D9CA2	FIT_132_0006
+9F9D9CC3	FIT_132_0007
+9F9D9CE4	FIT_132_0008
+9FA47B84	Back Tied Dreads
+9FBD6F66	Natural/White
+9FF24D9D	BEST WIN PERCENTAGE
+A01E5DC9	
+A0613C48	Trimmed Beard
+A0681443	Well well well...
+A0681464	Where is she man?
+A0681485	Where is she?!
+A06814A6	Easy, you’ll get your girl.
+A06814C7	First I’ve got one last job for you.
+A06814E8	Forget it Crow!  A deal’s a deal, now give me my girl!
+A0681509	Whoa.  You better check yourself right there, bitch.
+A068152A	You’re in no position to be making demands.
+A068154B	You wanna walk?  That’s fine.
+A0681863	But you ever want to see your girl again, you gonna do what I say.
+A0681884	You got it?
+A06818A5	Just one more thing you gotta do.
+A06818C6	So this is it, huh?
+A06818E7	Hold on to this.
+A0681908	Finish him.
+A0681929	Perfect.
+A068194A	Stupid move.
+A068196B	Stupid move!
+A068198C	Yeah, he never was that bright.
+A0681CA4	You wanna jump off, let’s go!
+A0CE012D	
+A0EE7FEF	
+A1084D50	YES, THAT'S HIM!
+A14191A5	SKETCH ARTIST
+A1BAEFAA	Olive/Black
+A1BCDD53	Prodigy’s submission and kickboxer moves are something you need to think about before taking him on.
+A1BCDD74	Pay attention to Prodigy’s Ba Ji Quan style moves.
+A205501D	Off
+A20AC953	Yes
+A2550D7D	Royal Blue
+A260A5FC	Take that!
+A260A61D	Game over!  That’s why I’m the champ, bitch!
+A260A63E	Oh snap, D-Mob!  We thought you was-
+A260A65F	Thought I was what?
+A260A680	Arrested?
+A260A6A1	Who’s this?
+A260A6C2	This is the guy who was helping me get home
+A260A6E3	while you two clowns were sitting around playing video games.
+A260A704	Hey, at least we’re still around.
+A260AA1C	Who knows what people are thinking after that shit you pulled, man?
+A260AA3D	Okay look, look.  We’ve got to count up our soldiers
+A260AA5E	and put them on the streets.  Now.
+A260AA7F	So is this guy in or out?
+A260AAA0	He’s in.
+A260AAC1	Remember man, we don’t know shit about this guy.
+A260AAE2	No offense.
+A260AB03	Yeah, looks like a stray.  How we know he’s cool?
+A260AB24	Because I say so.
+A260AB45	Well if he stays, he’s got to be able to carry his own weight.
+A260AE7E	Can you fight?
+A260AE9F	I can take care of myself.
+A260AEC0	We’re gonna see about that.
+A26E2826	Red Checkerboard
+A2F5DA45	SOUND EFFECTS
+A3175B2E	BIKER
+A36BD37F	Congratulations! You have completed Story Mode with a winning average of 80%
+A3954C1F	OMAR EPPS
+A3AF0CA5	Parted Rows
+A3B1A22D	REMOVE YOUR
+A3B548CC	Fila New Interlock Shooter
+A3DB1A3F	QUICKEST KO
+A41E7DC1	WIN %
+A4258B74	CONFIDENTIAL
+A438EB98	Use the concrete walls to your advantage.
+A438EBB9	Climb the steel columns to launch diving attacks on your opponent.
+A4403F06	Gray/White
+A46F69DC	SHOWOFF
+A47D5C37	Max out all 6 skills in the Gym to unlock this plaque.
+A4BEBE02	TIME FACTOR
+A4F96584	GAME PAUSED
+A548BBA1	ACCEPT THESE CHANGES?
+A56BFC34	TOTAL POINTS
+A5717C67	
+A5930903	SHAVE
+A5ECA0EB	Cobalt Blue
+A6069AC6	Jordan Shooting Shirt
+A607F0D4	Respect
+A6281229	Hey… what's up? I added a bunch of new stuff to my designs. You should come and check 'em out.
+A6419E8D	You can't be the best at everything. Remember that. Narrow your focus and concentrate on the areas you most want to develop, and you'll achieve the results you seek.
+A65D7FC3	UNLOCK VENUES
+A675EDF0	Save a friend in need to earn this trophy.
+A6C19964	Sure are some fine looking thang-thangs in here tonight, boy.
+A6C19985	Every eye’s on you partner.
+A6C199A6	You the man.
+A6C199C7	So who you gonna take home, huh?
+A6CFF1CC	STREETFIGHTER
+A6EC091F	FREE FOR ALL
+A74EA54F	YOU CAN'T WEAR THIS WITH YOUR OUTFIT.
+A7971B2C	PICK YOUR RULES
+A83DE64E	TV
+A85BC367	Jumpman Classic Buzzer Beater
+A85C4FC8	Ecko Nuyorican Muscle Knit Jersey
+A85C4FE9	Ecko Rastarocker Muscle Knit Jersey
+A85D1975	Side action
+A873121C	Options
+A8D53FD3	DEL
+A8DB0C0A	WARDROBE
+A8DBCCE5	%
+A8DC1515	POINTS
+A950EA29	Jordan Retro 84 Shorts
+A950EA4A	Jordan Jumpman Classic Shorts
+A980685C	Alright that last club makes it official -- you win the bet. I stopped by and left the 10K I owe you on the dresser. Hope you don't mind but I ate your last slice of pizza… I had the munchies, dammit.
+A98E8FA1	Dark Green
+A9BEE0CF	This certificate is awarded when you complete the Tutorial.
+A9D1FE60	
+AA6568B4	SHOP DISTRICT
+AA734B16	MESSAGES
+AA8BE61F	Buzzfade
+AA8E240E	REDMAN
+AA9877D0	Break the wooden fence and throw your opponent out the ring!
+AA9877F1	Three wall interactions will break the wooden fence.
+AAB1A6A0	HITS
+AB11357A	PLAYING THEMSELVES
+AB2B0BA0	What's up? It's Stingray. I got some new hairstyles you gotta check out. Get your ass in here.
+AB48A6E3	Boot Burns
+AB506211	OWNED. PUT ON?
+AB621E14	RANK
+AB7EFC25	SUBS
+AB8AAD17	TIME
+AB94BD2B	There's a big rumble going down at The Pit tonight. Three rounds. No rest in between. Every man for himself. Should be a great way to polish up your fighting skills.
+ABA22107	USER
+ABC0FCA9	WINS
+ABD446AE	Get the upper hand on Eric Sermon by building momentum early.
+ABD446CF	Build up your speed to disarm Eric Sermon’s power and quickness.
+ABFBA6F9	PANELESS
+AC6A2AEB	CRAZY CONDUCTOR
+AC83C162	Congratulations! You have earned $10,000 in a single match.
+AC95E70C	Baggy Cargo Denim
+AC95E72D	Textured Baggy Cargo Denim
+AC95E74E	Camo Baggy Cargo Denim
+AC95E76F	Dark Cargo Denim
+ACA06031	E Navy/White
+AD146798	We worked too hard to put this crew on the map. No way we gonna let a no-good traitor like you pull us apart. We're going outside the family, bringing in a heavy hitter from Baltimore. He's gonna put you in the ground.
+AD2403F9	SHAWNNA
+AD366BA4	SINGLE GAME EARNING
+AD48AC49	Basement fight club where unproven fighters make a name for themselves
+AD8C3A27	SNOOP DOGG
+ADAE75D2	Gray/Green
+ADFA199F	SUBMISSIONS
+ADFF1212	Fila Parrano Shorts
+AE041D81	BILL OF HEALTH
+AE08A87E	Long
+AE08A89F	Short
+AE08A8C0	Long
+AE08A8E1	Standard
+AE08A902	Tucked In
+AE08A923	Tucked Tight
+AE08A944	Long
+AE08A965	Long
+AE08A986	Standard
+AE08AC9E	Tucked In
+AE08ACBF	Tucked Tight
+AE08ACE0	FIT_115_0012
+AE08AD01	Long
+AE08AD22	Standard
+AE08AD43	Tucked In
+AE08AD64	Tucked Tight
+AE08AD85	FIT_115_0017
+AE09868A	Light Blue/Black
+AE2E8654	Look for objects in your environment that you can use for attacks.
+AE2E8675	Try throwing your opponent against the jukebox or the pool table.
+AE372AD6	EASY
+AE439C5E	EXIT
+AE5B3FBE	GAME
+AE6D6D63	HARD
+AE75058D	CRIB
+AE88703D	FFA Round 2
+AE967740	Flat
+AEAABEE9	Sport Royal/Black
+AF1E219E	RINGS
+AF346189	FOR SALE:
+AF44F71D	Gray/Yellow
+AF533804	Thin Mustache
+AF5B3D4A	Jordan Retro 84 Jersey
+AF7C957F	YOU'VE EARNED %d POINTS TOWARDS UNLOCK REWARDS
+AF908289	Gray/Blue
+AFDD09E3	Yo, it's Snowman. You gotta come down to the shop -- I definitely got some stuff you're gonna like. Holla back, one love.
+AFF1EC2F	DTS
+AFF68A62	MAP
+AFF699DA	MED
+AFF9EAF5	SOUND EFFECTS
+B0103E29	Sport Royal/Black/White
+B0276955	SELECT ONE FROM THE FOLLOWING OPTIONS
+B050F06D	Ecko Hooligan Shorts
+B05510F5	Stand Up
+B0846BB8	HAIDA
+B09F99ED	TOTAL EARNINGS
+B0A04E47	CONTINUE
+B0BDA30F	I've got some hot new designs that just arrived. You should really come down and take a look.
+B0DD98DE	Through to semis
+B0F363CC	SCREEN POSITION
+B1067816	PRESS [P] OR [K] TO PERFORM AN ATTACK
+B12C0654	Don't see the guy here?  Describe what the suspect looks like to the sketch artist, step by step, by selecting this option.
+B12ED507	Jordan Jumpman Scully
+B13450D1	Rocawear Scully
+B171A05E	PRESS [G] TO GRAB OPPONENT
+B1D6E000	Congratulations! You have won the window match without getting thrown into the window.
+B2678636	This is it, man. The Final match. All the marbles, the big dough and all that. It's over in Corona at that Jamaican spot. I'll be watching.
+B2898A42	WINDOW MATCH WIN
+B2978D43	Blaze is one of the meanest grapplers out there. Look out for his strong grapples.
+B2978D64	Blaze's main attack is the grapple, and you can repel it well with strong, fast strikes.
+B29BCAE7	Underground parkade that was the site of a legendary rumble
+B2A10861	Mid-part Shave
+B2A5004C	Boxing Shorts
+B2A5006D	Boxing Shorts
+B2A5008E	Camo Boxing Shorts
+B2A500AF	Flaming Boxing Shorts
+B2AA3996	Saw your fight
+B2DB1769	WRESTLING
+B2DC542E	Karate moves are Bless’ favorite. Aim at his lower body to deal him major damage.
+B2DC544F	Timing is crucial. Try to counter Bless in order to boost your momentum.
+B2E8636A	Hey yo kid remember -- you take a cut of all the action that goes on behind the scenes at your fights. There's always bets going on, so the more cool shit you pull off in the heat of battle, the bigger your cut will be.
+B2F7F90A	Off White
+B332C17F	FFA Semi-Finals
+B35BC71C	FIT_122_0001
+B35BC73D	FIT_122_0002
+B35BC75E	FIT_122_0003
+B35BC77F	FIT_122_0004
+B35BC7A0	Snaps Closed
+B35BC7C1	Snaps Open
+B35BC7E2	FIT_122_0007
+B35BC803	FIT_122_0008
+B35DC925	Artiste
+B36AFE81	Lt Graphite
+B375B736	Brown Camo
+B3837147	Loose Fit Toque
+B3837168	Star Toque
+B3837189	Striped Toque
+B3C739E9	Brown/Gray
+B3CD28D0	Use the stack of crates and the dumpster to attack your opponent. 
+B3CD28F1	Shove your opponent against Crow's limo to execute an environmental attack. 
+B4263F62	What are you doing man?
+B4263F83	You do this, Crow takes EVERYTHING!
+B4263FA4	Hey!  What’s wrong with you?
+B4263FC5	I guess all that talk about loyalty and family, that was all bullshit huh?
+B4263FE6	I should’ve taken this a long time ago.
+B4FF6237	You can count on us
+B5235E31	Follow Blaze
+B587EA20	Into the Final
+B59CA3C3	Original Camo
+B5AA79BE	
+B5BFCFFA	GRAB AND GO
+B5D92649	Jumpman Classic Training Hat
+B5E64E41	MOST EARNINGS
+B5EBA9BF	Autosave could not be turned on.
+B610C1AD	A new shipment just arrived with fresh new designs. Come down and check it out.
+B61ED11B	Upsy-Daisy!
+B61ED13C	Let’s go, D-Mob.
+B61ED15D	Watch your head.
+B61ED17E	You messed up, D-Mob.
+B61ED19F	Yeah, who’s gonna put my kid through college now?
+B61ED1C0	Don’t worry, someone else will come along and take his place.
+B61ED1E1	Ain’t that right?
+B61ED202	The car came out of nowhere.  I barely got a look at the guy.
+B61ED223	Just try your best to remember
+B61ED53B	Take a look at the mug shots.
+B668D38C	Lt Graphite/Varsity Red
+B69B37A9	ALREADY IN YOUR WARDROBE, BACK AT THA CRIZZLE
+B6AB9982	Medium Dreads
+B6B7B542	BUY THESE SHORTS?
+B6CA106B	items
+B729FE9E	Congratulations! You have saved Blaze from Crack and Magic. 
+B7548AD8	This city is ours
+B7685A46	Bushy Beard
+B77886D2	Stay away from Crow
+B7BAA4D4	The Source is holding a big team tournament down at the chopshop. We should head down and check that shit out. I can't fight, but there should be some good up and comers worth taking a look at. See you there.
+B7DCA8E0	BROTHERHOOD
+B7DD12C1	FFA Final
+B7E5FB7E	Sandstone
+B82DC289	Wave Cap
+B83B8756	Raise your charisma level to 75% or higher by winning fights and buying items.
+B92FA786	
+B9478CCE	HIT AND RUN
+B94C58DC	The names and logos of Reebok are the trademarks of Reebok International Ltd. and are used by permission.  THX is a trademark of THX Ltd. which may be registered in some jurisdictions. All rights reserved.
+B954633E	LOAD OPTIONS
+B99742EB	Beige
+B9A9B379	Punk ass bitch
+B9CDAF73	Like Family
+B9DF4AEA	
+B9FFC9AC	
+BA117B2C	Black
+BA323B62	Yo champ
+BA34190F	Learn a second fighting style in the Gym to unlock this trophy.
+BA3A6092	WATCHES
+BA82EB2A	Bandana
+BA82EB4B	Patterned Bandana
+BA8610F7	Brown
+BA991C3E	You better hope we don't face off again -- next time I won't be so gentle.
+BAB62AA3	Pattern Rows
+BB2A2669	Checkered/Black
+BB4092C4	Smash your opponent into the tow truck doors to get more weapons!
+BB4092E5	Use weapons wisely for maximum advantage.
+BB72EB67	Pointed Combo
+BB847A35	Gain development points and maximize upper body strength skill in the Gym.
+BBA07C05	Use caution against Shawnna to guard against her fast attacks.
+BBA07C26	Watch out Shawnna’s knee kicks from a clinch. Build your momentum before it's too late.
+BBB6BB9E	PANE BREAKER
+BBC856F3	331_0007_C01_01
+BBD5728C	LIFTED BANGS
+BBF1520F	White
+BBF15230	Red
+BBF15251	Blue
+BBF15272	Yellow
+BBF15293	Black
+BBFEDC1A	You got lucky chump
+BC20B215	TOURNAMENT
+BC22D814	Watch your back
+BC2EFA7C	Green/Black
+BC68CDB6	Clear
+BC7D1D3C	Congratulations! You won the catfight.
+BC85AC9E	FIGHTER DECISION
+BC876403	Good lookin
+BCA3296E	Color
+BCD813CB	Bandana Tied Flapped Front
+BCD813EC	Patterned Bandana Tied Flapped Front
+BD09E38E	BROWS
+BD2FC77E	CATFIGHT
+BD47B507	Driving Shoes
+BD7D0BEE	Win all 4 free for all matches.
+BDF1D2B2	BODY OPTIONS
+BE079656	DANNY TREJO
+BE445B9C	Denim
+BE63DFA5	Knock your opponent back against the fence to perform various environmental attacks.
+BE63DFC6	Try to stay in the center of the octagon to avoid receiving fence attacks.
+BEBA4A6D	Sport Royal
+BEDC8CA4	Check your head
+BEE55D45	REWARD POINTS
+BF26FB60	COLOR:
+BF2D3C6C	Bandana Tied Back
+BF2D3C8D	Patterned Bandana Tied Back 
+BF2EA6DD	Light Gray/White
+BF395BE6	Hey, it's Manny. I got some stuff to show you. Come down to the shop sometime.
+BF4823E8	Collarless Short Jacket
+BF482409	Collarless Textured Short Jacket
+BF48B049	Air Less Traveled Jacket
+BF493CAA	Ecko Wool Leather Team Jacket
+BF493CCB	Ecko Pinstripe Wool Leather Jacket
+BF49C90B	Def Jam U Letter Jacket
+BF4B6E2E	State Property Full Zip Wool Jacket
+BF4BFA8F	Sean John Signature Jacket
+BF4E2C13	Rocawear Satin Baseball Jacket
+BF52E84A	There’s lots of ways to KO someone. First, get his health into the DANGER zone. Then you can unleash a BLAZIN move, use a weapon, perform an environmental attack, or hit him with your style-specific move. He’ll be picking his teeth up off the floor in no time.
+BF68556B	Dark Sand Blast
+BF746C9F	TICKETS PUNCHED
+BF96CCD0	CURLY FADE HAIR
+BFA25972	Reebok Classic Supercourt Casual
+BFC738E7	Counter Joe Budden repeatedly and take the fight to him soon after to end him early.
+BFC73908	Joe Budden is quick. Countering his strikes is key.
+C047572B	Middle Ring
+C047574C	Thumb Ring
+C047576D	Square Diamond 4th
+C047578E	Square Jewel 4th
+C04757AF	Index Ring
+C04757D0	Middle Jeweled
+C04757F1	Oval 4th
+C0475812	Square 4th
+C0475833	Square Pinky
+C0475B4B	Index Pinky Combo
+C0475B6C	Middle Thumb Combo
+C0475BAE	Triple Ring Combo
+C0475BCF	Four Ring Combo
+C0475BF0	Six Ring Combo
+C06F9ACA	MARTIAL ARTS
+C12A0597	Scarface is a hard puncher. Timely blocking and countering is the key to pulling off a victory.
+C12A05B8	Scarface is a punisher, but if you can outlast him, you will have a chance at beating him.
+C131B545	WC
+C15911AD	Navy/White
+C15F0C8C	Switch up your look with help from Stingray the Barber
+C182650D	Bandana Knotted Up Front
+C182652E	Patterned Bandana Knotted Up Front
+C193041D	Light Stubble
+C1F4C42E	Phat Farm Phat Classic
+C24FC4E1	Long Burns
+C28BCE6F	ALBUM/LABEL
+C29AF46E	Date:
+C2A0BCE3	Faded
+C2B0F208	White w/Black Belt
+C2B9D51E	OPTIONS is not a valid user name. Please enter another user name.
+C2C063AE	TROPHIES
+C2C2EFDD	DEMOTE
+C2C863A4	From:
+C31DBC7F	Album/Info
+C353C883	JOINT POPPER
+C369173D	CASH
+C382C764	DONE
+C386DDE6	Crow's a problem
+C39B3B49	PLAY
+C3D3BC77	Blue/White
+C3D62239	STOP
+C3D78DAE	Bandana West Coast Style
+C3D78DCF	Patterned Bandana West Coast Style
+C3D8B173	APPLY THIS HAIR COLOR?
+C3DC94CA	STORY TIME: WIN / LOSS: CASH: POINTS: CP ITEMS:
+C43C555D	What's up? It's Stingray. I learned some new styles. When you get a chance, come on down.
+C4A606E8	Make sure you mix up your moves to keep your opponent guessing. Otherwise he can learn your pattern of attack and use it to his advantage.
+C4A9A7A7	
+C4AA1D99	Continue
+C530E313	YOU HAVE LEARNED 1 STYLE.
+C530E334	YOU HAVE LEARNED 2 STYLES.
+C530E355	YOU HAVE LEARNED 3 STYLES.
+C5950B1F	Congratulations! You own over $200,000 in jewelry.
+C59D953E	Slick
+C5B61940	FIERY HAIR
+C5C33CD4	REMATCH?
+C5CCD040	BUY THIS HAIRCUT?
+C625B155	
+C62A13C0	Green
+C62CB64F	Visor
+C62D42B0	Jumpman Pique Visor
+C62D42D1	Jumpman Visor
+C62DCF11	Ecko Unlimited Visor
+C62DCF32	Ecko Rhino Back Visor
+C62DCF53	Ecko Visor
+C62EE7D3	Enyce Velour Visor
+C6308CF6	Sean John Signature Visor
+C632BE7A	Rocawear Men's Visor
+C632BE9B	Rocawear Logo Visor
+C6479DCB	Army Jacket
+C6479DEC	Camo Army Jacket
+C6479E0D	Camo Combat Jacket
+C6479E2E	Solid Army Jacket
+C647B561	BLING KING
+C659F606	D-Mob's boxing club hosts no-holds-barred fighting for big money
+C65A5602	Bushlip
+C67B2588	YOU HAVE SUCCESSFULLY UNLOCKED THE FOLLOWING:
+C697EA12	BUY THIS SHAVE?
+C69B244C	DEVELOPED BY AKI CORPORATION AND EA CANADA
+C69C578B	Casual Shoes
+C6B3F373	MOVE [R] TO KO OPPONENT IN DANGER
+C70CA048	STAPLETON ATHLETICS
+C719F23B	Open with T-Shirt
+C719F25C	Open with T-Shirt
+C719F27D	Buttoned Up
+C719F29E	Open with T-Shirt
+C719F2BF	Buttoned Up
+C719F2E0	FIT_112_0006
+C719F301	FIT_112_0007
+C719F322	FIT_112_0008
+C719F343	FIT_112_0009
+C719F65B	FIT_112_0010
+C719F67C	FIT_112_0011
+C719F69D	Long
+C719F6BE	With T-Shirt
+C719F6DF	Tucked In
+C719F700	Standard
+C719F721	Standard with T-Shirt
+C719F742	FIT_112_0017
+C719F763	FIT_112_0018
+C719F784	FIT_112_0019
+C719FA9C	FIT_112_0020
+C8F1802C	Dress Shoes
+C8F1804D	Snakeskin Dress Shoes
+C930DE1C	REVERSAL OF FORTUNE
+C99C6BE0	Screen position
+C9A8265F	Spiked
+CA2186BB	Light Blue/Light Gray
+CA56482A	Taped Ankles
+CA64E723	The W
+CAB4B32A	Hey man, what up? It's Snowman. Yo, we got some new shit just came in. Hey yo, hit me back.
+CAE829BD	Congratulations! You have totalled your opponent's vehicle.
+CAEFA5E5	YOU ARE AT THE MAXIMUM LEVEL FOR THAT SKILL
+CAF1EF0D	Windbreaker
+CAF76AD7	Reebok Windbreaker
+CB106A79	VIBRATION
+CB46A8CD	Kung Fu Shoes
+CB75F452	I'm your new trainer
+CB78CFF3	Good work last night. Now you're into the semi finals, which take place next week. Just a couple more matches and the title's yours.
+CB9AD3FF	DEMOLITION
+CBD3FF21	GO WITH THIS FIGHTING STYLE?
+CBF9B275	This trophy is awarded if you win all bonus fights after completing Story Mode.
+CCA23010	Controller Disconnected
+CCE6F587	STREETFIGHTER
+CD4AEE08	Black w/White Belt
+CD73742E	Scene of a vicious late night beatdown
+CD9C1D0D	WEAR THIS ITEM?
+CDB2B780	Short Dreads
+CDCB1CF3	Development Points
+CDF2442E	Find and use all weapons in Story Mode matches. There are many to find.
+CE36B5B6	Blazin' Moves
+CE42C800	Keep moving around Skull until you see an opportunity for a grapple or a quick strike.
+CE42C821	Take advantage of Skull's slow speed and attack him with quick strikes.
+CE4CD3B7	Khaki
+CE6F7844	Freeway
+CEB263AC	Colored Tape
+CEC7A897	Khaki
+CECC4B3F	Careful counter grappling against Chiang’s ruthless attacks will help you pry open his weak defense spots.
+CECC4B60	Chiang’s specialties are high kicks and palm strikes. Analyze his style to gain the upper hand.
+CED373AA	HEADWEAR
+CF2EBDBA	Clean
+CF42A554	Pull off 50 Crowd double team moves to unlock this trophy.
+CFA2E39F	SCREEN TEXT
+CFCF36E2	SELECT
+D0204594	Workout time
+D03B485B	Congratulations! You have performed 100 combos in total.
+D04F670B	CREATE OR SELECT A USER ID
+D06D15C7	Yellow/Black
+D0A2957D	TEAM 1
+D0A2959E	TEAM 2
+D0CC1962	MESSAGE CENTER
+D0DE5E34	Light Gray/Dark Gray
+D0E1AB92	Yellow/Brown
+D0EDF29D	100 COMBO
+D138609C	Inbox: %s of %s
+D13B370D	Gain development points and maximize speed skill in the Gym.
+D170022D	5' 7"
+D1700587	6' 0"
+D17005C9	6' 2"
+D170060B	6' 4"
+D170068F	6' 8"
+D1704091	cm
+D17061D3	kg
+D1726732	Blue/Yellow
+D17F2099	Do you wish to load Options? 
+D1839525	Messages: %s
+D1B5EF41	Playing voicemail
+D1BC1E73	RECYCLED RERUN
+D1BD48A1	Thin Wild Dreads
+D2756E35	Get down here
+D27A0965	Combo Full
+D2849193	DONE
+D2922860	EXTRAS
+D2CF74F1	Black
+D2CF7512	White
+D3111369	
+D32E08BD	KICK
+D375B89B	Purple/Silver
+D38B40C4	PUNCH
+D38FBCF0	MOVE [R] TO BLAZE
+D3AF1C63	Denim Jacket
+D3AF1CE7	Baggy Yellow Acid Wash
+D3B03525	Ecko Stonewash Jean Jacket
+D3B266A9	State Property Dbl Chest Pocket
+D3B5248E	Rocawear Double Chest Pocket
+D40750CD	
+D412C0AC	Venue
+D415CAC9	True Red
+D4172807	White/Purple
+D4888EB6	CREATE YOUR OWN FIGHTER
+D48BD320	Midnight Navy
+D4CA96D6	Time to train
+D522D8B3	BACK
+D53C3531	Cancel
+D5433A0B	CONFIRM EXIT
+D568F627	Sport Royal/Red
+D591C42B	HELP
+D59BD952	Maroon/Dark Gray
+D5ABF831	ITEM
+D5CC0BFE	You have new voicemail and email. Do you want to check them out now?
+D5DC7684	Stingray's Barber Shop
+D63D5A85	QUIT
+D64F4979	DIFFICULTY
+D656C951	SAVE
+D65D3D1F	No
+D65D413F	On
+D65E8159	SUPERIOR STYLE
+D6E2A55E	Make a serious commitment to your image with Manny's artwork
+D6F2301D	VENUES
+D7013B58	Latest shipment
+D71FBF77	Quit wasting my time
+D73452CB	Yellow
+D754C683	Congratulations! You won all the bonus fights!
+D75F3868	Yo, man. There's a big team thing goin' down at the Terrordome tonight. Three rounds, no rest in between. Seeing as we all good now, hows about doubling up with me and showing these chumps what's really good?
+D778B645	BRACELETS
+D77C2BAF	ATHLETIC
+D80770C5	BONUS FIGHTS
+D8319F25	New hairstyles
+D8643207	
+D8693E6E	Olive
+D887987A	Sean Paul fights with a highly unpredictable Capoeira style. Go after him with grapples to take him out early.
+D887989B	If your health is low be wary of Sean Paul's flying attacks - they can knock you out.
+D8D9AD9F	FIT_143_0001
+D8D9ADC0	FIT_143_0002
+D8D9ADE1	FIT_143_0003
+D956E2DF	Dark Stubble
+D974E818	New moves
+D9CD8D82	Lt Graphite
+DA049D0C	Tattoo
+DA11052D	Hey! There's a bunch of new designs I just got in. Come check 'em out.
+DA86C7C6	New style-books
+DAAE9646	Striped Track Jacket - Short Cut
+DAAE9667	Track Jacket - Short Cut
+DAAF22A7	Air Jordan Knit Jacket
+DAB2F94E	Fila Velour Jacket
+DAB9CC99	Plaid
+DAED1DE6	No Def Jam Fight For NY Options found.
+DB11497C	Use the fluorescent lights to inflict damage on your opponent.
+DB11499D	Use the circuit breaker for an environmental attack.
+DB68AFD4	
+DBA295A0	Hey baby, you should’ve been there tonight!
+DBA295C1	Just thought I’d see if you had a chance to reconsider my offer.
+DBA295E2	I already told you my answer.
+DBA29603	Now get the hell out.
+DBA29624	What if I were to sweeten the pot?
+DBA29645	What, you don’t recognize your girl’s hair when you see it?
+DBA29666	Chill man, your girl’s alright.
+DBA29687	But if you want her to stay that way, you’re gonna do what I say.
+DBA296A8	And I say you’re fighting for me now.
+DBA299C0	You dig it?
+DBA299E1	You’re gonna win back my clubs and put my bosses back in place.
+DBA29A02	Anyone asks, you had a change of heart, decided to make some real money.
+DBA29A23	You say otherwise, the deal’s off.  And so is she.
+DBA29A44	See?  He ain’t so tough.
+DBCA10B9	Let's go
+DBD992D2	READ
+DBDE25CE	White/Light Blue
+DC0F050A	Blaze's a bitch
+DC3BA91D	White/Light Gray
+DC65809E	Select this item?
+DCA4B33C	Spike Dread Fade
+DCB98FD3	MUSIC
+DCDBF067	Cool new styles
+DD4D9F1A	Hey… I got some cool new styles you should check out. Have you looking fine for all the ladies… see you soon.
+DD617400	Bushy Mustache
+DD838911	Black/Green/Yellow/Red
+DDB8CAB1	Slick Rick doesn’t pack the hardest punch, but you need to be wary of his grapple attacks.
+DDB8CAD2	Keep your distance and wait for Slick Rick’s blind side to open up. Get the takedown before he does.
+DDBAF164	
+DDDDE1B6	YAKUZA
+DDFDFD20	Messages Waiting
+DE1F395A	New moves
+DE642DAB	Come fight for me
+DE6886E5	Shortsleeve Button-Up
+DE688706	Shortsleeve Plaid Button-Up
+DE688727	Shortsleeve Fancy Plaid Button-Up
+DE688748	Shortsleeve Checkerboard Plaid Button-Up
+DE688769	Shortsleeve Pastel Button-Up
+DE68878A	Shortsleeve Patterned Button-Up
+DE6AB869	Enyce Side Panel Woven Shirt
+DE7B6097	ARMBAND
+DEA654DC	Congratulations! You have won all 4 FFA matches.
+DEC2244E	Light Blue/White
+DED8FEA2	Light Orange
+DF005D2F	Shop for clothes, shoes and accessories at Snowman's hip hop shop
+DF0E466D	DEMOLITION MEN
+DF2C6D58	Red
+DF2C6D79	Blue
+DF2C6D9A	Yellow
+DF2C6DBB	Black
+DF2C6DDC	Silver
+DF2C6DFD	Brown
+DF311908	Come on down
+DF36FB12	
+DF3E85D9	Red
+DF3E85FA	Blue
+DF3E861B	Yellow
+DF3E863C	Black
+DF3E865D	Silver
+DF3E867E	Brown
+DF509E5A	Red
+DF509E7B	Blue
+DF509E9C	Yellow
+DF509EBD	Black
+DF509EDE	Silver
+DF509EFF	Brown
+DF58E788	Striped Track Jacket - Long Cut
+DF58E7A9	Track Jacket - Long Cut
+DF58FF1E	FREE FOR ALL
+DF5A8CAB	Def Jam U Pique w/Terry Jacket
+DF5CBE2F	Sean John Loungewear Velour Jacket
+DF62B6DB	Red
+DF62B6FC	Blue
+DF62B71D	Yellow
+DF62B73E	Black
+DF62B75F	Gray
+DF62B780	Brown
+DF635CAD	Sport Royal/White
+DF7DB02F	There's a 1-on-1 tournament going down at the Gauntlet this week. I think it would definitely be worth your while to enter. I'll look for you there.
+DFB7DD94	KO your opponent in under 1 minute.
+DFC069D0	SILVER
+E0038908	Now let’s get home and find out how much energy you’ve got left.
+E01CD015	PRESS [P] OR [K] TO LAND ATTACKS
+E048DAF3	Black/Blue
+E062FCBB	Use the railings for environmental attacks.
+E062FCDC	Grab weapons from the crowd to unleash the pain on your opponent.
+E0AF445D	Middle Part
+E0B9564C	Best be out
+E1319F4D	Triad-owned fight club where ring out rules are always in effect
+E13631BB	BUY THIS RING?
+E16C0521	Chin Stubble w/Mustache
+E18641A9	How about a new look?
+E196E0D1	KICKBOXERS HAVE PUNISHING KICK ATTACKS AND DEEP KICK COMBOS. THEY CAN KO THEIR OPPONENTS USING A STRONG CLINCH ATTACK COMBO.  
+E1B06F4D	When your total combos in Story Mode reach 100, this trophy is yours.
+E1FC88BB	Varsity Red/White
+E21BE594	Dark Brown/Black
+E293A19F	NO
+E293A55C	OK
+E293A5BF	ON
+E300D073	Beat the first 10 fighters in Story Mode in under 30 minutes.
+E30E7EED	Join forces
+E321C3B0	TO REMOVE A TATTOO.
+E346D382	BUY THIS BRACELET?
+E38EA387	Messages:
+E3C5FCE7	Hey yo, it's Snowman. You gotta come down and peep the gear we just got. Shit's hot.
+E3DB6A4A	Time for a trim
+E3DB75E9	CLOTHING
+E3DB7946	Gray Heather
+E3F4D452	SHAPE:
+E3F9737A	Congratulations! Your total earnings has reached $250,000.
+E40272DD	CAN'T WEAR WITH
+E4542226	Blaze
+E468C70A	Faded Blue
+E46D6B27	Navy/Red
+E4A69613	You should really come down and see our latest stuff. We've got some new items that I think you are going to absolutely love. Come and see me soon.
+E4AC1DBC	T.W.I.Y.
+E4B9D57E	Spiky
+E4E5E0CE	BUY THIS CHAIN?
+E4F55A62	SUBMISSIONS
+E4F9622C	Win against a rival fighter at the Red Room to unlock this trophy.
+E533449C	HAIR ISN'T RIGHT
+E54C1CFB	Carolina Blue/Black
+E563A78E	Keep it up
+E5769642	Big Spike
+E578EC0D	Lt Graphite/Varsity Red
+E5AC02B7	DIAMOND
+E5C03ED4	I got your back
+E612240D	Please reconnect the controller to controller port %S and press START to continue.
+E63092EB	Get your ass in here
+E650793A	Crow is trying to muscle D-Mob while he's still off balance. His little performance last night cost us a good soldier. WC just left to go fight for Crow. That ain't right, man... We better play it smart or this whole crew might fall apart.
+E6597A2D	Ecko Fullzip Fleece Hoody
+E65A92EF	Enyce EBD Fullzip Hoody
+E65EF5F7	Zoo York Fullzip Hoody
+E684BDEB	The Source presents their annual team tournament at The Chopshop
+E6F162C3	TEAM MATCH
+E6F8D109	DK BROWN HAIR
+E6FD08E4	Silver/White
+E76D567E	COMBOS
+E78D1544	Multitap (PS2) Missing
+E7B8D02F	Don't blow it
+E7C3AD69	Small Hoop
+E7C3AD8A	2 Hoops
+E7C3ADAB	3 Hoops
+E7C3ADCC	Large Hoop
+E7C3ADED	Small Platinum Hoop
+E7C3AE0E	2 Platinum Hoops
+E7C3AE2F	3 Platinum Hoops
+E7C3AE50	Large Platinum Hoop
+E7CEADD6	BANDS
+E80B1BA4	YOU CAN'T WEAR THAT ITEM WITH THE FOLLOWING:
+E812A2B6	Magic's main attack is submissions. To beat him, use weapons or work his body with strikes.
+E812A2D7	Stay away from any ground take downs as Magic is second to none in submission moves.
+E8156775	Personal
+E83EBAA8	LEFT FOREARM
+E8933B3B	MISCELLANEOUS
+E89469B8	To knock out your opponent, perform a weapon attack, an environmental attack or a special move.
+E89469D9	Instead of going straight for a grapple, try throwing your opponent off balance with a quick jab in the face.
+E8C4669F	Shaggy Dreads
+E8CC48F4	PANTS
+E8E32DC0	RIDE WRECKER
+E8FF4831	SHORTS
+E9152655	TOPS
+E921F167	Tank Top
+E921F188	2-Color Tank Top
+E9227DE9	Jumpman Classic Buzzer Beater
+E9371044	CONSECTIVE WINS
+E93C948D	CHOOSE VENUE
+E95942E8	Black/Black
+E96B97FB	EYEWEAR
+E9812763	Combo
+E9AA716A	Ain't nobody speaks to me that way, bitch. You hear me? This is way beyond the money or the glory. Now it's personal. You're messing with a killer from the streets. Remember that. It's on now.
+E9CDD8B3	Black/Brown
+EA0DF8D0	D-Mob is over
+EA6A9016	Message to the soldier
+EACA18F0	White
+EAD631B8	University Blue
+EB12F1A2	Congratulations! You have won the inferno match without touching the ring of fire.
+EB73ADBB	KIMORA LEE SIMMONS
+EB772577	VOICE
+EB83567D	CAN'T CHOKE YOUR WAY OUT OF THIS ONE. NO SUBMISSIONS!
+EB9B3142	UPPER STRENGTH
+EBA397D8	Well alright then -- you won your first real match. Why don't you head down to The Limit? It's a club out in Corona where they run fights most every night. Champ is a guy named Trejo -- real mean piece of work. Could be a good place to up your profile.
+EBA9E13F	NO SUBMISSIONS
+EBC59BE4	INFERNO MATCH WIN
+EBD7DC89	The Gauntlet plays host to a special tournament
+EBE2C42D	Checkered/White
+EBE5E9C7	Bicep Bandana
+EC033F7B	This old schooler does not know when to quit. His mad street fighting skills will get the best of you if you're not careful.
+EC033F9C	Baxter is a straight up hardcore fighter. He can hold his own and inflict serious damage.
+EC632171	Small timers
+EC677AAB	Longsleeve Button-Up
+EC677ACC	Longsleeve Plaid Button-Up
+EC677AED	Longsleeve Fancy Plaid Button-Up
+EC677B0E	Longsleeve Checkerboard Plaid Button-Up
+EC677B2F	Longsleeve Pastel Button-Up
+EC677B50	Longsleeve Patterned Button-Up
+EC68070C	Jordan Carolina Shirt
+EC6D82D6	Rocawear Screen Print Longsleeve
+EC97D8BE	FIT_133_0001
+EC97D8DF	Laced Up
+EC97D900	Tongue Out
+EC97D921	Rolled
+EC97D942	FIT_133_0005
+EC97D963	FIT_133_0006
+EC97D984	FIT_133_0007
+ECE79840	Green/White
+ED0F83E7	STANDARD RULES
+ED189A8A	
+ED33B0B0	GLOVES
+ED38FEB2	Blue/Orange
+ED498B7F	LOOKING GOOD MY FRIEND!
+EDC83DEE	
+EDCC42A9	Classic T-Shirt
+EDCC42CA	2-Tone T-Shirt
+EDCCCF0A	Jordan - The Original 23 Tee
+EDCCCF2B	Jordan Stripes s/s Tee
+EDCCCF4C	Jordan Retro Wings Tee
+EDCCCF6D	Jordan Replica Tee
+EDCD5B6B	Ecko Rhino Back Jersey
+EDCE742D	Enyce Tee
+EDCF008E	Phat Farm P-Crest Classic Shield
+EDCF00AF	Phat Farm PF Combo Tee
+EDCF00D0	Phat Farm Phat Stripe Tee
+EDCF00F1	Phat Farm Trackathon Tee
+EDD01950	Sean John Signature Crew
+EDD0A5B1	Fila Logo Tee
+EDD1BE73	Reebok Classic B-Ball Tee
+EDD2D735	Zoo York Empire State Tee
+EE126000	Are you sure you want to exit?  All unsaved progress will be lost.
+EE1F053D	CROWD FAVORITE
+EE3B1268	Tied Bicep Bandana
+EE442EB8	Item
+EE712A9D	BLACK HAIR
+EE715881	BLONDE HAIR
+EE717669	LT BLUE EYES
+EE74CA5A	BROWN HAIR
+EEA1ACCC	EARS
+EEAE9E97	EYES:
+EEB383B0	FACE
+EEB84A12	Save yourself
+EED7CFE5	HAIR:
+EEDB162C	HEIGHT:
+EEE8CE05	FACIAL HAIR
+EF24B2D9	LIPS
+EF325580	MALE
+EF447242	NAME
+EF4C3916	NOSE
+EF51A7FC	New York City Sheriff's Dept.
+EF60C0BF	Man, I said in a minute!
+EF60C0E0	What do you want, Crow?
+EF60C101	We need to have a discussion.
+EF60C122	Alone.
+EF60C143	Anything you got to say to me you can say in front of her.
+EF60C164	I’ve got a business proposition for you.
+EF60C185	I’ll double whatever you’re getting if you come and fight for me.
+EF60C1A6	But then I don’t get to see the look on your face every time I take another one of your clubs.
+EF60C1C7	I understand. You’re down with D-Mob. That’s cool.
+EF60C4DF	But you’re a winner fighter on a losing team, and we both know it’s just a matter of time.
+EF60C500	So I suggest you give it some serious thought.
+EF60C521	Okay.
+EF60C542	No.
+EF60C563	Now if you excuse me, I’ve got another club to win tonight.
+EF6E7AF7	PLAYING
+EF751207	Black/Yellow
+EF8D3311	SORRY, YOU DON'T HAVE ENOUGH MONEY!
+EFDF9F0A	VITALS
+EFEA85BB	WEIGHT:
+F0661040	Congratulations! You have maxed out your fighter's health in the Gym.
+F0903B09	Bicep Tape
+F0FA1B24	Messy Curly Fade
+F118BA82	HEALTH
+F1291E1A	WORLD WARRIOR
+F17A127B	MUSIC INTERACTIVE MODE
+F17F3196	MUSIC VOLUME
+F18F69A3	Zebra
+F1AE8C98	This five-time gauntlet champion has more moves than you can count. His only weakness is speed.
+F1AE8CB9	Henry Rollins will do whatever it takes. You have to be prepared to do the same.
+F1E4A41A	Name
+F23549A9	DOUBLE TEAM MOVES
+F26BB928	
+F276D8A2	NO HAIR
+F2FAEA4B	Orange
+F308E0B1	Red
+F308E0D2	Dark Blue
+F308E0F3	Yellow
+F308E114	Light Blue
+F3224EEA	Hey, it's Manny. Come down to the shop sometime. I got some new shit to show you.
+F324A8B7	Black/Varsity Red
+F33BDB4E	You get skill bonuses for learning fighting styles and for achieving performance milestones. These bonuses are required in order to maximize a fighting skill.
+F34F3888	ADD:
+F3509EBF	BONES SNAPPED
+F3522706	TATTOO FOR
+F3566029	NEW
+F3599908	%s TATTOO
+F36FDE27	Lt Graphite/White/Varsity Maize
+F37608B3	Perform 5 Blazin' taunts in one Story Mode match.
+F38A85AE	JACKETS
+F3B50A86	JEWELRY
+F3C1B427	Can I help you?
+F3C1B448	Get out of my face.
+F3C1B469	What did you just say to me?
+F3C1B48A	You heard me, bitch!
+F44375B0	Heather
+F46891FE	Fu Man Chu
+F49E6D8A	JERSEYS
+F4E19286	PRESS [P] TO PUNCH
+F4E86F09	User ID
+F504AC45	Pretty Boy
+F542A0CB	SHUFFLE
+F571DB7C	Black/Green
+F62D43CF	INVALID CODE
+F656B10E	Red
+F656B12F	Green
+F656B150	Blue
+F656B171	Purple
+F67AA51D	
+F69F5449	Box Frames - Tinted
+F69F546A	Box Frames - Silver
+F69F548B	Box Frames - Dark
+F6BEFB92	Win the Window Match without touching any windows.
+F6CC3B21	
+F6E2E87E	PULL [r] TO BLOCK ATTACKS
+F720E52D	Classic V-Neck
+F720E54E	2-Tone V-Neck
+F7254835	Fila Varsity V-Neck
+F767B12E	Make sure to employ counters to protect yourself from Baby Chris’s kick attacks.
+F767B14F	Engaging Baby Chris in a close range fight is a bad idea. Keep out of his range and work him from the outside.
+F780A6AE	CAN'T PUT THAT ON WITH YOUR OUTFIT.
+F821B1B3	Skip town
+F86193E4	Red/White/Red
+F873231F	Classic Goatee
+F87A77D5	Someone in the crowd is holding a weapon! To take the weapon, move close to it. To use the weapon, press [K] or [P]
+F88EF9EC	Huge scrap going on down at 125th Street Station tonight. 15 guys, every man for himself. Think you're up to the challenge?
+F8AEFD20	YEAH, THAT'S RIGHT. YOU GOT IT.
+F8B0F9F1	FIRST ATTACK
+F8F47D0B	Wraps - Silver
+F8F47D2C	Wraps - Gold
+F8F9F8B4	Reebok Brown Metallic Frame Sunglasses
+F90F3D66	Tall Curly
+F95BD546	Red w/White Belt
+F96E0587	HAIRCUT
+F971D36C	Cindy is weak against submissions and other big grapple moves. Use these to take her out.
+F971D38D	Don't be deceived by Cindy's smooth moves. Boosting your momentum can decide the outcome of the fight.
+F9760DCE	Classic 3/4 Sleeve
+F9760DEF	2-Tone 3/4 Sleeve
+F9769A2F	Jumpman Classic 3/4 Sleeve
+F9C26916	Nothing personal
+F9DB5D20	Move [R] to enter BLAZIN' mode. Once BLAZIN', grab your opponent [G] and move [R] again to unleash a BLAZIN' move.
+F9E4DD8D	Forearm Band
+F9E569EE	MJ Armband
+F9E94095	Fila Doublewide Wristband
+F9EAE5B8	Rocawear Logo Wristband
+FA0EA459	Yo, there's a Free For All tournament getting underway this week at The Powerplant. Money's decent, but more than anything it's a good way for you to establish yourself as a name out there.
+FA42E90A	Neighborhood fight spot plays host to vicious brawls
+FA76DA54	Lucky night
+FA951B19	MOVE NAME
+FA9592C5	STORY MODE TIME
+FA965370	%s : %d DEV PTS.
+FB400368	
+FB49A58B	Fashion Shields - Tinted
+FB49A5AC	Fashion Shields - Silver
+FB49A5CD	Fashion Shields - Gold
+FB82ACFE	D would be proud
+FC1F59BF	
+FC3A062E	Wrist Tape
+FC7DB440	Small patch
+FCCC02F5	Crack'll stomp you
+FCD746A4	Yo, we just got a whole new shipment of some fly-ass gear. Come down and check it out -- I got plenty of stuff that'll fit you.
+FD19CE87	Long Dreads
+FD40D5C6	STORYMODE
+FD44D2B6	STORY TIME:
+FD9ECE2C	Inverted Fashion Shields - Tinted
+FD9ECE4D	Inverted Fashion Shields - Silver
+FD9ECE6E	Inverted Fashion Shields - Gold
+FDB7DFD0	Come down to the shop and see my latest creations. I will have you so iced out that your opponents will all stumble around blinded. See you soon.
+FDD7D59F	Talent scouting
+FE3B2A83	Graphite
+FE8FBB30	Jordan Wings Wristband
+FE8FBB51	Jumpman Wristband
+FE9391D7	Fila Wristband
+FE9391F8	Fila Velour Wristband
+FE939219	Fila Logo Wristband
+FED11CC1	Congratulations! You have beaten the first 10 fighters in under 30 minutes.
+FF61C2F7	Congrats! You wiped the floor with those clowns. You're a legend in this city now, man.
+FF6E0C1A	135 LBS.
+FF6E215F	185 LBS.
+FF6E8F54	210 LBS.
+FF6E987B	235 LBS.
+FF6EB15C	290 LBS.
+FF77CAD3	BALD
+FF7F5808	lbs
+FF83C703	SPEED KING
+FF9607A8	Underground pit-fighting club with an old-school twist
+FFA0E225	NO HOLDS BARRED, ANYTHING GOES!
+FFCFFC63	Weaving break dancing and Capoeira together, Crazy Legs will shower you with quick strikes. 
+FFCFFC84	Expose Crazy Legs' weak upperbody strength and out-punch him.

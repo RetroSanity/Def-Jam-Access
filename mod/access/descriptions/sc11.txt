@@ -1,0 +1,6 @@
+# sc11: a parking garage after a win; Crow's men corner you.
+0 A dim parking garage. You walk with Blaze and your girl, Blaze still pumped from the fight.
+12.3 You head for your truck.
+14.6 Its headlights flare. Magic, the fighter in the black vest, steps out of the shadows with Crow's men behind him.
+35.1 Crow's men close in around you.
+38.3 Someone grabs you from behind and slams you down.

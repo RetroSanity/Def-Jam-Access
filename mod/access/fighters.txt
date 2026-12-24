@@ -1,0 +1,78 @@
+63	0	House
+56	1	Bo
+55	2	Nyne
+74	3	Trick
+60	4	Cruz
+76	5	Checho
+71	6	Skull
+23	7	Trejo
+15	8	Ice-T
+62	9	Solo
+75	10	Meca
+38	11	Elephant Man
+20	12	Sean Paul
+66	13	Chiang
+67	14	Masa
+24	16	WC
+17	17	Crack
+58	18	Baxter
+57	19	Dan G
+35	20	Crazy Legs
+26	21	Flavor Flav
+11	22	Magic
+28	23	Bubba Sparxxx
+34	24	Lil Flip
+16	25	David Banner
+39	26	Bless
+61	27	Rome
+33	28	Havoc
+37	30	Fam-Lay
+18	31	Bonecrusher
+29	32	Slick Rick
+40	33	Baby Chris
+30	34	Mack 10
+13	35	Xzibit
+41	36	Warren G
+2	37	Crow
+46	38	Kimora Lee
+50	39	Gwen
+73	41	Santos
+25	43	Memphis Bleek
+27	44	Freeway
+21	45	Ghostface Killah
+36	46	Comp
+19	47	Capone
+14	48	N.O.R.E.
+31	50	Joe Budden
+22	51	Scarface
+12	52	Omar
+4	54	Ludacris
+10	55	Doc
+5	56	Blaze
+8	57	Sticky
+1	58	Crow
+51	59	D-Mob
+81	60	Shadowy figure
+68	61	Jervis
+69	62	Starks
+44	64	Lil' Kim
+47	65	Shawnna
+48	67	Cindy Johnson
+49	68	Shaniqua
+45	69	Carmen Electra
+84	70	Lauren
+65	71	Snowman
+59	72	Stingray
+43	73	Jacob
+54	74	Manny
+72	75	Henry Rollins
+64	76	Pockets
+32	77	Prodigy
+42	78	Erick Sermon
+9	80	Sticky
+6	81	Blaze
+7	82	Blaze
+52	83	D-Mob
+53	84	D-Mob
+70	40	Teck
+100	99	Your fighter

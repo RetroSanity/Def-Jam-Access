@@ -1,0 +1,12 @@
+# Menus drawn as pictures. [screen file], then <item number>=<words> (the frame its clips show).
+# start=<item> is said when the screen opens.
+[intMain/mainMenu.swf]
+start=0
+0=Story. Single player. Fight for money, power and respect. Unlock new fighters and venues.
+1=Battle. Up to 4 players. Bring your crew and throw down.
+2=Unlock Rewards. Get hooked up. Unlock fighters and venues with reward points.
+3=Options. It's your world. Set things up the way you like.
+4=Beatbox. Your music library. Choose the tracks that make you wanna fight.
+5=Extras. Special features. Cool stuff for you to check out.
+7=High Scores. Roll call. Check the stats on the best of the best.
+8=Credits. Better recognize. Giving credit where credit's due.

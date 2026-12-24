@@ -1,0 +1,8 @@
+# sc01: the crew's hideout, after the fighter is made. Dialogue from about 20 s, so lines are short.
+# Times are seconds from the scene's start; each line waits for the one before it to finish.
+0 Night. A clubhouse.
+5 A bald man in a white vest and Blaze, in a blue cap, play video games.
+17 You walk in. The bald man greets you.
+22 A huge bearded man looms over you.
+36.5 The crew gathers round you.
+54 You grin.

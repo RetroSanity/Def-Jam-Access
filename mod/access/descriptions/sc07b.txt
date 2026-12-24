@@ -1,0 +1,11 @@
+# sc07b: D-Mob's car, the medallion, the ambush and the subway chase.
+0 Night, in the back of D-Mob's car. He turns to you.
+13.4 He hands you a heavy silver medallion. You hang it round your neck.
+17 Outside, the cars slow at a light. Gunmen open fire; bullets rip through the car doors.
+24 You dive out and duck behind a parked car as glass shatters.
+33 You chase the shooters down the street, past Blaze.
+40 They run down into the 125th Street subway station. You follow them down the stairs.
+48 On the platform, a train sits with its doors shut. You look around, catching your breath.
+56 A man in a dark suit steps out of the shadows.
+59.5 A shirtless man with long hair raises a gun.
+65.5 You freeze, wide-eyed.

@@ -1,0 +1,11 @@
+# sc17: Crow's last job: Blaze beaten in a junkyard; you turn the bat on Magic.
+0 You storm through a crowd to Crow and jab a finger in his chest.
+25 Later, in the back of a car. Crack, in his black cap, rides with you in silence.
+41 The car pulls into a junkyard at night, past wrecked trucks and a crane.
+52 You get out with Crow's men and walk in.
+57 Behind a fence, Magic stands over a man lying in the dirt.
+64.3 It's Blaze, beaten and bleeding. Magic drags him up.
+68.5 Magic hands you a baseball bat.
+74.5 You stand over Blaze, gripping the bat.
+80 You raise it high, then swing it round into Magic instead.
+88 Blaze staggers up beside you, fists raised, facing Magic and Crack.

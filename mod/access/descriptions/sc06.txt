@@ -1,0 +1,8 @@
+# sc06: walking in to the big fight with Crack. No dialogue.
+0 Night. A crowd queues outside an old brick warehouse.
+6 You walk up with your girl, D-Mob and Blaze beside you.
+15 A bouncer waves you through the gate and down the stairs.
+24 You head down a narrow, red-lit corridor, the crew behind you.
+28 At the end, a huge bouncer guards the door.
+32 You set your jaw and walk through.
+38 Inside, spotlights blaze over a caged ring packed with a roaring crowd.

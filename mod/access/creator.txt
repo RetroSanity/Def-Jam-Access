@@ -1,0 +1,108 @@
+# The sketch artist (story/sketch.swf). What the game reports when a choice is shown, then " = " and what is said.
+# part <part> <value>: CreatePlayer.SelectPart(part, value, ...).  hc <value>: hair colour, CreatePlayer.SetPartOption(20, value).
+# Body type (page 1). Only the sizes your height allows can be chosen.
+part 0 0 = S: small and slim.
+part 0 1 = M: medium build, lean.
+part 0 2 = L: large and solid, broad shoulders.
+part 0 3 = XL: extra large, heavy with a thick middle.
+part 0 4 = XXL: huge and heavy, very wide.
+part 0 5 = XXXL: massive, the widest build.
+# Skin tone (page 2), palest to darkest.
+part 1 1 = Skin 1 of 8: very pale.
+part 1 2 = Skin 2 of 8: light peach.
+part 1 3 = Skin 3 of 8: peach.
+part 1 4 = Skin 4 of 8: light tan.
+part 1 5 = Skin 5 of 8: tan.
+part 1 6 = Skin 6 of 8: light brown.
+part 1 7 = Skin 7 of 8: brown.
+part 1 8 = Skin 8 of 8: dark brown.
+# Face shape (page 2). The game groups 1 to 4 as round and 5 to 8 as flat; the differences are slight.
+part 5 1 = Face 1, round: full cheeks, soft jaw.
+part 5 2 = Face 2, round: fuller jaw.
+part 5 3 = Face 3, round: wide cheekbones.
+part 5 4 = Face 4, round: narrower chin.
+part 5 5 = Face 5, flat: square jaw.
+part 5 6 = Face 6, flat: longer jaw.
+part 5 7 = Face 7, flat: wide, blocky jaw.
+part 5 8 = Face 8, flat: heavy chin.
+# Eye shape (page 3).
+part 6 1 = Eyes 1: almond shaped, alert.
+part 6 2 = Eyes 2: wide open.
+part 6 3 = Eyes 3: narrow, squinting.
+part 6 4 = Eyes 4: round with heavy lids.
+part 6 5 = Eyes 5: hooded, half closed.
+part 6 6 = Eyes 6: deep set.
+part 6 7 = Eyes 7: narrow and slanted.
+part 6 8 = Eyes 8: heavy lidded, sleepy.
+# Eye colour (page 3), left to right on the row is 8 down to 1.
+part 7 8 = Eye colour 1 of 8: dark brown.
+part 7 7 = Eye colour 2 of 8: brown.
+part 7 6 = Eye colour 3 of 8: amber.
+part 7 5 = Eye colour 4 of 8: green.
+part 7 4 = Eye colour 5 of 8: light green.
+part 7 3 = Eye colour 6 of 8: grey.
+part 7 2 = Eye colour 7 of 8: light blue.
+part 7 1 = Eye colour 8 of 8: blue.
+# Brows (page 4).
+part 8 1 = Brows 1: thin and faint, straight.
+part 8 2 = Brows 2: thin and arched.
+part 8 3 = Brows 3: thick and bushy.
+part 8 4 = Brows 4: heavy, angled down, an angry look.
+part 8 5 = Brows 5: medium, straight.
+part 8 6 = Brows 6: thin and curved.
+part 8 7 = Brows 7: thick and low.
+part 8 8 = Brows 8: neat and flat.
+# Nose (page 5).
+part 9 1 = Nose 1: straight with a rounded tip.
+part 9 2 = Nose 2: broad with wide nostrils.
+part 9 3 = Nose 3: slim and pointed.
+part 9 4 = Nose 4: wide and flat.
+part 9 5 = Nose 5: big round tip.
+part 9 6 = Nose 6: long with flared nostrils.
+part 9 7 = Nose 7: hooked bridge, narrow tip.
+part 9 8 = Nose 8: short and turned up.
+# Lips (page 6).
+part 10 1 = Lips 1: medium, a clear bow on top.
+part 10 2 = Lips 2: thin.
+part 10 3 = Lips 3: full, a wide mouth.
+part 10 4 = Lips 4: full and rounded, pouting.
+part 10 5 = Lips 5: wide and flat.
+part 10 6 = Lips 6: thin top lip, fuller bottom lip.
+part 10 7 = Lips 7: thick, a broad mouth.
+part 10 8 = Lips 8: small, a narrow mouth.
+# Ears (page 7). The differences are slight.
+part 11 1 = Ears 1: medium and rounded, full lobes.
+part 11 2 = Ears 2: wide and round.
+part 11 3 = Ears 3: tall and slim.
+part 11 4 = Ears 4: broad with a deep bowl.
+part 11 5 = Ears 5: small, slightly pointed tops.
+part 11 6 = Ears 6: thick rims, heavy lobes.
+part 11 7 = Ears 7: tall with attached lobes.
+part 11 8 = Ears 8: rounded and angled back.
+# Hair (page 8), by the game's item number.
+part 20 234881048 = Hair 1 of 8: bald, shaved head.
+part 20 234881050 = Hair 2 of 8: very short, clean cut.
+part 20 234881051 = Hair 3 of 8: short flat top, high faded sides.
+part 20 234881052 = Hair 4 of 8: short rounded buzz, faded sides.
+part 20 234881055 = Hair 5 of 8: slicked back, short sides.
+part 20 234881059 = Hair 6 of 8: longer hair, middle parting, over the ears.
+part 20 234881060 = Hair 7 of 8: messy, swept up and spiky on top.
+part 20 234881063 = Hair 8 of 8: tall spikes standing straight up.
+# Facial hair (page 8).
+part 21 234881089 = Facial hair 1 of 8: clean shaven.
+part 21 234881090 = Facial hair 2 of 8: short full beard and moustache.
+part 21 234881093 = Facial hair 3 of 8: long sideburns only.
+part 21 234881099 = Facial hair 4 of 8: thick moustache.
+part 21 234881102 = Facial hair 5 of 8: chinstrap beard with a moustache.
+part 21 234881106 = Facial hair 6 of 8: thin goatee, thin moustache and a soul patch.
+part 21 234881111 = Facial hair 7 of 8: thick full beard joined to the sideburns.
+part 21 234881113 = Facial hair 8 of 8: thin chinstrap and a light moustache.
+# Hair colour (page 8).
+hc 0 = Hair colour 1 of 8: black.
+hc 1 = Hair colour 2 of 8: very dark brown.
+hc 3 = Hair colour 3 of 8: dark brown.
+hc 4 = Hair colour 4 of 8: reddish brown.
+hc 6 = Hair colour 5 of 8: golden brown.
+hc 7 = Hair colour 6 of 8: blond.
+hc 17 = Hair colour 7 of 8: pale blond.
+hc 8 = Hair colour 8 of 8: ginger.

@@ -1,0 +1,20 @@
+# Front-end screens: the file the game names in Control.GetScreenInfo, then what is said.
+intMain/legal1.swf	Legal notice.
+intMain/bootLoad.swf	Loading.
+intMain/preStart.swf	Title screen. Press Start.
+intMain/mainMenu.swf	Main menu.
+options/userID.swf	User ID.
+story/charDec.swf	Fighter decision.
+story/sketch.swf	Sketch artist.
+battle/cmtype.swf	Choose match type.
+options/battleID.swf	Select user I D.
+battle/chooseF2.swf	Choose fighter.
+battle/chsVenue.swf	Choose venue.
+battle/oldMLoad.swf	Loading the fight.
+story/crib.swf	Crib.
+story/msgCentr.swf	Message center.
+story/wardrobe.swf	Wardrobe.
+story/trophies.swf	Trophies.
+extras/extras.swf	Extras.
+story/gym.swf	The gym, Stapleton Athletics.
+story/storyChs.swf	Choose.

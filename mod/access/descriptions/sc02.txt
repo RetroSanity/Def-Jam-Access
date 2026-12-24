@@ -1,0 +1,5 @@
+# sc02: after the sparring match, then your new crib. Dialogue almost all the way through, so lines are short.
+0 Back at the hideout, the crew sizes you up.
+10.6 D-Mob, bald in a white vest, pulls out a wad of cash and hands it to you.
+17.8 Later, Blaze shows you into a bare room with a big TV and speakers.
+27.2 You look around and nod.

@@ -1,0 +1,5 @@
+# sc15: a power plant at night, a fenced yard. No dialogue.
+0 Night. Pylons and floodlights loom over a power plant.
+4 Inside a fenced yard behind barbed wire, a small crowd waits.
+8 Blaze stands at the fence, watching.
+10 You walk in, Blaze and a man in yellow behind you, your face hard.

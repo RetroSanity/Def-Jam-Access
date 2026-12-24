@@ -1,0 +1,80 @@
+Kick, kick. 2 hit combo, 1000 points.
+Kick, punch. 2 hit combo, 1000 points.
+Punch, kick. 2 hit combo, 1000 points.
+Punch, punch. 2 hit combo, 1000 points.
+Holding toward him: kick, kick. 2 hit combo, 1000 points.
+Holding toward him: punch, punch. 2 hit combo, 1000 points.
+Holding away from him: kick, kick. 2 hit combo, 1000 points.
+Holding away from him: punch, punch. 2 hit combo, 1000 points.
+Kick, kick, kick. 3 hit combo, 2000 points.
+Kick, kick, punch. 3 hit combo, 2000 points.
+Kick, punch, kick. 3 hit combo, 2000 points.
+Kick, punch, punch. 3 hit combo, 2000 points.
+Punch, kick, kick. 3 hit combo, 2000 points.
+Punch, kick, punch. 3 hit combo, 2000 points.
+Punch, punch, kick. 3 hit combo, 2000 points.
+Punch, punch, punch. 3 hit combo, 2000 points.
+Holding toward him: kick, kick, kick. 3 hit combo, 2000 points.
+Holding toward him: kick, kick, punch. 3 hit combo, 2000 points.
+Holding toward him: kick, punch, kick. 3 hit combo, 2000 points.
+Holding toward him: kick, punch, punch. 3 hit combo, 2000 points.
+Holding toward him: punch, kick, kick. 3 hit combo, 2000 points.
+Holding toward him: punch, kick, punch. 3 hit combo, 2000 points.
+Holding toward him: punch, punch, kick. 3 hit combo, 2000 points.
+Holding toward him: punch, punch, punch. 3 hit combo, 2000 points.
+Holding away from him: kick, kick, kick. 3 hit combo, 2000 points.
+Holding away from him: kick, kick, punch. 3 hit combo, 2000 points.
+Holding away from him: kick, punch, kick. 3 hit combo, 2000 points.
+Holding away from him: kick, punch, punch. 3 hit combo, 2000 points.
+Holding away from him: punch, kick, kick. 3 hit combo, 2000 points.
+Holding away from him: punch, kick, punch. 3 hit combo, 2000 points.
+Holding away from him: punch, punch, kick. 3 hit combo, 2000 points.
+Holding away from him: punch, punch, punch. 3 hit combo, 2000 points.
+Kick, kick, kick, kick. 4 hit combo, 4000 points.
+Kick, kick, kick, punch. 4 hit combo, 4000 points.
+Kick, kick, punch, kick. 4 hit combo, 4000 points.
+Kick, kick, punch, punch. 4 hit combo, 4000 points.
+Kick, punch, kick, kick. 4 hit combo, 4000 points.
+Kick, punch, kick, punch. 4 hit combo, 4000 points.
+Kick, punch, punch, kick. 4 hit combo, 4000 points.
+Kick, punch, punch, punch. 4 hit combo, 4000 points.
+Punch, kick, kick, kick. 4 hit combo, 4000 points.
+Punch, kick, kick, punch. 4 hit combo, 4000 points.
+Punch, kick, punch, kick. 4 hit combo, 4000 points.
+Punch, kick, punch, punch. 4 hit combo, 4000 points.
+Punch, punch, kick, kick. 4 hit combo, 4000 points.
+Punch, punch, kick, punch. 4 hit combo, 4000 points.
+Punch, punch, punch, kick. 4 hit combo, 4000 points.
+Punch, punch, punch, punch. 4 hit combo, 4000 points.
+Holding toward him: kick, kick, kick, kick. 4 hit combo, 4000 points.
+Holding toward him: kick, kick, kick, punch. 4 hit combo, 4000 points.
+Holding toward him: kick, kick, punch, kick. 4 hit combo, 4000 points.
+Holding toward him: kick, kick, punch, punch. 4 hit combo, 4000 points.
+Holding toward him: kick, punch, kick, kick. 4 hit combo, 4000 points.
+Holding toward him: kick, punch, kick, punch. 4 hit combo, 4000 points.
+Holding toward him: kick, punch, punch, kick. 4 hit combo, 4000 points.
+Holding toward him: kick, punch, punch, punch. 4 hit combo, 4000 points.
+Holding toward him: punch, kick, kick, kick. 4 hit combo, 4000 points.
+Holding toward him: punch, kick, kick, punch. 4 hit combo, 4000 points.
+Holding toward him: punch, kick, punch, kick. 4 hit combo, 4000 points.
+Holding toward him: punch, kick, punch, punch. 4 hit combo, 4000 points.
+Holding toward him: punch, punch, kick, kick. 4 hit combo, 4000 points.
+Holding toward him: punch, punch, kick, punch. 4 hit combo, 4000 points.
+Holding toward him: punch, punch, punch, kick. 4 hit combo, 4000 points.
+Holding toward him: punch, punch, punch, punch. 4 hit combo, 4000 points.
+Holding away from him: kick, kick, kick, kick. 4 hit combo, 4000 points.
+Holding away from him: kick, kick, kick, punch. 4 hit combo, 4000 points.
+Holding away from him: kick, kick, punch, kick. 4 hit combo, 4000 points.
+Holding away from him: kick, kick, punch, punch. 4 hit combo, 4000 points.
+Holding away from him: kick, punch, kick, kick. 4 hit combo, 4000 points.
+Holding away from him: kick, punch, kick, punch. 4 hit combo, 4000 points.
+Holding away from him: kick, punch, punch, kick. 4 hit combo, 4000 points.
+Holding away from him: kick, punch, punch, punch. 4 hit combo, 4000 points.
+Holding away from him: punch, kick, kick, kick. 4 hit combo, 4000 points.
+Holding away from him: punch, kick, kick, punch. 4 hit combo, 4000 points.
+Holding away from him: punch, kick, punch, kick. 4 hit combo, 4000 points.
+Holding away from him: punch, kick, punch, punch. 4 hit combo, 4000 points.
+Holding away from him: punch, punch, kick, kick. 4 hit combo, 4000 points.
+Holding away from him: punch, punch, kick, punch. 4 hit combo, 4000 points.
+Holding away from him: punch, punch, punch, kick. 4 hit combo, 4000 points.
+Holding away from him: punch, punch, punch, punch. 4 hit combo, 4000 points.

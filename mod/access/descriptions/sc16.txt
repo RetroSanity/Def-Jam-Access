@@ -1,0 +1,5 @@
+# sc16: a ring at the gym; Blaze confronts you for fighting for Crow.
+0 A crowd round a boxing ring. You push through; Blaze grabs your arm.
+14.3 Crow watches from a balcony.
+15 Blaze yanks at the medallion round your neck.
+17.7 Magic steps into the ring to face you.
