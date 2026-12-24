@@ -44,6 +44,25 @@ $roots += (Join-Path $env:LOCALAPPDATA 'Programs\DefJamRecompiled')
 $roots += (Join-Path $env:LOCALAPPDATA 'DefJamRecompiled')
 # this copy of the installer may itself be in the Def Jam Access folder inside Def Jam Recompiled's folder
 $roots += (Split-Path -Parent $here)
+# the port's shortcuts (desktop and Start menu) lead to wherever it was installed
+try {
+    $shell = New-Object -ComObject WScript.Shell
+    $places = @([Environment]::GetFolderPath('Desktop'), [Environment]::GetFolderPath('CommonDesktopDirectory'),
+                [Environment]::GetFolderPath('StartMenu'), [Environment]::GetFolderPath('CommonStartMenu'))
+    foreach ($place in $places) {
+        if (-not $place -or -not (Test-Path -LiteralPath $place)) { continue }
+        foreach ($lnk in @(Get-ChildItem -LiteralPath $place -Filter '*.lnk' -Recurse -ErrorAction SilentlyContinue)) {
+            $target = ''
+            try { $target = $shell.CreateShortcut($lnk.FullName).TargetPath } catch { }
+            if ($target -notmatch '(?i)\\(DefJamRecompiled[^\\]*|DefJamLauncher|defjam_recomp)\.exe$') { continue }
+            $d = Split-Path -Parent $target
+            for ($up = 0; $up -lt 7 -and $d; $up++) {   # from the program up to the folder that has the game in it
+                if (Test-Path -LiteralPath (Join-Path $d 'game\versions')) { $roots += $d; break }
+                $d = Split-Path -Parent $d
+            }
+        }
+    }
+} catch { }
 $builds = @(); $root = ''
 foreach ($r in $roots) { if ($r -and (Test-Path -LiteralPath $r)) { $b = @(Get-Builds $r); if ($b.Count) { $builds = $b; $root = (Get-Item -LiteralPath $r).FullName; break } } }
 while (-not $builds.Count) {
@@ -57,10 +76,51 @@ while (-not $builds.Count) {
     if (-not $builds.Count) { Say 'The game was not found there. It is built the first time you set it up and play it in Def Jam Recompiled.'; Say '' }
 }
 
-# ---- the game has to be closed
-while (Get-Process -Name 'defjam_recomp' -ErrorAction SilentlyContinue) {
-    Say 'Def Jam: Fight for NY is running. Close the game, then press Enter.'
+# ---- the game and Def Jam Recompiled's launcher have to be closed
+while (Get-Process -Name 'defjam_recomp', 'DefJamRecompiled*', 'DefJamLauncher' -ErrorAction SilentlyContinue) {
+    Say 'Def Jam Recompiled or the game is running. Close it, then press Enter.'
     [void](Read-Host)
+}
+
+# ---- the talking launcher: Def Jam Recompiled's own program with screen reader speech, for the version installed.
+# The official program stays beside it, renamed DefJamRecompiled-<version>-windows-x64.exe: the talking one uses its
+# setup files to repair or rebuild the game. -Uninstall puts the official one back.
+function Test-Talking([string]$file, [string]$ver) {
+    if (-not (Test-Path -LiteralPath $file)) { return $false }
+    $t = [Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes($file))
+    return $t.Contains("DefJamRecompiled-$ver-windows-x64.exe from the GitHub release in the same folder as this accessible program")
+}
+function Set-Launcher([string]$root, [switch]$Restore) {
+    $app = Join-Path $root 'DefJamRecompiled.exe'
+    $info = Join-Path $root 'game\installed.json'
+    if (-not (Test-Path -LiteralPath $app) -or -not (Test-Path -LiteralPath $info)) { return }
+    $ver = ''
+    try { $ver = [string](Get-Content -LiteralPath $info -Raw | ConvertFrom-Json).version } catch { }
+    if ($ver -notmatch '^\d+\.\d+\.\d+$') { return }
+    $official = Join-Path $root "DefJamRecompiled-$ver-windows-x64.exe"
+    $talking = Test-Talking $app $ver
+    if ($Restore) {
+        if ($talking -and (Test-Path -LiteralPath $official)) {
+            Copy-Item -LiteralPath $official -Destination $app -Force -ErrorAction SilentlyContinue
+            Remove-Item -LiteralPath $official -Force -ErrorAction SilentlyContinue
+            Say 'The official Def Jam Recompiled launcher is back.'
+        }
+        return
+    }
+    if ($talking) { Say "The talking Def Jam Recompiled launcher for version $ver is already in place."; return }
+    $new = Join-Path ([IO.Path]::GetTempPath()) "DefJamRecompiled-$ver-accessible-$PID.exe"
+    try { Invoke-WebRequest -UseBasicParsing -Uri "https://github.com/$Repo/releases/latest/download/DefJamRecompiled-$ver-windows-x64-accessible.exe" -OutFile $new -TimeoutSec 120 -ErrorAction Stop }
+    catch { Say "There is no talking launcher for Def Jam Recompiled $ver yet, so the official one is left as it is."; return }
+    if (-not (Test-Talking $new $ver)) { Remove-Item -LiteralPath $new -Force -ErrorAction SilentlyContinue; Say 'The talking launcher did not download properly, so the official one is left as it is.'; return }
+    try {
+        if (-not (Test-Path -LiteralPath $official)) { Copy-Item -LiteralPath $app -Destination $official -ErrorAction Stop }
+        Copy-Item -LiteralPath $new -Destination $app -Force -ErrorAction Stop
+        Say "The talking Def Jam Recompiled launcher for version $ver is in place. The official one is kept beside it as DefJamRecompiled-$ver-windows-x64.exe."
+        # the official program of an older version, kept for a talking launcher that has now been replaced
+        Get-ChildItem -LiteralPath $root -Filter 'DefJamRecompiled-*-windows-x64.exe' -File -ErrorAction SilentlyContinue |
+            Where-Object { $_.Name -ne "DefJamRecompiled-$ver-windows-x64.exe" } | Remove-Item -Force -ErrorAction SilentlyContinue
+    } catch { Say "The talking launcher could not be put in place. $($_.Exception.Message)" }
+    Remove-Item -LiteralPath $new -Force -ErrorAction SilentlyContinue
 }
 
 if ($Uninstall) {
@@ -71,6 +131,7 @@ if ($Uninstall) {
         Remove-Item -LiteralPath (Join-Path $dir 'access') -Recurse -Force -ErrorAction SilentlyContinue
     }
     Say "Def Jam Access is taken out of $($builds.Count) copies of the game. Your saves and the game itself are not touched."
+    if ($root) { Set-Launcher $root -Restore }
     exit 0
 }
 
@@ -150,6 +211,7 @@ if ($root -and (Test-Path -LiteralPath (Join-Path $root 'game'))) {
     }
 }
 Remove-Item -LiteralPath $tmp -Recurse -Force -ErrorAction SilentlyContinue
+if ($root) { Set-Launcher $root }
 
 Say ''
 if (-not $done) { Stop-Here 'Def Jam Access could not be installed.' }

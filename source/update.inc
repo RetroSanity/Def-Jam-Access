@@ -235,7 +235,8 @@ static DWORD WINAPI updater(LPVOID unused)
     snprintf(note, sizeof note, "%supdated.txt", g_access);
     FILE *f = fopen(note, "w");
     if (f) { fprintf(f, "%s\n", version); fclose(f); }
-    while (!g_unloading && !g_closing && (g_fighting || g_playing[0])) Sleep(2000);   /* not in the middle of a fight */
+    /* not in the middle of a fight, a movie or the start-up: on the title screen or a menu */
+    while (!g_unloading && !g_closing && (g_fighting || g_playing[0] || !g_screen[0])) Sleep(2000);
     if (g_unloading || g_closing) return 0;      /* put in place as the game closes, or at the next start */
     say("Updating Def Jam Access.", 0);
     Sleep(1500);

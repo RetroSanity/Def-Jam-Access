@@ -1067,7 +1067,40 @@ static void rewards_poll(void)
 }
 
 /* ---- the mod menu ---- */
-enum { M_CLICKS, M_CLICK_VOL, M_THUD, M_SPATIAL, M_VOLUME, M_DESC, M_VOICE, M_RATE, M_RECORD, M_UPDATES, M_TEST, M_COMBOS, M_TIPS, M_PRACTICE, M_CLOSE, M_COUNT };
+/* A problem report on the desktop: the mod's version, the game's folder, the settings, and the logs of this
+   run and the one before (access.log is started again each time the game starts). */
+static void report_append(FILE *out, const char *title, const char *path)
+{
+    fprintf(out, "\r\n===== %s =====\r\n", title);
+    FILE *in = fopen(path, "rb");
+    if (!in) { fprintf(out, "(none)\r\n"); return; }
+    char buf[16384]; size_t n;
+    while ((n = fread(buf, 1, sizeof buf, in)) > 0) fwrite(buf, 1, n, out);
+    fclose(in);
+}
+static void save_report(void)
+{
+    char desk[MAX_PATH] = "", path[MAX_PATH], src[MAX_PATH];
+    if (!GetEnvironmentVariableA("USERPROFILE", desk, sizeof desk)) { say("The report could not be saved.", 1); return; }
+    /* the desktop, also when OneDrive keeps it */
+    char test[MAX_PATH]; snprintf(test, sizeof test, "%s\\OneDrive\\Desktop", desk);
+    if (GetFileAttributesA(test) != INVALID_FILE_ATTRIBUTES) snprintf(path, sizeof path, "%s\\Def Jam Access report.txt", test);
+    else snprintf(path, sizeof path, "%s\\Desktop\\Def Jam Access report.txt", desk);
+    FILE *out = fopen(path, "wb");
+    if (!out) { say("The report could not be saved.", 1); return; }
+    SYSTEMTIME t; GetLocalTime(&t);
+    fprintf(out, "Def Jam Access %s problem report, %04d-%02d-%02d %02d:%02d\r\nGame folder: %s\r\n",
+            MOD_VERSION, t.wYear, t.wMonth, t.wDay, t.wHour, t.wMinute, g_dir);
+    snprintf(src, sizeof src, "%ssettings.ini", g_access); report_append(out, "settings.ini", src);
+    if (g_log) fflush(g_log);
+    snprintf(src, sizeof src, "%saccess.log", g_access); report_append(out, "this run (access.log)", src);
+    snprintf(src, sizeof src, "%saccess-previous.log", g_access); report_append(out, "the run before (access-previous.log)", src);
+    fclose(out);
+    logf_("report: saved to %s", path);
+    say("Report saved on your desktop as Def Jam Access report dot t x t. Attach it when you report the problem on GitHub.", 1);
+}
+
+enum { M_CLICKS, M_CLICK_VOL, M_THUD, M_SPATIAL, M_VOLUME, M_DESC, M_VOICE, M_RATE, M_RECORD, M_UPDATES, M_TEST, M_COMBOS, M_TIPS, M_PRACTICE, M_REPORT, M_CLOSE, M_COUNT };
 /* Lists read in the menu with left and right: the game's punch and kick combos (ai.viv's combo database,
    combos.txt) and its general fighting tips (fighting_tips.txt). */
 typedef struct { char **line; int n, at; } TextList;
@@ -1119,6 +1152,7 @@ static void menu_item_text(int i, char *out, int cap)
     case M_COMBOS: list_load(&g_combos, "combos.txt"); snprintf(out, cap, "Combo list, %d combos. Left and right to hear them", g_combos.n); break;
     case M_TIPS: list_load(&g_ftips, "fighting_tips.txt"); snprintf(out, cap, "The game's fighting tips, %d tips. Left and right to hear them", g_ftips.n); break;
     case M_PRACTICE: snprintf(out, cap, "Practice mode: EA's developer menu. Pick any fighters and venue and fight. A to open, Back to leave it"); break;
+    case M_REPORT: snprintf(out, cap, "Save a problem report to your desktop. A to save"); break;
     default: snprintf(out, cap, "Close the mod menu"); break;
     }
 }
@@ -1169,6 +1203,9 @@ static void menu_change(int dir)    /* dir: +1 / -1 for left and right, 0 for A 
     case M_TEST: if (!dir) menu_test(); return;
     case M_COMBOS: list_load(&g_combos, "combos.txt"); list_step(&g_combos, dir ? dir : 1); return;
     case M_TIPS: list_load(&g_ftips, "fighting_tips.txt"); list_step(&g_ftips, dir ? dir : 1); return;
+    case M_REPORT:
+        if (!dir) save_report();
+        return;
     case M_PRACTICE:
         if (!dir) {
             typedef void (*dev_fn)(int);

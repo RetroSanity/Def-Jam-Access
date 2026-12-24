@@ -40,12 +40,12 @@ The port's own setup program does not work with screen readers. This mod's relea
 2. Download DefJamRecompiled-1.3.4-windows-x64-accessible.exe from this mod's latest release (https://github.com/RetroSanity/Def-Jam-Access/releases/latest), and put it in the same folder as the official program.
 3. Run the accessible one and follow what it says. It uses the official program's setup files, builds the game from your Xbox copy, and installs itself as the launcher.
 
-When Def Jam Recompiled updates itself to a new version, the official launcher replaces the talking one. An accessible build for the new version will be added to this mod's releases.
+When Def Jam Recompiled updates itself to a new version, the official launcher replaces the talking one and the game is built into a new folder. Run Install Def Jam Access.bat again: it puts the mod into the new game and the talking launcher back, once there is a talking build for that version in this mod's releases.
 
 INSTALLING
 
 1. Download Def-Jam-Access.zip from the latest release (https://github.com/RetroSanity/Def-Jam-Access/releases/latest) and unzip it anywhere, for example in Documents.
-2. Close the game if it is running. Run Install Def Jam Access.bat. It finds your copy of Def Jam Recompiled, or asks you where it is. It then puts the mod into the game and fetches the newest version from here. Your saves are not touched.
+2. Close the game and Def Jam Recompiled if they are running. Run Install Def Jam Access.bat. It finds your copy of Def Jam Recompiled, from its usual place or its desktop and Start menu shortcuts, or asks you where it is. It then puts the newest version of the mod into the game. It also swaps Def Jam Recompiled's launcher for the talking one for your version, keeping the official one beside it. Your saves are not touched.
 3. Start the game as usual. When the mod is running it says "Def Jam Access loaded."
 
 CONTROLS
@@ -71,19 +71,24 @@ In the mod menu, use up and down to move, left and right to change a setting, an
 - A sound test
 - The game's combo list and fighting tips (left and right to go through them)
 - Practice mode
+- Save a problem report
 
 UPDATING
 
 - The mod updates itself when the game starts, and says so. You can turn this off in the mod menu.
-- Def Jam Recompiled builds each new version of itself into a new folder, without the mod. After the PC port updates, run Install Def Jam Access.bat again. The installer leaves a copy of itself in a "Def Jam Access" folder inside Def Jam Recompiled's folder for this.
+- Def Jam Recompiled builds each new version of itself into a new folder, without the mod, and its update brings back the official launcher. After the PC port updates, run Install Def Jam Access.bat again. The installer leaves a copy of itself in a "Def Jam Access" folder inside Def Jam Recompiled's folder for this.
 
 UNINSTALLING
 
-Run Uninstall Def Jam Access.bat. It takes the mod out of every copy of the game. Your saves and the game itself are not touched.
+Run Uninstall Def Jam Access.bat. It takes the mod out of every copy of the game and puts the official launcher back. Your saves and the game itself are not touched.
 
 REPORTING A PROBLEM
 
-Report problems in Issues (https://github.com/RetroSanity/Def-Jam-Access/issues). Say what you were doing, and attach access.log. It is in the game's folder, inside the access folder (Def Jam Recompiled's folder, then game\versions\(version)\source\build\win-x64-release\access).
+1. When something goes wrong, go back to the title screen or the main menu, press Back for the mod menu, and choose Save a problem report (second from the bottom). If the game closed or crashed, start it again and do this straight away: the report also holds the run before.
+2. It saves Def Jam Access report.txt on your desktop. It holds the mod's version, your mod menu settings and the mod's log, which lists what the mod read out and what happened in the game.
+3. Open Issues (https://github.com/RetroSanity/Def-Jam-Access/issues), choose New issue, say what you were doing and what went wrong, and attach the report.
+
+The report includes the path of the game's folder on your computer, which has your Windows user name in it.
 
 To ask for a new description of a cutscene or a Blazin' move, turn on the picture recorder in the mod menu. It keeps pictures of each cutscene and Blazin' move in the access\captures folder.
 

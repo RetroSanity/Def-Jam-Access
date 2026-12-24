@@ -28,7 +28,7 @@
 #include <ctype.h>
 #include "MinHook.h"
 
-#define MOD_VERSION "1.1"     /* also in mod\\access\\version.txt; the release and update.txt are made from it */
+#define MOD_VERSION "1.2"     /* also in mod\\access\\version.txt; the release and update.txt are made from it */
 
 /* ---- paths and the log ------------------------------------------------------------------------- */
 
@@ -202,7 +202,15 @@ static int __cdecl hook_vfprintf(unsigned __int64 options, FILE *stream, const c
     va_copy(copy, args);
     int r = g_vfprintf(options, stream, format, locale, args);
     if (g_closing) { va_end(copy); return r; }
-    if (format && strstr(format, "window closed by the user")) {
+    if (format && (strstr(format, "[CRASH]") || strstr(format, "window closed") || strstr(format, "HalReturnToFirmware"))) {
+        char line[300];
+        va_list c2; va_copy(c2, copy);
+        vsnprintf(line, sizeof line, format, c2);
+        va_end(c2);
+        line[strcspn(line, "\r\n")] = 0;
+        logf_("game: %s", line);     /* why the game ended, for a report */
+    }
+    if (format && strstr(format, "window closed")) {
         /* The game is closing and will end itself in a moment (TerminateProcess: no clean-up runs after
          * it). The worker stops speech, since Prism must only be used from one thread; wait for it. */
         InterlockedExchange(&g_closing, 1);
@@ -3367,7 +3375,13 @@ static DWORD WINAPI worker(LPVOID unused)
 static void game_ending(const char *how)
 {
     if (!g_single || InterlockedExchange(&g_closing, 1)) return;
-    logf_("the game is ending (%s)", how);
+    {   /* for a report: was it a key (Alt+F4), and what window was in front */
+        char title[128] = "";
+        HWND fg = GetForegroundWindow();
+        if (fg) GetWindowTextA(fg, title, sizeof title);
+        logf_("the game is ending (%s); Alt %s, F4 %s; in front: %s", how, (GetAsyncKeyState(VK_MENU) & 0x8000) ? "down" : "up",
+              (GetAsyncKeyState(VK_F4) & 0x8000) ? "down" : "up", title[0] ? title : "(none)");
+    }
     SetEvent(g_wake);
     if (g_closed) WaitForSingleObject(g_closed, 1500);
 }
@@ -3468,6 +3482,11 @@ __declspec(dllexport) int core_start(volatile WORD *inject)
         snprintf(marker, sizeof marker, "Local\\DefJamAccessRun%lu", GetCurrentProcessId());
         HANDLE run = CreateEventA(NULL, TRUE, FALSE, marker);
         if (run && GetLastError() == ERROR_ALREADY_EXISTS) mode = "a";
+    }
+    if (mode[0] == 'w') {   /* the last run's log is kept for a problem report */
+        char prev[MAX_PATH];
+        snprintf(prev, sizeof prev, "%saccess-previous.log", g_access);
+        MoveFileExA(path, prev, MOVEFILE_REPLACE_EXISTING);
     }
     g_log = fopen(path, mode);
     logf_("Def Jam Access " MOD_VERSION " in %s (process %lu)%s", g_dir, GetCurrentProcessId(), mode[0] == 'a' ? ": reloaded" : "");
