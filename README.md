@@ -30,15 +30,17 @@ It reads the game out loud through your screen reader (NVDA, JAWS, Narrator and 
 - A screen reader is recommended; without one, a Windows voice is used
 - The internet for installing and for the automatic updates
 
-Def Jam Access was made and tested with Def Jam Recompiled 1.3.2.
+Def Jam Access was made with Def Jam Recompiled 1.3.2 and 1.3.4.
 
 ### Setting up the PC port with a screen reader
 
-The port's own setup program does not work with screen readers. This mod's release includes **DefJamRecompiled-1.3.2-accessible.exe**, a build of the port's setup that speaks through your screen reader. It needs the official program next to it:
+The port's own setup program does not work with screen readers. This mod's release includes **DefJamRecompiled-1.3.4-windows-x64-accessible.exe**, a build of the port's setup program and launcher that speaks through your screen reader. It needs the official program of the same version next to it:
 
-1. Download DefJamRecompiled-1.3.2-windows-x64.exe from the [port's 1.3.2 release](https://github.com/vyanhursky/DefJamFFNY-recomp/releases/tag/v1.3.2).
-2. Download DefJamRecompiled-1.3.2-accessible.exe from [this mod's latest release](https://github.com/RetroSanity/Def-Jam-Access/releases/latest), and put it in the same folder as the official program.
-3. Run DefJamRecompiled-1.3.2-accessible.exe and follow what it says. It uses the official program's setup files, and builds the game from your Xbox copy.
+1. Download DefJamRecompiled-1.3.4-windows-x64.exe from the [port's 1.3.4 release](https://github.com/vyanhursky/DefJamFFNY-recomp/releases/tag/v1.3.4).
+2. Download DefJamRecompiled-1.3.4-windows-x64-accessible.exe from [this mod's latest release](https://github.com/RetroSanity/Def-Jam-Access/releases/latest), and put it in the same folder as the official program.
+3. Run the accessible one and follow what it says. It uses the official program's setup files, builds the game from your Xbox copy, and installs itself as the launcher.
+
+When Def Jam Recompiled updates itself to a new version, the official launcher replaces the talking one. An accessible build for the new version will be added to this mod's releases.
 
 ## Installing
 
@@ -89,7 +91,7 @@ To ask for a new description of a cutscene or a Blazin' move, turn on the pictur
 
 ## Credits and licences
 
-- [Def Jam Recompiled](https://github.com/vyanhursky/DefJamFFNY-recomp) by Vlad Yanhursky and its contributors, the PC port this mod is for (MIT licence). The accessible setup program in the releases is that port's own setup, with screen reader speech added.
+- [Def Jam Recompiled](https://github.com/vyanhursky/DefJamFFNY-recomp) by Vlad Yanhursky and its contributors, the PC port this mod is for (MIT licence). The accessible setup program in the releases is that port's own setup and launcher, with screen reader speech added.
 - [Prism](https://github.com/ethindp/prism) by Ethin Probst, for screen reader and Windows voice speech (prism.dll, MPL 2.0)
 - [Steam Audio](https://valvesoftware.github.io/steam-audio/) by Valve, for the 3D sound (phonon.dll, Apache 2.0)
 - [MinHook](https://github.com/TsudaKageyu/minhook) by Tsuda Kageyu (BSD 2-clause)

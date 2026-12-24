@@ -28,7 +28,7 @@
 #include <ctype.h>
 #include "MinHook.h"
 
-#define MOD_VERSION "1.0"     /* also in mod\\access\\version.txt; the release and update.txt are made from it */
+#define MOD_VERSION "1.1"     /* also in mod\\access\\version.txt; the release and update.txt are made from it */
 
 /* ---- paths and the log ------------------------------------------------------------------------- */
 
@@ -1698,6 +1698,7 @@ static int check_gym_train(int initial)
     snprintf(n, sizeof n, "bonusPct%d", row); p = placed_named(n); if (p) text_of(p, now, sizeof now);
     snprintf(n, sizeof n, "skillPct%d", row); p = placed_named(n); if (p) text_of(p, after, sizeof after);
     text_of(cost, c, sizeof c);
+    if (!isdigit((unsigned char)c[0]) && c[0] != '$') c[0] = 0;   /* a moment between numbers ("title0") */
     p = placed_named("playerPoints"); if (p) text_of(p, pts, sizeof pts);
     const char *pv = pts; while (*pv == '$') pv++;
     for (char *q = title + 1; *q; q++) if (q[-1] != ' ') *q = (char)tolower((unsigned char)*q);
@@ -2412,6 +2413,7 @@ static int screen_quiet(const char *t, const char *key)
 static void tutorial_begin(void);
 static void add_text(const char *raw, const char *key)
 {
+    if (!strncmp(raw, "%S%%", 4) || !strncmp(raw, "%s%%", 4)) return;   /* "% OF STORY COMPLETED" before the number is in */
     g_repeat_at = 0;      /* new words on screen: the "can't move" sound was a box closing, not a wall */
     if (key && !strcmp(key, "~SKTCH_PRSPREV")) raw = "(Press X to preview)";
     char t[1024];

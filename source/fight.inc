@@ -504,7 +504,12 @@ static void fight_poll(void)
        yours just before only breaks a tie). */
     {
         static uint32_t last_mstate; static DWORD in7_at; static int decided;
+        static unsigned run_before;      /* whose Blazin' was already running before the cut-in */
         DWORD tnow = GetTickCount();
+        if (mstate != 7) {
+            run_before = 0;
+            for (int s2 = 0; s2 < 4; s2++) if (actor_active(s2) && (mem8(actor(s2) + F_BLAZIN) & 2)) run_before |= 1u << s2;
+        }
         if (phase == 1 && mstate == 7 && last_mstate != 7 && last_mstate) { in7_at = tnow; decided = 0; }
         if (phase == 1 && mstate == 7 && in7_at && !decided && tnow - in7_at >= 500) {
             decided = 1;
@@ -521,8 +526,17 @@ static void fight_poll(void)
             int rs = tnow - g_you_rs_at < 2500;
             int yours = (yd >= 0 && od >= 0 && fabsf(yd - od) > 2.0f) ? nearest == you : rs;
             /* the game's own flags settle it: the fighter whose Blazin' is running */
-            int by_flag = -1;
-            for (int s2 = 0; s2 < 4; s2++) if (actor_active(s2) && (mem8(actor(s2) + F_BLAZIN) & 2)) { by_flag = s2; if (s2 == you) break; }
+            /* one whose Blazin' has only just started running is the one in the cut-in, even when the other's
+               is still running from before */
+            int by_flag = -1, fresh = -1;
+            for (int s2 = 0; s2 < 4; s2++) if (actor_active(s2) && (mem8(actor(s2) + F_BLAZIN) & 2)) {
+                if (!(run_before & (1u << s2)) && fresh < 0) fresh = s2;
+                if (by_flag < 0 || s2 == you) by_flag = s2;
+            }
+            if (fresh >= 0) by_flag = fresh;
+            else if (run_before & (1u << you)) {   /* yours was already running: the cut-in is his */
+                for (int s2 = 0; s2 < 4; s2++) if (s2 != you && actor_active(s2) && !(mem8(actor(s2) + F_BLAZIN) & 2) && (mem8(actor(s2) + F_BLAZIN) & 1)) by_flag = s2;
+            }
             if (by_flag >= 0) yours = by_flag == you;
             logf_("fight: Blazin' cut-in: camera %.1f from you, %.1f from the opponent; right stick %s; running flag on slot %d -> %s",
                   yd, od, rs ? "just pushed" : "not pushed", by_flag, yours ? "yours" : "his");
@@ -1250,7 +1264,7 @@ static void pad_filter(void *state)
             int ok = isalnum((unsigned char)name[0]) && cash >= 0 && cash < 100000000 && dev >= 0 && dev < 10000000;
             /* fighting styles (cheats.c: slot +0x140 main, +0x141/+0x142 others, 0xFF none; this profile
                pointer is that slot + 0xC, cash being slot +0x20 there and +0x14 here) */
-            static const char *styles[] = {"Kickboxing", "Street fighting", "Martial arts", "Wrestling", "Submissions"};
+            static const char *styles[] = {"Street fighting", "Kickboxing", "Submissions", "Wrestling", "Martial arts"};   /* byte 0: a new fighter who chose Streetfighter */
             char st[120] = ""; int sn = 0;
             uint8_t sb[4]; memcpy(sb, guest(prof + 0x134), 4);
             for (int k = 0; k < 3; k++) if (sb[k] < 5) sn += snprintf(st + sn, sizeof st - sn, "%s%s", sn ? (k == 2 || sb[2] >= 5 ? " and " : ", ") : "", styles[sb[k]]);
