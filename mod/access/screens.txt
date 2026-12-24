@@ -18,3 +18,7 @@ story/trophies.swf	Trophies.
 extras/extras.swf	Extras.
 story/gym.swf	The gym, Stapleton Athletics.
 story/storyChs.swf	Choose.
+story/clothing.swf	Snowman's clothing shop.
+story/barber.swf	Stingray's barber shop.
+story/tattoo.swf	Manny's tattoo parlour.
+story/jeweller.swf	Jacob the Jeweler.

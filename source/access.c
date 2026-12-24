@@ -28,7 +28,7 @@
 #include <ctype.h>
 #include "MinHook.h"
 
-#define MOD_VERSION "1.2"     /* also in mod\\access\\version.txt; the release and update.txt are made from it */
+#define MOD_VERSION "1.3"     /* also in mod\\access\\version.txt; the release and update.txt are made from it */
 
 /* ---- paths and the log ------------------------------------------------------------------------- */
 
@@ -155,6 +155,11 @@ static void say(const char *text, int interrupt)
     /* "DP.. 1 of 82": two full stops where one text ended with one and the next began (not "...") */
     for (char *c = s->text; c[0]; c++)
         if (c[0] == '.' && c[1] == '.' && c[2] != '.' && (c == s->text || c[-1] != '.')) memmove(c + 1, c + 2, strlen(c + 2) + 1);
+    /* The game's font draws & as ^, and an email's sender starts with @ (its envelope picture): "@Jacob ^ Co." */
+    for (char *c = s->text; *c; c++) {
+        if (*c == '^') *c = '&';
+        else if (*c == '@' && (c == s->text || c[-1] == ' ') && isalpha((unsigned char)c[1])) { memmove(c, c + 1, strlen(c + 1) + 1); c--; }
+    }
     s->interrupt = interrupt;
     EnterCriticalSection(&g_say_lock);
     if (g_say_tail) g_say_tail->next = s; else g_say_head = s;
@@ -281,7 +286,8 @@ static void load_map(void)
     if (!f) { logf_("map: %s not found", path); return; }
     static const char *want[] = {"g_xbox_mem_offset", "_tls_index", "_tls_start", "g_eax", "g_ecx", "g_esp",
                                  "sub_00045180", "sub_000DA8A0", "sub_0013B9A0", "sub_00087700", "sub_001DC908",
-                                 "scene_launcher_request", "scene_launcher_playing", "scene_launcher_find", "dev_module_request", "dev_module_active", "dev_module_leave", NULL};
+                                 "scene_launcher_request", "scene_launcher_playing", "scene_launcher_find", "dev_module_request", "dev_module_active", "dev_module_leave",
+                                 "funccall_hook.printed", NULL};
     char line[1024];
     g_syms = (Sym *)calloc(64, sizeof(Sym));
     while (fgets(line, sizeof line, f)) {
@@ -536,6 +542,13 @@ static int32_t g_clip_frame[8192];
 static int g_nclip;
 static DWORD g_menu_check_at, g_screen_at;
 static char g_screen[128];
+/* The game names one screen with different letter cases ("story/msgCentr.swf", "story/msgcentr.swf"). */
+static const char *stristr(const char *hay, const char *needle)
+{
+    size_t n = strlen(needle);
+    for (; *hay; hay++) if (!_strnicmp(hay, needle, n)) return hay;
+    return n ? NULL : hay;
+}
 static DWORD g_table_said_at;           /* an item was described from items.txt */
 static DWORD g_current_at;
 static char g_current_item[256];        /* the item said last, for "can't go further" */
@@ -655,10 +668,22 @@ static char g_part_words[32][300];       /* by part; 30 is hair colour */
 static char g_value_words[300];          /* said shortly, unless a row move says it with its row */
 static DWORD g_value_at;
 
+/* The crib's four shops (clothes, barber, tattoos, jewellery): grids of pictures read by check_shop_grid. */
+static int is_shop_screen(void)
+{
+    return stristr(g_screen, "clothing") || stristr(g_screen, "barber") || stristr(g_screen, "tattoo") || stristr(g_screen, "jewel");
+}
+
 static void creator_value(int part, const char *key)
 {
     char words[300];
-    if (!table_lookup("creator.txt", key, words, sizeof words)) snprintf(words, sizeof words, "option %s", strrchr(key, ' ') + 1);
+    if (!table_lookup("creator.txt", key, words, sizeof words)) {
+        /* The clothes shop picks parts too, and shows their names itself: nothing to say for it. */
+        if (is_shop_screen()) {
+            logf_("creator: %s (in a shop, not said)", key); return;
+        }
+        snprintf(words, sizeof words, "option %s", strrchr(key, ' ') + 1);
+    }
     if (part >= 0 && part < 32) snprintf(g_part_words[part], sizeof g_part_words[0], "%s", words);
     snprintf(g_value_words, sizeof g_value_words, "%s", words);
     g_value_at = GetTickCount();
@@ -867,9 +892,10 @@ static int record(uint32_t va, char *out, int cap)
     uint16_t n = *(uint16_t *)guest(va + 2);
     if (!n || n >= cap || n > 400 || !heap_ok(va + 8, n)) return 0;
     const char *c = (const char *)guest(va + 8);
-    for (int i = 0; i < n; i++) if ((unsigned char)c[i] < 32) return 0;
+    for (int i = 0; i < n; i++) if ((unsigned char)c[i] < 32 && c[i] != '\r' && c[i] != '\n' && c[i] != '\t') return 0;
     memcpy(out, c, n);
     out[n] = 0;
+    for (int i = 0; i < n; i++) if (out[i] == '\r' || out[i] == '\n' || out[i] == '\t') out[i] = ' ';   /* a name on two lines */
     return 1;
 }
 
@@ -1239,7 +1265,7 @@ static int g_outfit[2];
 static uint32_t g_grid_serial;
 static int check_fighter_grid(int initial)
 {
-    if (!strstr(g_screen, "chooseF")) return 0;
+    if (!stristr(g_screen, "chooseF")) return 0;
     if (initial && g_grid_serial != g_screen_serial) { g_grid_frame[0] = g_grid_frame[1] = -1; g_grid_serial = g_screen_serial; }
     /* the panels' styles, left to right */
     Placed *styles[2] = {NULL, NULL};
@@ -1375,7 +1401,7 @@ static DWORD g_opp_moved_at;
 static uint32_t g_opp_serial;
 static int check_opponent(int initial)
 {
-    if (!strstr(g_screen, "chsVenue")) return 0;
+    if (!stristr(g_screen, "chsVenue")) return 0;
     int choosing = 0;
     for (int i = 0; i < g_nplaced && !choosing; i++) {
         char title[64];
@@ -1581,7 +1607,7 @@ static int check_yesno_menu(int initial)
         g_yn_va = m->va; g_yn_said = cur->va;
         char t[32] = "", line[128];
         text_of(cur, t, sizeof t);
-        if (first && strstr(g_screen, "battleID")) snprintf(line, sizeof line, "Enter user I D? %s", t);
+        if (first && stristr(g_screen, "battleID")) snprintf(line, sizeof line, "Enter user I D? %s", t);
         else snprintf(line, sizeof line, "%s", t);
         for (int f2 = 0; f2 < g_nfrag; f2++) if (!strcmp(g_frag[f2], "YES") || !strcmp(g_frag[f2], "NO")) {
             memmove(g_frag[f2], g_frag[f2 + 1], (size_t)(g_nfrag - f2 - 1) * sizeof g_frag[0]);
@@ -1692,7 +1718,7 @@ static int check_gym_confirm(int initial)
 
 static int check_gym_train(int initial)
 {
-    if (!strstr(g_screen, "gym")) return 0;
+    if (!stristr(g_screen, "gym")) return 0;
     Placed *t0 = placed_named("title0"), *hl = placed_named("hilite"), *cost = placed_named("costText");
     if (!t0 || !hl || !cost) { g_train_row = -1; return 0; }
     int row = 0; float best = -1e9f;
@@ -1735,7 +1761,7 @@ static int check_gym_train(int initial)
 static char g_styles_said[600];
 static int check_gym_styles(int initial)
 {
-    if (!strstr(g_screen, "gym")) return 0;
+    if (!stristr(g_screen, "gym")) return 0;
     Placed *name = placed_named("styleText"), *hl = placed_named("hilite");
     if (!name || !hl) { g_styles_said[0] = 0; return 0; }
     int idx = 0; float bd = 1e9f;
@@ -1771,7 +1797,7 @@ static int check_gym_styles(int initial)
 static char g_moves_said[300];
 static int check_gym_moves(int initial)
 {
-    if (!strstr(g_screen, "gym")) return 0;
+    if (!stristr(g_screen, "gym")) return 0;
     Placed *list = placed_named("listContents"), *owner = placed_named("moveOwner");
     if (!list || !owner) { g_moves_said[0] = 0; return 0; }
     Placed *hl = NULL;
@@ -1825,7 +1851,7 @@ static volatile DWORD g_lr_pressed_at;   /* the last left or right press (set in
 static int check_gym_assign(int initial)
 {
     static DWORD lr_seen;
-    if (!strstr(g_screen, "gym")) return 0;
+    if (!stristr(g_screen, "gym")) return 0;
     Placed *m0 = placed_named("move0"), *hl = placed_named("hilite"), *dir = placed_named("directionName");
     if (!m0 || !hl || !dir) { g_assign_said[0] = 0; g_assign_row = -1; return 0; }
     int row = 0; float bd = 1e9f;
@@ -1867,7 +1893,7 @@ static int check_gym_assign(int initial)
 
 static int check_venue(int initial)
 {
-    if (!strstr(g_screen, "chsVenue")) return 0;
+    if (!stristr(g_screen, "chsVenue")) return 0;
     if (initial && g_venue_serial != g_screen_serial) { g_venue_said[0] = 0; g_venue_serial = g_screen_serial; }
     for (int i = 0; i < g_nplaced; i++) {
         if (strcmp(g_placed[i].name, "description")) continue;
@@ -1889,7 +1915,7 @@ static int check_venue(int initial)
         Placed *pt = placed_named("phTitle2");
         if (first && pt) text_of(pt, title, sizeof title);
         snprintf(line, sizeof line, "%s%s%s%s%s", !_stricmp(title, "MAP") ? "Map. " : "", name, name[0] ? ". " : "", t,
-                 strstr(g_screen, "chsVenue") && !_stricmp(title, "MAP") ? "" : "");
+                 stristr(g_screen, "chsVenue") && !_stricmp(title, "MAP") ? "" : "");
         logf_("venue: %s", line);
         snprintf(g_venue_line, sizeof g_venue_line, "%s", line);
         say(line, !initial);
@@ -1929,7 +1955,7 @@ static int g_crib_item = -1;
 static uint32_t g_crib_serial;
 static int check_crib(int initial)
 {
-    if (!strstr(g_screen, "story/crib")) return 0;
+    if (!stristr(g_screen, "story/crib")) return 0;
     if (initial && g_crib_serial != g_screen_serial) { g_crib_item = -1; g_crib_serial = g_screen_serial; }
     int lit = -1, count = 0;
     for (int i = 0; i < g_nplaced; i++) {
@@ -1959,7 +1985,7 @@ static uint32_t g_msg_serial;
 static volatile DWORD g_voicemail_at;     /* Crib.PlayVoiceMail: the game is playing a voicemail */
 static int check_messages(int initial)
 {
-    if (!strstr(g_screen, "msgCentr")) return 0;
+    if (!stristr(g_screen, "msgCentr")) return 0;
     if (initial && g_msg_serial != g_screen_serial) { g_msg_said[0] = 0; g_msg_serial = g_screen_serial; }
     char line[2600] = "";
     Placed *from = placed_named("senderText"), *pop = placed_named("popUpContent");
@@ -2036,7 +2062,7 @@ static int g_extras_said = -1;
 static uint32_t g_extras_serial;
 static int check_extras(int initial)
 {
-    if (!strstr(g_screen, "extras/extras")) return 0;
+    if (!stristr(g_screen, "extras/extras")) return 0;
     if (initial && g_extras_serial != g_screen_serial) { g_extras_said = -1; g_extras_serial = g_screen_serial; }
     Placed *spot = placed_named("spotlight");
     if (!spot) return 0;
@@ -2165,7 +2191,7 @@ static int check_spotlight(int initial)
 {
     static char said[64]; static uint32_t said_serial;
     Placed *sp = placed_named("spotlight");
-    if (!sp || !strstr(g_screen, "storyChs")) { said[0] = 0; return 0; }
+    if (!sp || !stristr(g_screen, "storyChs")) { said[0] = 0; return 0; }
     int idx = -1, count = 0; float bd = 1e9f; char nm[32] = "";
     for (int i = 0; i < g_nplaced; i++) {
         Placed *o = &g_placed[i];
@@ -2239,6 +2265,108 @@ static int check_info_grid(int initial)
     return 1;
 }
 
+/* The shops' grids of pictures (clothing, barber, tattoos, jewellery): the highlight sits on one of itemN,
+ * four to a row; infoBox shows its name (nameClip.itemName) and price (infoClip.itemName). What each looks
+ * like comes from items.txt under [shop], by name. */
+static char g_shop_item[128];
+static DWORD g_options_at;      /* when the game last asked for a shop item's options (A on it) */
+/* The tattoo parlour: which part of the body and which style were chosen, so a level's picture can be
+ * described ("CHEST:POLYNESIAN:LEVEL 1" in items.txt). */
+static char g_tat_part[32], g_tat_style[48];
+static void note_tattoo_part(const char *words)
+{
+    static const char *parts[] = {"FACE + NECK", "CHEST", "RIGHT BICEP", "LEFT BICEP", "RIGHT FOREARM", "LEFT FOREARM",
+                                  "RIGHT LEG", "LEFT LEG", "BACK", NULL};
+    for (int i = 0; parts[i]; i++) if (!strcmp(words, parts[i])) { snprintf(g_tat_part, sizeof g_tat_part, "%s", parts[i]); return; }
+}
+static DWORD g_repeat_at;        /* when to say again where the highlight is (the game's "can't move" sound) */
+static int check_shop_grid(int initial)
+{
+    static char said[200]; static uint32_t said_serial;
+    Placed *hl = placed_named("hilite"), *box = placed_named("infoBox"), *sect = placed_named("shopSection");
+    if (!hl || !box || !sect) { said[0] = 0; g_shop_item[0] = 0; return 0; }
+    Placed *nc = placed_named("nameClip"), *ic = placed_named("infoClip");
+    int idx = -1, count = 0; float bd = 1e9f;
+    for (int i = 0; i < g_nplaced; i++) {
+        Placed *o = &g_placed[i];
+        if (o->parent != hl->parent || strncmp(o->name, "item", 4) || !isdigit((unsigned char)o->name[4])) continue;
+        int n = atoi(o->name + 4);
+        if (n + 1 > count) count = n + 1;
+        float d = fabsf(o->x - hl->x) + fabsf(o->y - hl->y);
+        if (d < bd) { bd = d; idx = n; }
+    }
+    if (idx < 0 || bd > 4) { static DWORD lg; if (GetTickCount() - lg > 300) { lg = GetTickCount(); logf_("shop grid: hilite %.1f,%.1f nearest item%d off %.1f", hl->x, hl->y, idx, bd); } return 0; }
+    char name[128] = "", price[64] = "", section[64] = "", line[600], look[400] = "";
+    for (int i = 0; i < g_nplaced; i++) {
+        Placed *o = &g_placed[i];
+        if (strcmp(o->name, "itemName")) continue;
+        if (nc && o->parent == nc->va) text_of(o, name, sizeof name);
+        else if (ic && o->parent == ic->va) text_of(o, price, sizeof price);
+    }
+    if (!name[0]) { Placed *h = placed_named("infoBoxHeader"); if (h && h->parent == box->va) text_of(h, name, sizeof name); }   /* barber, tattoos */
+    if (!price[0]) { Placed *c = placed_named("infoBoxContent"); if (c && c->parent == box->va) text_of(c, price, sizeof price); }
+    text_of(sect, section, sizeof section);
+    char stats[64] = "";   /* "21 / 40 UNLOCKED": said with the section */
+    { Placed *u = placed_named("unlockedStats"); if (u && text_of(u, stats, sizeof stats)) {
+        char *s = strstr(stats, " / "); if (s) { memmove(s + 4, s + 3, strlen(s + 3) + 1); memcpy(s, " of ", 4); }
+        for (char *c = stats; *c; c++) *c = (char)tolower((unsigned char)*c); } }
+    int owned = 0;   /* a gold star on the picture: one you already have */
+    {
+        char sn[16]; snprintf(sn, sizeof sn, "star%d", idx);
+        for (int i = 0; i < g_nplaced; i++) {
+            Placed *o = &g_placed[i];
+            if (o->parent != hl->parent || strcmp(o->name, sn) || !heap_ok(o->shows, 0x20)) continue;
+            uint32_t *c = (uint32_t *)guest(o->shows);
+            if (c[0] == 0x002BFF0Cu && (c[7] & 0x08000000u)) owned = 1;
+        }
+    }
+    if (!name[0]) { logf_("shop grid: item%d has no name", idx); return 0; }
+    const char *pv = price; while (*pv == '$' && pv[1] == '$') pv++;     /* "$$135" */
+    char key[200]; snprintf(key, sizeof key, "%d|%s|%s", idx, name, pv);
+    static char said_section[64];
+    int fresh = said_serial != g_screen_serial || strcmp(section, said_section);
+    if (!fresh && !strcmp(key, said)) return 3;
+    static int last_count; static DWORD count_at;   /* the grid is being rebuilt: wait till it settles */
+    static int new_grid;   /* a different grid opened: only then can it be an item's colours */
+    if (count != last_count) { last_count = count; count_at = GetTickCount(); new_grid = 1; return 4; }   /* 4: wait */
+    if (GetTickCount() - count_at < 150) return 4;
+    static char pend[200]; static DWORD pend_at;      /* the name can change a moment before the highlight moves */
+    if (strcmp(key, pend)) { snprintf(pend, sizeof pend, "%s", key); pend_at = GetTickCount(); return 4; }
+    if (GetTickCount() - pend_at < 90) return 4;
+    /* A on an item lays out its colours (or metals): the game asks for the item's options just before. */
+    static DWORD seen_options;
+    int to_colours = new_grid && g_options_at != seen_options && GetTickCount() - g_options_at < 3000;
+    seen_options = g_options_at;
+    new_grid = 0;
+    snprintf(said_section, sizeof said_section, "%s", section);
+    g_repeat_at = 0;
+    snprintf(said, sizeof said, "%s", key); said_serial = g_screen_serial;
+    snprintf(g_shop_item, sizeof g_shop_item, "%s", name);
+    if (!strcmp(section, "STYLES")) snprintf(g_tat_style, sizeof g_tat_style, "%s", name);
+    {   /* "HAIRCUT:Light Stubble" first, for a name two lists share */
+        char sk[200]; snprintf(sk, sizeof sk, "%s:%s", section, name);
+        if (!strcmp(section, "LEVELS")) snprintf(sk, sizeof sk, "%s:%s:%s", g_tat_part, g_tat_style, name);
+        if (!item_lookup("shop", sk, look, sizeof look)) item_lookup("shop", name, look, sizeof look);
+    }
+    for (char *c = section + 1; *c; c++) if (c[-1] != ' ') *c = (char)tolower((unsigned char)*c);
+    char head[160] = "";
+    if (fresh && section[0]) snprintf(head, sizeof head, "%s%s%s. ", section, stats[0] ? ", " : "", stats);
+    else if (to_colours) snprintf(head, sizeof head, "Colours. ");
+    if (pv[0] == '$')
+        snprintf(line, sizeof line, "%s%s%s, %s, %d of %d.%s%s", head, name, owned ? ", owned" : "", pv, idx + 1, count, look[0] ? " " : "", look);
+    else   /* a colour of the item: "Owned. Wear it?" or the like in place of a price */
+        snprintf(line, sizeof line, "%s%s, %d of %d.%s%s%s%s", head, name, idx + 1, count, pv[0] ? " " : "", pv,
+                 look[0] ? " " : "", look);
+    g_nfrag = 0;
+    logf_("shop: %s", line);
+    say(line, 1);
+    {   /* said again on a wall bump: the item alone, not the section */
+        const char *it = line + strlen(head);
+        snprintf(g_current_item, sizeof g_current_item, "%s", it); g_current_at = GetTickCount();
+    }
+    return 1;
+}
+
 /* Looks at the lists on screen. Says the item a highlight moved to (or, for a list that just
  * appeared, the one it starts on). Returns 1 when it said something. */
 static int check_choices(int initial)
@@ -2253,6 +2381,7 @@ static int check_choices(int initial)
         if (!said) { r = check_gym_styles(initial); if (r == 3) return 1; said = r; }
         if (!said) { r = check_gym_moves(initial); if (r == 3) return 1; said = r; }
         if (!said) { r = check_gym_assign(initial); if (r == 3) return 1; said = r; }
+        if (!said) { r = check_shop_grid(initial); if (r == 3) return 1; if (r == 4) return 0; said = r; }
         if (!said) { r = check_info_grid(initial); if (r == 3) return 1; said = r; }
         if (!said) { r = check_spotlight(initial); if (r == 3) return 1; said = r; }
     }
@@ -2339,6 +2468,7 @@ static int check_choices(int initial)
             say(line, !intro);
             g_marks[m].said_on = g_screen_serial;
             snprintf(g_current_item, sizeof g_current_item, "%s", words); g_current_at = GetTickCount();
+            if (stristr(g_screen, "tattoo")) note_tattoo_part(words);
             said = 1;
         }
     }
@@ -2385,7 +2515,6 @@ static int g_any_screen;
 static int g_tutorial_carry;            /* a live update came in the middle of the tutorial */
 static char g_seen[256][256];           /* what this screen has said */
 static int g_nseen;
-static DWORD g_repeat_at;
 static DWORD g_last_nav_at;
 static int g_skip_strings;              /* the next string is a shop list entry */
 
@@ -2409,8 +2538,8 @@ static int screen_quiet(const char *t, const char *key)
     /* the summary's headings: the summary reader says each with its number once they are added up */
     if (key && (!strcmp(key, "~MTCH_SCRE") || !strcmp(key, "~MTCH_TOTAL") || !strcmp(key, "~MTCH_CASH") ||
                 !strcmp(key, "~MTCH_PURSE") || !strcmp(key, "~MTCH_TOTEARN") || !strcmp(key, "~GYM_TOTALCST"))) return 1;   /* the gym reader says the cost */
-    if (strstr(g_screen, "msgCentr")) return strcmp(t, "MESSAGE CENTER") != 0;
-    if (strstr(g_screen, "story/crib")) {
+    if (stristr(g_screen, "msgCentr")) return strcmp(t, "MESSAGE CENTER") != 0;
+    if (stristr(g_screen, "story/crib")) {
         static const char *labels[] = {"MAP", "MESSAGES", "WARDROBE", "OPTIONS", "TROPHIES", "EXIT", NULL};
         if (!key[0] && GetTickCount() - g_loc_at < 80) return 0;     /* a popup's question (Loc.GetString): shown */
         if (!key[0] && GetTickCount() - g_pager_at < 80) return 1;   /* message texts the Crib fetches but does not show */
@@ -2422,6 +2551,11 @@ static void tutorial_begin(void);
 static void add_text(const char *raw, const char *key)
 {
     if (!strncmp(raw, "%S%%", 4) || !strncmp(raw, "%s%%", 4)) return;   /* "% OF STORY COMPLETED" before the number is in */
+    if (!strncmp(raw, "%s / %s", 7) || !strncmp(raw, "%d / %d", 7)) return;                           /* the shop's "%s / %s UNLOCKED" before its numbers */
+    /* The gym's move panel labels, fetched with the list: the move reader says the move and its price. */
+    if (stristr(g_screen, "gym") && (!strncmp(raw, "%s : %d", 7) ||
+        (key && (!strcmp(key, "~GYM_MVESTTS") || !strcmp(key, "~CRIB_SALE") || !strcmp(key, "~GYM_VIEWMOVE") || !strcmp(key, "~RWRD_LOCK")))))
+        return;
     g_repeat_at = 0;      /* new words on screen: the "can't move" sound was a box closing, not a wall */
     if (key && !strcmp(key, "~SKTCH_PRSPREV")) raw = "(Press X to preview)";
     char t[1024];
@@ -2704,7 +2838,7 @@ static void handle(Event *e)
             }
             /* Choose Fighter: a side has picked ("READY!" is drawn as a picture). */
             int who, b2, pick, b4;
-            if (strstr(g_screen, "chooseF") && sscanf(e->text, "Controller.ControllerSetup(%d,%d,%d,%d)", &who, &b2, &pick, &b4) == 4 && who >= 0 && pick > 0) {
+            if (stristr(g_screen, "chooseF") && sscanf(e->text, "Controller.ControllerSetup(%d,%d,%d,%d)", &who, &b2, &pick, &b4) == 4 && who >= 0 && pick > 0) {
                 char key[32], name[300], line[400];
                 snprintf(key, sizeof key, "fighter%d", pick);
                 if (!item_lookup(g_screen, key, name, sizeof name)) {
@@ -2725,7 +2859,8 @@ static void handle(Event *e)
             /* Choose Venue fetches every venue's description before it shows the map: not said as a batch. */
             if (!strcmp(e->text, "Crib.EnterMap()")) { logf_("venue: %d fetched descriptions dropped", g_nfrag); g_nfrag = 0; }
             /* The shop list the sketch artist loads (every hairstyle's name): fetched, not shown. */
-            if (!strncmp(e->text, "Shops.GetNextItem", 17)) g_skip_strings = 1;
+            if (!strncmp(e->text, "Shops.ResetItemOptions(", 23)) g_options_at = GetTickCount();
+            if (!strncmp(e->text, "Shops.GetNextItem", 17) || !strncmp(e->text, "Shops.GetNextOption", 19)) g_skip_strings = 1;
             else if (strncmp(e->text, "Shops.", 6)) g_skip_strings = 0;
         }
         int ui_sound = !strncmp(e->text, "Audio.Play(", 11) && atoi(e->text + 11) < 100 && atoi(e->text + 11) != 7;
@@ -3193,7 +3328,7 @@ static void watch_words(const char *args)
     }
 }
 
-static Press g_presses[256];
+static Press g_presses[1024];
 static int g_npress, g_ipress;
 static DWORD g_press_until;
 static int g_press_phase;            /* 0 idle, 1 held, 2 released gap */
@@ -3237,6 +3372,17 @@ static void poll_inject(void)
             else if (!strncmp(p->cmd, "delcaptures", 11)) delete_captures();
             else if (!strncmp(p->cmd, "scene ", 6)) scenes_queue(p->cmd + 6);
             else if (!strncmp(p->cmd, "rectest", 7)) rec_request("test", "a test from inject.txt", 2000, 0);
+            else if (!strncmp(p->cmd, "shot", 4)) {   /* one picture, named after the shop item on screen */
+                int len = 0; g_grab_full = 1; unsigned char *jpg = rec_grab(&len); g_grab_full = 0;
+                char dir[MAX_PATH], path[MAX_PATH], nm[128];
+                snprintf(nm, sizeof nm, "%s", p->cmd[4] == ' ' ? p->cmd + 5 : (g_shop_item[0] ? g_shop_item : "shot"));
+                for (char *c = nm; *c; c++) if (strchr("\\/:*?\"<>|", *c)) *c = '_';
+                snprintf(dir, sizeof dir, "%scaptures", g_access); CreateDirectoryA(dir, NULL);
+                snprintf(dir, sizeof dir, "%scaptures\\shots", g_access); CreateDirectoryA(dir, NULL);
+                snprintf(path, sizeof path, "%s\\%s.jpg", dir, nm);
+                if (jpg) { FILE *f = fopen(path, "wb"); if (f) { fwrite(jpg, 1, len, f); fclose(f); } free(jpg); logf_("shot: %s", path); }
+                else logf_("shot: no picture");
+            }
             else if (!strncmp(p->cmd, "watch", 5)) watch_words(p->cmd + 5);
             else if (!strncmp(p->cmd, "hp ", 3)) {   /* test: set a fighter's health to a percentage */
                 int slot = 1, pct = 50;
@@ -3268,7 +3414,7 @@ static void poll_inject(void)
     FILE *f = fopen(path, "r");
     if (!f) return;
     g_npress = g_ipress = 0;
-    while (fgets(line, sizeof line, f) && g_npress < 256) {
+    while (fgets(line, sizeof line, f) && g_npress < (int)(sizeof g_presses / sizeof g_presses[0]) - 1) {
         int ms;
         memset(&g_presses[g_npress], 0, sizeof g_presses[0]);
         if (sscanf(line, "wait %d", &ms) == 1) { g_presses[g_npress++].ms = (DWORD)ms; continue; }
@@ -3278,7 +3424,7 @@ static void poll_inject(void)
             if (hb) { g_presses[g_npress].buttons = hb; g_presses[g_npress++].ms = (DWORD)ms; }
             continue;
         }
-        if (!strncmp(line, "snap", 4) || !strncmp(line, "clear", 5) || !strncmp(line, "find", 4) || !strncmp(line, "peek", 4) || !strncmp(line, "rel", 3) || !strncmp(line, "step", 4) || !strncmp(line, "cyc", 3) || !strncmp(line, "dump", 4) || !strncmp(line, "probe", 5) || !strncmp(line, "objs", 4) || !strncmp(line, "deldumps", 8) || !strncmp(line, "tutorial", 8) || !strncmp(line, "watch", 5) || !strncmp(line, "rs ", 3) || !strncmp(line, "hp ", 3) || !strncmp(line, "rectest", 7) || !strncmp(line, "delcaptures", 11) || !strncmp(line, "scene ", 6)) {
+        if (!strncmp(line, "snap", 4) || !strncmp(line, "clear", 5) || !strncmp(line, "find", 4) || !strncmp(line, "peek", 4) || !strncmp(line, "rel", 3) || !strncmp(line, "step", 4) || !strncmp(line, "cyc", 3) || !strncmp(line, "dump", 4) || !strncmp(line, "probe", 5) || !strncmp(line, "objs", 4) || !strncmp(line, "deldumps", 8) || !strncmp(line, "tutorial", 8) || !strncmp(line, "watch", 5) || !strncmp(line, "rs ", 3) || !strncmp(line, "hp ", 3) || !strncmp(line, "rectest", 7) || !strncmp(line, "shot", 4) || !strncmp(line, "delcaptures", 11) || !strncmp(line, "scene ", 6)) {
             snprintf(g_presses[g_npress].cmd, sizeof g_presses[0].cmd, "%.*s", (int)strcspn(line, "\r\n"), line);
             g_npress++;
             continue;
@@ -3338,6 +3484,21 @@ static DWORD WINAPI worker(LPVOID unused)
             else g_choice_next = GetTickCount() + 50;
         }
         if (g_menu_check_at && GetTickCount() >= g_menu_check_at) { g_menu_check_at = 0; check_menu(); }
+        {   /* The game prints only its first 4000 front-end calls, and every screen the mod reads comes from
+             * them: keep its count low so they never stop (long sessions went quiet after a while). */
+            static DWORD fc_at;
+            if (GetTickCount() - fc_at > 1000) {
+                fc_at = GetTickCount();
+                volatile long *printed = (volatile long *)sym("funccall_hook.printed");
+                if (printed && *printed > 2000) { logf_("front end: call count %ld reset", *printed); *printed = 0; }
+            }
+        }
+        {   /* the shop grid changes without a move sound too (back from an item's colours) */
+            static DWORD shop_poll;
+            if (!g_choice_until && is_shop_screen() && GetTickCount() - shop_poll > 200) {
+                shop_poll = GetTickCount(); scan_placed(); check_shop_grid(0);
+            }
+        }
         if (g_value_at && GetTickCount() - g_value_at >= 150) {
             g_value_at = 0;
             say(g_value_words, 1);
@@ -3346,7 +3507,14 @@ static DWORD WINAPI worker(LPVOID unused)
         }
         if (g_repeat_at && GetTickCount() >= g_repeat_at) {
             g_repeat_at = 0;
-            if (g_current_item[0]) { char line[300]; snprintf(line, sizeof line, "%s", g_current_item); say(line, 1); }
+            int skip = 0;
+            if (is_shop_screen() && placed_named("hilite")) {
+                /* in the shop the same sound is "back" from an item's colours: say the grid if it changed */
+                static int waited;
+                if (!waited) { waited = 1; g_repeat_at = GetTickCount() + 300; skip = 1; }
+                else { waited = 0; scan_placed(); skip = check_shop_grid(0) != 3; }
+            }
+            if (!skip && g_current_item[0]) { char line[300]; snprintf(line, sizeof line, "%s", g_current_item); say(line, 1); }
         }
         speech_settings();
         for (;;) {

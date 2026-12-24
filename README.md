@@ -8,7 +8,7 @@ It reads the game out loud through your screen reader (NVDA, JAWS, Narrator and 
 
 ## What it does
 
-- **Menus and screens:** reads every menu, with descriptions. This covers Story, Battle, the crib, messages, the map with each venue's name and what it is, choosing opponents (with their style and stats), the gym (training, styles, moves, assigning moves), shops, the wardrobe, character creation with a short description of each look, the girlfriend choices, match summaries, rewards, saving and the pause menu.
+- **Menus and screens:** reads every menu, with descriptions. This covers Story, Battle, the crib, messages, the map with each venue's name and what it is, choosing opponents (with their style and stats), the gym (training, styles, moves, assigning moves), all four shops (with a short description of every item: clothes, haircuts and shaves, tattoos for each part of the body, and jewellery), the wardrobe, character creation with a short description of each look, the girlfriend choices, match summaries, rewards, saving and the pause menu.
 - **Cutscenes:** every Story cutscene is audio described, timed around the spoken lines. The intro movies are described too. The game's text is read from its own files, so dialogue and tips use the game's words.
 - **Fights:**
   - A Geiger-counter click that gets quicker as you get closer to your opponent, placed around you in 3D on headphones (Steam Audio).

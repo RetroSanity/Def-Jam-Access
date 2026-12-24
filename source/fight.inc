@@ -52,6 +52,24 @@ static int fight_opponent_id(int slot, char *name, int cap)
     return id;
 }
 static int actor_active(int slot) { return mem32(actor(slot) + F_SLOT) != 0xFFFFFFFFu; }
+/* The other fighters' names, taken at the start of a match: with more than one opponent (a free-for-all)
+ * the callouts name him ("Havoc at half health"), with one he is just "Opponent". */
+static char g_slot_name[4][48];
+static int human_slot(void);
+static int foes_in_fight(void)
+{
+    int n = 0, me = human_slot();
+    for (int s = 0; s < 4; s++) if (s != me && actor_active(s)) n++;
+    return n;
+}
+static const char *foe_label(int s)
+{
+    static char buf[4][48];
+    if (foes_in_fight() <= 1) return "Opponent";
+    if (g_slot_name[s][0]) return g_slot_name[s];
+    snprintf(buf[s], sizeof buf[s], "Opponent %d", s + 1);
+    return buf[s];
+}
 static int actor_cpu(int slot) { return mem8(actor(slot) + F_CONTROL) & 1; }
 static int actor_slot(uint32_t rec)
 {
@@ -541,8 +559,12 @@ static void fight_poll(void)
             logf_("fight: Blazin' cut-in: camera %.1f from you, %.1f from the opponent; right stick %s; running flag on slot %d -> %s",
                   yd, od, rs ? "just pushed" : "not pushed", by_flag, yours ? "yours" : "his");
             if (yours) g_you_blazin_at = tnow; else g_foe_blazin_at = tnow;
+            char named[200];
+            snprintf(named, sizeof named, "%s goes Blazin'! He roars as the crowd goes wild. Don't let him grab you.",
+                     by_flag >= 0 ? foe_label(by_flag) : "Your opponent");
             const char *line = yours
                 ? "You go Blazin'! Close-up on your face as you roar and the crowd goes wild. Grab him and push the right stick for your Blazin' move."
+                : foes_in_fight() > 1 && by_flag >= 0 ? named
                 : "Your opponent goes Blazin'! He roars as the crowd goes wild. Don't let him grab you.";
             logf_("fight: %s", line);
             if (g_set.descriptions) say(line, 1);
@@ -582,9 +604,13 @@ static void fight_poll(void)
         if (fresh) {
             char who[200] = "", one[48];
             int n = 0;
+            int total = 0, k = 0;
+            for (int s = 0; s < 4; s++) if (actor_active(s) && s != me) total++;
             for (int s = 0; s < 4; s++) if (actor_active(s) && s != me) {
                 int id = fight_opponent_id(s, one, sizeof one);
-                n += snprintf(who + n, sizeof who - n, "%s%s", n ? " and " : "", id >= 0 ? one : "your opponent");
+                snprintf(g_slot_name[s], sizeof g_slot_name[s], "%s", id >= 0 ? one : "");
+                k++;
+                n += snprintf(who + n, sizeof who - n, "%s%s", k == 1 ? "" : k == total ? " and " : ", ", id >= 0 ? one : "your opponent");
             }
             char venue[80] = "";
             if (g_venue_line[0]) {
@@ -715,14 +741,21 @@ static void fight_poll(void)
             uint8_t f = mem8(actor(s2) + F_BLAZIN) & 3, was = last_flags[s2];
             int mine = s2 == me;
             if ((f & 1) && !(was & 1) && !(f & 2)) {
-                const char *line = mine ? "Blazin' ready! Flick the right stick to go Blazin'." : "His Blazin' is ready. Watch out.";
+                char named[96];
+                snprintf(named, sizeof named, "%s's Blazin' is ready. Watch out.", foe_label(s2));
+                const char *line = mine ? "Blazin' ready! Flick the right stick to go Blazin'."
+                                 : foes_in_fight() > 1 ? named : "His Blazin' is ready. Watch out.";
                 logf_("fight: slot %d Blazin' ready", s2); say(line, 0);
             }
             if ((f & 2) && !(was & 2)) { if (mine) g_you_blazin_at = tnow; else g_foe_blazin_at = tnow; }
             if (!(f & 2) && (was & 2)) {
                 logf_("fight: slot %d Blazin' over", s2);
                 if (mine) { g_you_blazin_at = 0; say("Your Blazin' has run out.", 0); }
-                else { g_foe_blazin_at = 0; say("His Blazin' is over.", 0); }
+                else {
+                    g_foe_blazin_at = 0;
+                    char named[96]; snprintf(named, sizeof named, "%s's Blazin' is over.", foe_label(s2));
+                    say(foes_in_fight() > 1 ? named : "His Blazin' is over.", 0);
+                }
             }
             last_flags[s2] = f;
         }
@@ -737,7 +770,7 @@ static void fight_poll(void)
                 float h = memf(actor(s2) + F_HEALTH), mh = memf(actor(s2) + F_HEALTH_MAX), m = memf(actor(s2) + F_METER);
                 uint8_t f = mem8(actor(s2) + F_BLAZIN);
                 int pct = mh > 0 ? (int)(h * 100 / mh + 0.5f) : 0; if (pct < 0) pct = 0;
-                const char *who = s2 == me ? "You" : (s2 == foe ? "Him" : "Other");
+                const char *who = s2 == me ? "You" : foes_in_fight() > 1 ? foe_label(s2) : "Him";
                 n += snprintf(line + n, sizeof line - n, "%s: health %d%s, %s. ", who, pct, pct <= 0 ? ", in danger" : " percent",
                               (f & 2) ? "Blazin'" : (f & 1) ? "Blazin' ready" : "");
                 if (!(f & 3)) { n -= 2; n += snprintf(line + n, sizeof line - n, "meter %d percent. ", (int)(m + 0.5f)); }
@@ -773,7 +806,7 @@ static void fight_poll(void)
         float pct = h * 100.0f / mh;
         char who[32], line[96];
         if (s == me) snprintf(who, sizeof who, "Your health is");
-        else if (opponents > 1) snprintf(who, sizeof who, "Opponent %d", s + 1); else snprintf(who, sizeof who, "Opponent");
+        else snprintf(who, sizeof who, "%s", foe_label(s));
         if (pct > 75) g_health_band[s] = 0;     /* health comes back by itself: only well above half starts again */
         if (g_health_band[s] < 1 && pct <= 50 && pct > 10) {
             g_health_band[s] = 1;

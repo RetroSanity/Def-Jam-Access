@@ -104,6 +104,7 @@ static int rec_window_into(HDC dst, int x, int y, int w, int h)
 }
 
 /* the game window's picture as a JPEG in memory (NULL when there is none to take) */
+static int g_grab_full;   /* 1: the window's own size, for close-up pictures */
 static unsigned char *rec_grab(int *len)
 {
     static int warned;
@@ -114,7 +115,7 @@ static unsigned char *rec_grab(int *len)
     ClientToScreen(g_rec_hwnd, &o);
     int w = r.right, h = r.bottom;
     if (w < 64 || h < 64) return NULL;
-    int ow = REC_W, oh = REC_W * h / w;
+    int ow = g_grab_full ? w : REC_W, oh = ow * h / w;
     HDC scr = GetDC(NULL), mem = CreateCompatibleDC(scr);
     BITMAPINFO bi = {0};
     bi.bmiHeader.biSize = sizeof bi.bmiHeader; bi.bmiHeader.biWidth = ow; bi.bmiHeader.biHeight = -oh;
