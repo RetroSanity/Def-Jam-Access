@@ -1,8 +1,8 @@
 # Front-end screens: the file the game names in Control.GetScreenInfo, then what is said.
 intMain/legal1.swf	Legal notice.
 intMain/bootLoad.swf	Loading.
-intMain/preStart.swf	Title screen. Press Start.
-intMain/mainMenu.swf	Main menu.
+intMain/preStart.swf	Title screen. Press Start. Back opens the Def Jam Access menu.
+intMain/mainMenu.swf	Main menu. Back opens the Def Jam Access menu.
 options/userID.swf	User ID.
 story/charDec.swf	Fighter decision.
 story/sketch.swf	Sketch artist.

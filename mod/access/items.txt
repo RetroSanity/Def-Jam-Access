@@ -46,6 +46,8 @@ Switch up your look with help from Stingray the Barber=Stingray's barber shop
 Make a serious commitment to your image with Manny's artwork=Manny's tattoo parlour
 Browse inspired creations from the King of Bling, Jacob The Jeweler=Jacob the Jeweler
 [story/storyChs.swf]
+partner0=Ice-T. Black bandana, white wraparound shades, a black short-sleeved shirt with a silver chain, fingerless gloves. Upper body power full, lower body power and speed high, toughness middling, health low, charisma full. Styles: submissions and martial arts.
+partner1=Omar Epps as O.E. Shaved head and goatee, shirtless and lean, taped wrists, dark jeans with a silver buckle. Upper body power full, speed and toughness high, lower body power and health middling, charisma high. Style: streetfighting.
 girl0=Cindy J. Pale skin, long black hair tied back, a black choker, a black sleeveless shirt unbuttoned low and a studded belt. Hand on her hip, staring you down.
 girl1=Kimora. Long straight black hair, a deep red silk wrap jacket open at the front with a wide black sash, a diamond necklace. Cool and confident.
 girl2=Lil' Kim. Long wavy copper red hair, a white crop top, a chain necklace, black lace gloves and a low cream skirt with a chain belt. A sly smile.

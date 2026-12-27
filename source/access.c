@@ -28,7 +28,7 @@
 #include <ctype.h>
 #include "MinHook.h"
 
-#define MOD_VERSION "1.3"     /* also in mod\\access\\version.txt; the release and update.txt are made from it */
+#define MOD_VERSION "1.4"     /* also in mod\\access\\version.txt; the release and update.txt are made from it */
 
 /* ---- paths and the log ------------------------------------------------------------------------- */
 
@@ -833,8 +833,10 @@ static const char *venue_from_desc(const char *desc)
     static const char *map[][2] = {
         {"Roadhouse bar", "The Limit"}, {"Basement fight club", "The Foundation"}, {"Jamaican hotspot", "Babylon"},
         {"D-Mob's boxing club", "Club 357"}, {"Crow's cage club", "Club Murder"}, {"Dark subway platform", "125th Street Station"},
-        {"construction yard", "The Pit"}, {"Auto wrecker", "Hunt's Point Scrapyard"}, {"Seventh Heaven", "7th Heaven"},
-        {"warehouse hideaway", "Red Hook Tire Co."}, {"stolen vehicles", "The Chop Shop"}, {"Rooftop party spot", "The Heights"},
+        {"construction yard", "The Pit"}, {"Auto wrecker", "Hunt's Point Scrapyard"}, {"Seventh Heaven", "7th Heaven"}, {"gentlemen", "7th Heaven"}, {"chain link fences", "The Gauntlet"}, {"The Gauntlet plays host", "The Gauntlet"},
+        {"Triad-owned", "The Dragon House"}, {"Underground parkade", "Gun Hill Garage"}, {"Club 357 plays host", "Club 357"},
+        {"Headquarters for Crow", "Crow's office"},
+        {"warehouse hideaway", "Red Hook Tire Co."}, {"stolen vehicles", "The Chop Shop"}, {"tournament at The Chopshop", "The Chop Shop"}, {"Rooftop party spot", "The Heights"},
         {"Neighborhood fight spot", "Syn Energy Power Plant"}, {"Crow's illegal boxing club", "The Red Room"},
     };
     for (size_t i = 0; i < sizeof map / sizeof map[0]; i++) if (strstr(desc, map[i][0])) return map[i][1];
@@ -1437,7 +1439,7 @@ static int check_opponent(int initial)
         snprintf(line, sizeof line, "Locked, %d of %d", slot + 1, count);
     } else {
         int id = opponent_logo_id();
-        if (id < 0 && GetTickCount() - g_opp_moved_at < 1500) return 2;   /* not loaded yet */
+        if (id < 0 && GetTickCount() - g_opp_moved_at < 3500) return 2;   /* not loaded yet: a fighter seen for the first time (Teck) can take over 1.5 s */
         g_opp_id = id;
         char idstr[16], name[100] = "";
         snprintf(idstr, sizeof idstr, "%d", id);
@@ -1739,8 +1741,15 @@ static int check_gym_train(int initial)
     const char *cv = c; while (*cv == '$') cv++;
     char line[300];
     if (row != g_train_row) {
-        snprintf(line, sizeof line, "%s, %d of 5. Level %s, bonus %s. Cost %s. You have %s dev points. Right to train, A to confirm.",
-                 title, row + 1, after, now, cv, pv);
+        /* the cost is 0 until you press right to add training; at 100% there is nothing more to buy */
+        int nothing = !cv[0] || !strcmp(cv, "0");
+        if (nothing && !strcmp(after, "100%"))
+            snprintf(line, sizeof line, "%s, %d of 5. Level 100%%, bonus %s. At the maximum level. You have %s dev points.", title, row + 1, now, pv);
+        else if (nothing)
+            snprintf(line, sizeof line, "%s, %d of 5. Level %s, bonus %s. You have %s dev points. Right to train, A to confirm.", title, row + 1, after, now, pv);
+        else
+            snprintf(line, sizeof line, "%s, %d of 5. Level %s, bonus %s. Cost %s. You have %s dev points. Right to train, A to confirm.",
+                     title, row + 1, after, now, cv, pv);
         g_train_row = row;
     } else {
         if (cv[0]) snprintf(line, sizeof line, "Level %s, cost %s.", after, cv); else snprintf(line, sizeof line, "Level %s.", after);
@@ -2201,7 +2210,21 @@ static int check_spotlight(int initial)
         float d = fabsf(o->x - sp->x);
         if (d < bd) { bd = d; idx = n; snprintf(nm, sizeof nm, "%s", o->name); }
     }
-    if (idx < 0 || bd > 20) return 0;
+    if (idx < 0) {
+        /* Choose Partner: two cards side by side (player0Stats, player1Stats), names and stats drawn as pictures;
+           the A SELECT sticker (infoSticker) moves under the one picked */
+        Placed *st = placed_named("infoSticker");
+        bd = 1e9f; count = 0;
+        for (int i = 0; st && i < g_nplaced; i++) {
+            Placed *o = &g_placed[i];
+            if (o->parent != st->parent || strncmp(o->name, "player", 6) || !isdigit((unsigned char)o->name[6]) || strcmp(o->name + 7, "Stats")) continue;
+            int n = o->name[6] - '0';
+            if (n + 1 > count) count = n + 1;
+            float d = fabsf(o->x - st->x);
+            if (d < bd) { bd = d; idx = n; snprintf(nm, sizeof nm, "partner%d", n); }
+        }
+        if (idx < 0 || bd > 60) return 0;
+    } else if (bd > 20) return 0;
     int fresh = said_serial != g_screen_serial;
     if (!fresh && !strcmp(said, nm)) return 3;
     snprintf(said, sizeof said, "%s", nm); said_serial = g_screen_serial;
@@ -2279,7 +2302,7 @@ static void note_tattoo_part(const char *words)
                                   "RIGHT LEG", "LEFT LEG", "BACK", NULL};
     for (int i = 0; parts[i]; i++) if (!strcmp(words, parts[i])) { snprintf(g_tat_part, sizeof g_tat_part, "%s", parts[i]); return; }
 }
-static DWORD g_repeat_at;        /* when to say again where the highlight is (the game's "can't move" sound) */
+static DWORD g_repeat_at, g_repeat_item_at;   /* g_repeat_item_at: when the item it would repeat was said */        /* when to say again where the highlight is (the game's "can't move" sound) */
 static int check_shop_grid(int initial)
 {
     static char said[200]; static uint32_t said_serial;
@@ -2519,6 +2542,7 @@ static DWORD g_last_nav_at;
 static int g_skip_strings;              /* the next string is a shop list entry */
 
 static int pause_word(const char *t);
+static int pause_title(const char *t);
 static int tutorial_quiet(const char *t);
 static DWORD g_loc_at;                   /* when the screen last asked for a shown text by id (Loc.GetString) */
 static DWORD g_pager_at;                 /* when the Crib last fetched a message's text (Crib.GetPagerText) */
@@ -2606,6 +2630,9 @@ static void add_text(const char *raw, const char *key)
     while (n && t[n - 1] == ' ') n--;
     t[n] = 0;
     if (!n || g_nfrag >= 64) return;
+    /* a column of labels with their numbers not filled in yet ("STORY TIME:#WIN / LOSS:#CASH:", "COMPLETED: %s"):
+       nothing to say until the values are there */
+    if (t[n - 1] == ':' && (strchr(raw, '#') || strstr(raw, "%s"))) return;
     for (int i = 0; i < g_nfrag; i++) if (!strcmp(g_frag[i], t)) return;
     snprintf(g_frag_key[g_nfrag], sizeof g_frag_key[0], "%s", key ? key : "");
     snprintf(g_frag_raw[g_nfrag], sizeof g_frag_raw[0], "%s", raw);
@@ -2643,6 +2670,56 @@ static int text_place(const char *key, const char *raw, float *ax, float *ay)
         if (!hidden) { *ax = x; *ay = y; return 1; }
     }
     return found ? 0 : -1;
+}
+
+/* A sentence the game splits over two lines ("QUIT? EITHER ALL CURRENT PROGRESS" / "WILL BE LOST OR MATCH WILL
+   BE FORFEIT.") is joined, and short answers drawn above a question (YES, NO) are said after it. */
+static const char *legend(const char *t);
+static int frag_words(const char *t) { int w = 0, in = 0; for (; *t; t++) { if (*t != ' ' && !in) w++; in = *t != ' '; } return w; }
+static void frag_remove(int i)
+{
+    for (int j = i; j + 1 < g_nfrag; j++) {
+        memcpy(g_frag[j], g_frag[j + 1], sizeof g_frag[0]);
+        memcpy(g_frag_key[j], g_frag_key[j + 1], sizeof g_frag_key[0]);
+        memcpy(g_frag_raw[j], g_frag_raw[j + 1], sizeof g_frag_raw[0]);
+    }
+    g_nfrag--;
+}
+static void tidy_frags(void)
+{
+    for (int i = 0; i + 1 < g_nfrag; i++) {
+        size_t l = strlen(g_frag[i]);
+        char last = l ? g_frag[i][l - 1] : '.';
+        size_t l2 = strlen(g_frag[i + 1]);
+        /* only a line that runs on into one ending a sentence: menu items have no full stop */
+        if (strchr(".?!:,", last) || frag_words(g_frag[i]) < 4 || frag_words(g_frag[i + 1]) < 3 || !l2 || g_frag[i + 1][l2 - 1] != '.') continue;
+        if (!isupper((unsigned char)g_frag[i + 1][0]) || legend(g_frag[i + 1])) continue;
+        if (l + strlen(g_frag[i + 1]) + 2 >= sizeof g_frag[0]) continue;
+        strcat(g_frag[i], " "); strcat(g_frag[i], g_frag[i + 1]);
+        frag_remove(i + 1);
+        i--;
+    }
+    int q = -1;
+    for (int i = 0; i < g_nfrag; i++) if (strchr(g_frag[i], '?')) { q = i; break; }
+    if (q > 0) {
+        int moved = 0;
+        for (int i = 0; i < q; i++) {
+            const char *t = g_frag[i];
+            if (_stricmp(t, "YES") && _stricmp(t, "NO")) continue;
+            char tmp[1024]; snprintf(tmp, sizeof tmp, "%s", t);
+            frag_remove(i); i--; q--;
+            if (g_nfrag < 64) {
+                int at = q + 1 + moved++;
+                for (int j = g_nfrag; j > at; j--) {
+                    memcpy(g_frag[j], g_frag[j - 1], sizeof g_frag[0]);
+                    memcpy(g_frag_key[j], g_frag_key[j - 1], sizeof g_frag_key[0]);
+                    memcpy(g_frag_raw[j], g_frag_raw[j - 1], sizeof g_frag_raw[0]);
+                }
+                snprintf(g_frag[at], sizeof g_frag[0], "%s", tmp); g_frag_key[at][0] = 0; g_frag_raw[at][0] = 0;
+                g_nfrag++;
+            }
+        }
+    }
 }
 
 static void order_by_screen(void)
@@ -2695,6 +2772,7 @@ static void order_by_screen(void)
     for (int a = 0; a < n; a++) memcpy(frag[a], g_frag[order[a]], sizeof frag[0]);
     for (int a = 0; a < n; a++) memcpy(g_frag[a], frag[a], sizeof frag[0]);
     g_nfrag = n;
+    tidy_frags();
 }
 
 /* The button legend the screens show ("A SELECT", "B BACK"), said last and as buttons. */
@@ -2823,6 +2901,7 @@ static void handle(Event *e)
         if (e->name[0]) learn_key(e->name, e->text);
         /* Before the first screen the game is reading tables (achievement names), not showing them. */
         if (g_skip_strings) { g_skip_strings = 0; break; }
+        pause_title(e->text);
         if (g_any_screen && !pause_word(e->text) && !tutorial_quiet(e->text) && !screen_quiet(e->text, e->name)) add_text(e->text, e->name);
         break;
     case EV_FUNCCALL: {
@@ -2883,7 +2962,7 @@ static void handle(Event *e)
         }
         /* The game's "can't go that way" sound (also its "back" sound): say where the highlight still
          * is, unless a screen changes straight after. */
-        if (!strncmp(e->text, "Audio.Play(7)", 13) && g_current_item[0]) g_repeat_at = GetTickCount() + 200;
+        if (!strncmp(e->text, "Audio.Play(7)", 13) && g_current_item[0]) { g_repeat_at = GetTickCount() + 200; g_repeat_item_at = g_current_at; }
         const char *p = strstr(e->text, "Control.GetScreenInfo(");
         if (p) {
             char screen[128];
@@ -3285,20 +3364,22 @@ static void list_objects(void)
     }
 }
 
-/* "deldumps": remove the research memory dumps (dump_*.bin) from the access folder. */
+/* "deldumps": remove the research memory dumps (dump_*.bin, actors_*.bin) from the access folder. */
 static void delete_dumps(void)
 {
     char pat[MAX_PATH], path[MAX_PATH];
-    snprintf(pat, sizeof pat, "%sdump_*.bin", g_access);
+    int n = 0;
+    for (int kind = 0; kind < 2; kind++) {
+    snprintf(pat, sizeof pat, "%s%s", g_access, kind ? "actors_*.bin" : "dump_*.bin");
     WIN32_FIND_DATAA fd;
     HANDLE h = FindFirstFileA(pat, &fd);
-    int n = 0;
     if (h != INVALID_HANDLE_VALUE) {
         do {
             snprintf(path, sizeof path, "%s%s", g_access, fd.cFileName);
             if (DeleteFileA(path)) n++; else logf_("deldumps: could not delete %s (%lu)", fd.cFileName, GetLastError());
         } while (FindNextFileA(h, &fd));
         FindClose(h);
+    }
     }
     logf_("deldumps: %d deleted", n);
 }
@@ -3350,6 +3431,30 @@ static WORD button_bits(const char *n)
     return bits;
 }
 
+/* "fg": log which window is in front; "focus": bring the game's window to the front (testing only) */
+static BOOL CALLBACK find_own_window(HWND h, LPARAM lp)
+{
+    DWORD pid = 0; GetWindowThreadProcessId(h, &pid);
+    if (pid == GetCurrentProcessId() && IsWindowVisible(h) && !GetWindow(h, GW_OWNER)) { *(HWND *)lp = h; return FALSE; }
+    return TRUE;
+}
+static void focus_cmd(int bring)
+{
+    HWND own = NULL; EnumWindows(find_own_window, (LPARAM)&own);
+    HWND fg = GetForegroundWindow(); char t1[128] = "", t2[128] = ""; DWORD pid = 0;
+    if (fg) { GetWindowTextA(fg, t1, sizeof t1); GetWindowThreadProcessId(fg, &pid); }
+    if (own) GetWindowTextA(own, t2, sizeof t2);
+    logf_("fg: in front \"%s\" (%s); game window \"%s\"", t1, pid == GetCurrentProcessId() ? "the game" : "another program", t2);
+    if (bring && own && fg != own) {
+        DWORD a = GetWindowThreadProcessId(fg, NULL), b = GetCurrentThreadId();
+        AttachThreadInput(b, a, TRUE);
+        keybd_event(VK_MENU, 0, 0, 0); keybd_event(VK_MENU, 0, KEYEVENTF_KEYUP, 0);
+        ShowWindow(own, SW_RESTORE); SetForegroundWindow(own); BringWindowToTop(own); SetFocus(own);
+        AttachThreadInput(b, a, FALSE);
+        logf_("fg: brought the game to the front: %s", GetForegroundWindow() == own ? "yes" : "no");
+    }
+}
+
 static void poll_inject(void)
 {
     if (g_ipress < g_npress) {
@@ -3363,11 +3468,13 @@ static void poll_inject(void)
             else if (!strncmp(p->cmd, "find", 4)) find(p->cmd + 4);
             else if (!strncmp(p->cmd, "peek", 4)) peek(p->cmd + 4);
             else if (!strncmp(p->cmd, "rel", 3)) findrel(p->cmd + 3);
-            else if (!strncmp(p->cmd, "step", 4)) findstep();
+            else if (!strcmp(p->cmd, "step")) findstep();
             else if (!strncmp(p->cmd, "cyc", 3)) findcycle();
             else if (!strncmp(p->cmd, "dump", 4)) dump(p->cmd + 4);
             else if (!strncmp(p->cmd, "objs", 4)) list_objects();
             else if (!strncmp(p->cmd, "deldumps", 8)) delete_dumps();
+            else if (!strcmp(p->cmd, "fg")) focus_cmd(0);
+            else if (!strcmp(p->cmd, "focus")) focus_cmd(1);
             else if (!strncmp(p->cmd, "tutorial", 8)) tutorial_begin();
             else if (!strncmp(p->cmd, "delcaptures", 11)) delete_captures();
             else if (!strncmp(p->cmd, "scene ", 6)) scenes_queue(p->cmd + 6);
@@ -3384,6 +3491,33 @@ static void poll_inject(void)
                 else logf_("shot: no picture");
             }
             else if (!strncmp(p->cmd, "watch", 5)) watch_words(p->cmd + 5);
+            else if (!strncmp(p->cmd, "counter ", 8)) {   /* test: auto counter delay in ms (-1 off), and the button */
+                int ms = -1, dur = 90; unsigned btn = 0x4000; sscanf(p->cmd + 8, "%d %x %d", &ms, &btn, &dur);
+                g_counter_delay = ms; g_counter_button = (WORD)btn; g_counter_dur = dur; logf_("test: auto counter %d ms, button %04X, %d ms", ms, btn, dur);
+            }
+            else if (!strncmp(p->cmd, "sresp ", 6)) {   /* test: press after an opponent's strike starts: ms button dur */
+                int ms = -1, dur = 300; unsigned btn = 0x0200; sscanf(p->cmd + 6, "%d %x %d", &ms, &btn, &dur);
+                g_sresp_delay = ms; g_sresp_button = (WORD)btn; g_sresp_dur = dur; logf_("test: strike response %d ms, button %04X, %d ms", ms, btn, dur);
+            }
+            else if (!strncmp(p->cmd, "getup ", 6)) { g_getup = atoi(p->cmd + 6); logf_("test: get up %ld", g_getup); }
+            else if (!strncmp(p->cmd, "steplog ", 8)) { g_steplog = atoi(p->cmd + 8); logf_("test: step log %ld", g_steplog);
+            }
+            else if (!strncmp(p->cmd, "posrel ", 7)) {   /* test: put a fighter d units from you, along x */
+                int slot = 1; float d = 10;
+                if (sscanf(p->cmd + 7, "%d %f", &slot, &d) == 2 && slot >= 0 && slot < 4 && actor_active(slot) && human_slot() >= 0) {
+                    int me = human_slot();
+                    float x = memf(actor(me) + F_POS_X) + d, z = memf(actor(me) + F_POS_Z);
+                    memcpy(guest(actor(slot) + F_POS_X), &x, 4); memcpy(guest(actor(slot) + F_POS_Z), &z, 4);
+                    logf_("test: slot %d put %.1f from you", slot, d);
+                }
+            }
+            else if (!strncmp(p->cmd, "pos ", 4)) {   /* test: move a fighter (x z) */
+                int slot = 1; float x = 0, z = 0;
+                if (sscanf(p->cmd + 4, "%d %f %f", &slot, &x, &z) == 3 && slot >= 0 && slot < 4 && actor_active(slot)) {
+                    memcpy(guest(actor(slot) + F_POS_X), &x, 4); memcpy(guest(actor(slot) + F_POS_Z), &z, 4);
+                    logf_("test: slot %d moved to %.1f %.1f", slot, x, z);
+                }
+            }
             else if (!strncmp(p->cmd, "hp ", 3)) {   /* test: set a fighter's health to a percentage */
                 int slot = 1, pct = 50;
                 sscanf(p->cmd + 3, "%d %d", &slot, &pct);
@@ -3399,6 +3533,26 @@ static void poll_inject(void)
                 g_rs_x = !strcmp(dir, "left") ? -32000 : !strcmp(dir, "right") ? 32000 : 0;
                 g_rs_y = !strcmp(dir, "down") ? -32000 : !strcmp(dir, "up") ? 32000 : 0;
                 g_rs_until = GetTickCount() + ms;
+            }
+            else if (!strncmp(p->cmd, "ls ", 3)) {   /* test: push the left stick ("ls up 500", "ls 0.7 -0.7 500") */
+                char d1[16] = ""; float fx = 0, fy = 0; int ms = 300;
+                if (sscanf(p->cmd + 3, "%f %f %d", &fx, &fy, &ms) == 3) { g_ls_x = (SHORT)(fx * 32000); g_ls_y = (SHORT)(fy * 32000); }
+                else {
+                    sscanf(p->cmd + 3, "%15s %d", d1, &ms);
+                    g_ls_x = !strcmp(d1, "left") ? -32000 : !strcmp(d1, "right") ? 32000 : 0;
+                    g_ls_y = !strcmp(d1, "down") ? -32000 : !strcmp(d1, "up") ? 32000 : 0;
+                }
+                g_ls_until = GetTickCount() + ms;
+                g_press_until = g_ls_until;   /* the next step waits for the push */
+            }
+            else if (!strncmp(p->cmd, "actors", 6)) {   /* research: the four fighter records to access\actors_<name>.bin */
+                char nm[32] = "x", path[MAX_PATH]; sscanf(p->cmd + 6, " %31s", nm);
+                snprintf(path, sizeof path, "%sactors_%s.bin", g_access, nm);
+                FILE *f = fopen(path, "wb");
+                if (f) { fwrite(guest(ACTORS), 1, 4 * ACTOR_STRIDE, f); fclose(f); }
+                for (int s = 0; s < 4; s++) if (actor_active(s))
+                    { float hx = 0, hz = 0, hd = hazard_near(memf(actor(s) + F_POS_X), memf(actor(s) + F_POS_Z), &hx, &hz);
+                      logf_("actors %s: slot %d at %.2f %.2f health %.0f, hazard %.1f away at %.1f %.1f", nm, s, memf(actor(s) + F_POS_X), memf(actor(s) + F_POS_Z), memf(actor(s) + F_HEALTH), hd, hx, hz); }
             }
             else if (!strncmp(p->cmd, "probe", 5)) { g_probe = atoi(p->cmd + 5); logf_("probe: next %ld lookups", g_probe); }
             return;
@@ -3424,7 +3578,7 @@ static void poll_inject(void)
             if (hb) { g_presses[g_npress].buttons = hb; g_presses[g_npress++].ms = (DWORD)ms; }
             continue;
         }
-        if (!strncmp(line, "snap", 4) || !strncmp(line, "clear", 5) || !strncmp(line, "find", 4) || !strncmp(line, "peek", 4) || !strncmp(line, "rel", 3) || !strncmp(line, "step", 4) || !strncmp(line, "cyc", 3) || !strncmp(line, "dump", 4) || !strncmp(line, "probe", 5) || !strncmp(line, "objs", 4) || !strncmp(line, "deldumps", 8) || !strncmp(line, "tutorial", 8) || !strncmp(line, "watch", 5) || !strncmp(line, "rs ", 3) || !strncmp(line, "hp ", 3) || !strncmp(line, "rectest", 7) || !strncmp(line, "shot", 4) || !strncmp(line, "delcaptures", 11) || !strncmp(line, "scene ", 6)) {
+        if (!strncmp(line, "snap", 4) || !strncmp(line, "clear", 5) || !strncmp(line, "find", 4) || !strncmp(line, "peek", 4) || !strncmp(line, "rel", 3) || !strncmp(line, "step", 4) || !strncmp(line, "cyc", 3) || !strncmp(line, "dump", 4) || !strncmp(line, "probe", 5) || !strncmp(line, "objs", 4) || !strncmp(line, "deldumps", 8) || !strncmp(line, "tutorial", 8) || !strncmp(line, "watch", 5) || !strncmp(line, "rs ", 3) || !strncmp(line, "hp ", 3) || !strncmp(line, "rectest", 7) || !strncmp(line, "shot", 4) || !strncmp(line, "delcaptures", 11) || !strncmp(line, "scene ", 6) || !strncmp(line, "ls ", 3) || !strncmp(line, "actors", 6) || !strncmp(line, "pos ", 4) || !strncmp(line, "posrel ", 7) || !strncmp(line, "counter ", 8) || !strncmp(line, "sresp ", 6) || !strncmp(line, "steplog ", 8) || !strncmp(line, "getup ", 6) || !strncmp(line, "fg", 2) || !strncmp(line, "focus", 5)) {
             snprintf(g_presses[g_npress].cmd, sizeof g_presses[0].cmd, "%.*s", (int)strcspn(line, "\r\n"), line);
             g_npress++;
             continue;
@@ -3514,6 +3668,8 @@ static DWORD WINAPI worker(LPVOID unused)
                 if (!waited) { waited = 1; g_repeat_at = GetTickCount() + 300; skip = 1; }
                 else { waited = 0; scan_placed(); skip = check_shop_grid(0) != 3; }
             }
+            /* the highlight did move after all (the map plays this sound with its move sound): the new place was said */
+            if (g_current_at != g_repeat_item_at) skip = 1;
             if (!skip && g_current_item[0]) { char line[300]; snprintf(line, sizeof line, "%s", g_current_item); say(line, 1); }
         }
         speech_settings();

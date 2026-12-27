@@ -196,3 +196,125 @@
 ~JEWEL_JACOB	JACOB & CO.
 ~JWL_BLNG_311_0014_A01_01	White
 ~JEWEL_SILVER	SILVER
+~EA_LEGAL_XBOX	Def Jam® and Fight For NY™ and all associated logos and marks are used under license from DJR Holdings, LLC and Simcoh, LLC.  Phat Farm™ is used under license from Phat Fashions, LLC.  Def Jam artists appear courtesy of The Island Def Jam Music Group.
+~EA_LEGAL_XBOX	Def Jam® and Fight For NY™ and all associated logos and marks are used under license from DJR Holdings, LLC and Simcoh, LLC.  Phat Farm™ is used under license from Phat Fashions, LLC.  Def Jam artists appear courtesy of The Island Def Jam Music Group.
+~RWRD_JEWEL	Jewelry
+~FIT_113_0007	Buttoned Up
+~CLTH_BUYSHRT	BUY THIS SHIRT?
+~FIT_121_0021	Tight
+~FIT_121_0023	Round Belt Buckle
+~FIT_121_0026	Low Rise, RoundBuckle
+~CLTH_BUYJNS	BUY THESE JEANS?
+~CLTH_BUYSHOE	BUY THESE SHOES?
+~CLTH_BUYEYEWR	BUY THIS EYEWEAR?
+~JEWEL_DIAMOND	DIAMOND
+~JEWEL_BUYCHAIN	BUY THIS CHAIN?
+~JEWEL_BUYRING	BUY THIS RING?
+~TATT_HAIDA	HAIDA
+~TATT_JAILHOUSE2	JAILHOUSE 2
+~TATT_CELTIC	CELTIC
+~TATT_YAKUZA	YAKUZA
+~CLTH_PLAYMORE	PLAY MORE TO UNLOCK
+~TATTOO_INKTHS	INK THIS TATTOO?
+~VENUE_15_DESC	The Source presents their annual team tournament at The Chopshop
+~EA_LEGAL_XBOX	Def Jam® and Fight For NY™ and all associated logos and marks are used under license from DJR Holdings, LLC and Simcoh, LLC.  Phat Farm™ is used under license from Phat Fashions, LLC.  Def Jam artists appear courtesy of The Island Def Jam Music Group.
+~EA_LEGAL_XBOX	Def Jam® and Fight For NY™ and all associated logos and marks are used under license from DJR Holdings, LLC and Simcoh, LLC.  Phat Farm™ is used under license from Phat Fashions, LLC.  Def Jam artists appear courtesy of The Island Def Jam Music Group.
+~CHCTR_CHSEPRTR	CHOOSE PARTNER
+~EA_LEGAL_XBOX	Def Jam® and Fight For NY™ and all associated logos and marks are used under license from DJR Holdings, LLC and Simcoh, LLC.  Phat Farm™ is used under license from Phat Fashions, LLC.  Def Jam artists appear courtesy of The Island Def Jam Music Group.
+~EA_LEGAL_XBOX	Def Jam® and Fight For NY™ and all associated logos and marks are used under license from DJR Holdings, LLC and Simcoh, LLC.  Phat Farm™ is used under license from Phat Fashions, LLC.  Def Jam artists appear courtesy of The Island Def Jam Music Group.
+~EA_LEGAL_XBOX	Def Jam® and Fight For NY™ and all associated logos and marks are used under license from DJR Holdings, LLC and Simcoh, LLC.  Phat Farm™ is used under license from Phat Fashions, LLC.  Def Jam artists appear courtesy of The Island Def Jam Music Group.
+~EA_LEGAL_XBOX	Def Jam® and Fight For NY™ and all associated logos and marks are used under license from DJR Holdings, LLC and Simcoh, LLC.  Phat Farm™ is used under license from Phat Fashions, LLC.  Def Jam artists appear courtesy of The Island Def Jam Music Group.
+~EA_LEGAL_XBOX	Def Jam® and Fight For NY™ and all associated logos and marks are used under license from DJR Holdings, LLC and Simcoh, LLC.  Phat Farm™ is used under license from Phat Fashions, LLC.  Def Jam artists appear courtesy of The Island Def Jam Music Group.
+~GYM_KCKBOX	KICKBOXING
+~GYM_KCKBOX_DESC	KICKBOXERS HAVE PUNISHING KICK ATTACKS AND DEEP KICK COMBOS. THEY CAN KO THEIR OPPONENTS USING A STRONG CLINCH ATTACK COMBO.  
+~EA_LEGAL_XBOX	Def Jam® and Fight For NY™ and all associated logos and marks are used under license from DJR Holdings, LLC and Simcoh, LLC.  Phat Farm™ is used under license from Phat Fashions, LLC.  Def Jam artists appear courtesy of The Island Def Jam Music Group.
+~EA_LEGAL_XBOX	Def Jam® and Fight For NY™ and all associated logos and marks are used under license from DJR Holdings, LLC and Simcoh, LLC.  Phat Farm™ is used under license from Phat Fashions, LLC.  Def Jam artists appear courtesy of The Island Def Jam Music Group.
+~GYM_MAXLVL	YOU ARE AT THE MAXIMUM LEVEL FOR THAT SKILL
+~BRBR_HAIRCT	HAIRCUT
+~BRBR_BUYHAIR	BUY THIS HAIRCUT?
+~BRBR_APPLYCLR	APPLY THIS HAIR COLOR?
+~TATTOO_MRETHNONE	YOU CAN'T HAVE MORE THAN ONE TATTOO STYLE ON A BODY PART.
+~TATTOO_REMOVE	REMOVE YOUR
+~TATTOO_FOR	TATTOO FOR
+~TATTOO_LVL3	LEVEL 3
+~TATT_JAILHOUSE1	JAILHOUSE 1
+~TATT_TRIBAL1	TRIBAL 1
+~TATT_BIKER	BIKER
+~TATT_TRIBAL2	TRIBAL 2
+~TATT_RELIGIOUS	RELIGIOUS
+~JEWEL_GOLD	GOLD
+~JWL_BLNG_321_0007_A01_04	Brown
+~JEWEL_BUYBRCLT	BUY THIS BRACELET?
+~CLTH_BUYSWTR	BUY THIS SWEATER?
+~FIT_111_0002	Half Buttoned with T-Shirt
+~CLTH_BUYJCKT	BUY THIS JACKET?
+~EA_LEGAL_XBOX	Def Jam® and Fight For NY™ and all associated logos and marks are used under license from DJR Holdings, LLC and Simcoh, LLC.  Phat Farm™ is used under license from Phat Fashions, LLC.  Def Jam artists appear courtesy of The Island Def Jam Music Group.
+~CREDITS_CAST	CAST
+~CREDITS_HIMSELF	PLAYING THEMSELVES
+~CREDITS_MUSIC	MUSIC
+~CREDITS_DEVBY	DEVELOPED BY AKI CORPORATION AND EA CANADA
+~CREDITS_02A	EXECUTIVE PRODUCERS - EAC
+~CREDITS_02B	EXECUTIVE PRODUCER - AKI
+~CREDITS_02C	EXECUTIVE PRODUCER - DEF JAM
+~CREDITS_04A	PRODUCER - EAC
+~CREDITS_04B	PRODUCER - AKI
+~CREDITS_04C	PRODUCER - DEF JAM
+~CREDITS_05A	PRODUCTION TEAM - EAC
+~CREDITS_05B	PRODUCTION TEAM - AKI
+~CREDITS_03	INT'L BUSINESS DEVELOPMENT DIRECTOR - AKI
+~CREDITS_06	ADDITIONAL PRODUCTION - EAC
+~CREDITS_07A	TECHNICAL DIRECTOR - EAC
+~CREDITS_07B	TECHNICAL DIRECTOR - AKI
+~CREDITS_08A	PROGRAMMING TEAM - EAC
+~CREDITS_08B	PROGRAMMING TEAM - AKI
+~CREDITS_10	ADDITIONAL PROGRAMMING - EAC
+~CREDITS_11A	ART DIRECTOR - EAC
+~CREDITS_11B	ART DIRECTOR - AKI
+~CREDITS_12	ART PRODUCTION MANAGER - EAC
+~CREDITS_13	LEAD ANIMATOR - EAC
+~CREDITS_14A	ANIMATORS - EAC
+~CREDITS_14B	ANIMATORS - AKI
+~CREDITS_15	LEAD MODELER - EAC
+~CREDITS_16A	MODELERS - EAC
+~CREDITS_16B	MODELERS - EA JAPAN
+~CREDITS_16C	MODELERS - AKI
+~CREDITS_17	LEAD LIGHTER - EAC
+~CREDITS_18	LIGHTERS - EAC
+~CREDITS_19	TECHNICAL ARTISTS - EAC
+~CREDITS_20	LEAD CONCEPT ARTIST
+~CREDITS_21	CONCEPT ARTISTS
+~CREDITS_22	LEAD INTERFACE DESIGNER
+~CREDITS_23A	INTERFACE DESIGNER - EAC
+~CREDITS_99A	GRAPHIC DESIGNER - EAC
+~CREDITS_99B	GRAPHIC DESIGNERS - AKI
+~CREDITS_24	ADDITIONAL ART - EAC
+~CREDITS_25	AUDIO LEAD - EAC
+~CREDITS_26	AUDIO TEAM - EAC
+~CREDITS_27	ADDITIONAL AUDIO
+~CREDITS_28	SCREENWRITERS
+~CREDITS_29	AUDIO POST PRODUCTION - EAC
+~CREDITS_30	DEVELOPMENT DIRECTORS - EAC
+~CREDITS_31	PRODUCTION SUPPORT - EAC
+~CREDITS_32	PRODUCTION SUPPORT - AKI
+~CREDITS_33	QA PROJECT MANAGER
+~CREDITS_34	QA TEAM LEADS
+~CREDITS_35	TESTERS
+~CREDITS_36	LOCALIZATION COORDINATOR 
+~CREDITS_37	LOCALIZATION PROJECT MANAGER 
+~CREDITS_38	TRANSLATION COORDINATOR 
+~CREDITS_39	LOCALIZATION TEAM LEAD 
+~CREDITS_40	SENIOR TESTER 
+~CREDITS_41	INTERNATIONAL TESTER 
+~CREDITS_42	LANGUAGE TESTERS 
+~CREDITS_43	TRANSLATORS 
+~CREDITS_44	MARKETING DIRECTOR 
+~CREDITS_45	PRODUCT MANAGER
+~CREDITS_46	MARKETING TEAM
+~CREDITS_47	PUBLIC RELATIONS
+~CREDITS_50	BUSINESS AFFAIRS
+~CREDITS_49	MUSIC LICENSING
+~CREDITS_51	DEF JAM EXECUTIVE BOARD
+~CREDITS_52	EA THANKS
+~CREDITS_53	DEF JAM THANKS
+~CREDITS_48	SPECIAL THANKS
+~EA_LEGAL_CREDITS	The names and logos of Reebok are the trademarks of Reebok International Ltd. and are used by permission.  THX is a trademark of THX Ltd. which may be registered in some jurisdictions. All rights reserved.

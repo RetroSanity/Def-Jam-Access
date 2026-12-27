@@ -10,13 +10,18 @@ WHAT IT DOES
 
 - Menus and screens: reads every menu, with descriptions. This covers Story, Battle, the crib, messages, the map with each venue's name and what it is, choosing opponents (with their style and stats), the gym (training, styles, moves, assigning moves), all four shops (with a short description of every item: clothes, haircuts and shaves, tattoos for each part of the body, and jewellery), the wardrobe, character creation with a short description of each look, the girlfriend choices, match summaries, rewards, saving and the pause menu.
 - Cutscenes: every Story cutscene is audio described, timed around the spoken lines. The intro movies are described too. The game's text is read from its own files, so dialogue and tips use the game's words.
-- Fights:
-  - A Geiger-counter click that gets quicker as you get closer to your opponent, placed around you in 3D on headphones (Steam Audio).
+- Fights: all sounds are placed around you in 3D on headphones (Steam Audio). With more than one opponent, they follow only the one you are facing.
+  - A Geiger-counter click that gets quicker as you get closer to your opponent.
+  - A steady hum while he is close enough to punch or grab.
+  - A "da-dum" when he throws a punch, kick or weapon swing that can reach you: block. When you are on the floor it warns of stomps and blows there, and block rolls you away.
+  - A zip when he goes for a grab on you: let go of block and punch or kick at once to reverse it. It says "Reversed!" when you do, and "Grabbed." if he gets you.
   - A thud when you grab him.
-  - "Grab!" when he goes to grab you, then "Got you!" if he does.
-  - It says when you are down, dazed, or thrown.
-  - Health at half and at 10 percent, for you and your opponent, and when anyone is in the danger zone.
+  - A horn when he is beside something you can throw him into, such as a fence or a train.
+  - It says who picks up, drops or loses a weapon. Press LB to hear the weapons around you, how far and which way.
+  - It says when you are down, dazed, or thrown, and when you are knocked out.
+  - Health at half and at 10 percent, for you, your partner and your opponents, and when anyone is in the danger zone.
   - When either Blazin' meter is ready, when someone goes Blazin', and a description of each Blazin' move and knockout.
+  - In team fights it names your partner, and with several opponents it names each one and who you are targeting.
 - At the start of a fight: who you are up against and where, and the venue's hazards, such as the trains at the subway station.
 - Tutorial: in the Story tutorial, press the right stick (R3) to hear what to do next.
 - Practice mode: opens EA's hidden developer menu, read out. Pick any fighters, venue and match type and fight.
@@ -55,13 +60,16 @@ These work alongside the game's own controls:
 Back, on the title screen or the main menu: The mod menu
 Left stick press (L3) in a fight, or on Choose Opponent: Tips for the opponent and the venue
 Left stick press (L3) anywhere else in Story: Your money, development points and fighting styles
-Right stick press (R3) in a fight: How the fight stands: health and Blazin' meters
+Right stick press (R3) in a fight: How the fight stands: health and Blazin' meters, and if you are knocked out
+Left shoulder (LB) in a fight: The weapons around you: what they are, how far and which way
 Right stick press (R3) in the tutorial: What to do next
 
 In the mod menu, use up and down to move, left and right to change a setting, and A to choose. Press B or Back to close it. It has:
 
-- The proximity clicks (on or off, and their volume)
+- The Geiger counter, the in-reach hum and its volume
+- The block warning and the reverse warning (sound, or sound and a spoken word), and an option for the mod to counter grabs for you
 - The grab thud
+- Weapon callouts, the hazard horn, and saying who you are targeting
 - 3D sound
 - The sound effects volume
 - Audio description
